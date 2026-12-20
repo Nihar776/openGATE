@@ -1,0 +1,358 @@
+{
+  "generated_at": "2026-12-20T12:02:56.027026+00:00",
+  "elapsed_seconds": 337.99,
+  "years_extracted": [
+    2026,
+    2025,
+    2024,
+    2023,
+    2022
+  ],
+  "papers_processed": 187,
+  "stats": {
+    "tech_extracted": 605,
+    "ga_raw_seen": 1860,
+    "ga_unique_stored": 408,
+    "ga_duplicates_skipped": 1452,
+    "ga_merged_by_session_slot": 211,
+    "diagrams_saved": 178,
+    "option_images_saved": 132,
+    "keys_matched": 1013,
+    "keys_missing": 0,
+    "mta_count": 11
+  },
+  "question_type_counts": {
+    "MCQ": 655,
+    "MSQ": 178,
+    "NAT": 180
+  },
+  "ga_unique_by_year": {
+    "2026": 80,
+    "2025": 80,
+    "2024": 80,
+    "2023": 80,
+    "2022": 88
+  },
+  "technical_by_paper": {
+    "2026_CS_S1": 55,
+    "2026_CS_S2": 55,
+    "2026_DA": 55,
+    "2025_CS_S1": 55,
+    "2025_CS_S2": 55,
+    "2025_DA": 55,
+    "2024_CS_S1": 55,
+    "2024_CS_S2": 55,
+    "2024_DA": 55,
+    "2023_CS": 55,
+    "2022_CS": 55
+  },
+  "csv_row_counts": {
+    "papers.csv": 187,
+    "questions_technical.csv": 605,
+    "questions_ga.csv": 408,
+    "questions_all.csv": 1013,
+    "answer_keys.csv": 1013,
+    "question_appearances.csv": 2465,
+    "master_with_answers.csv": 1013
+  },
+  "warnings_count": 1,
+  "warnings": [
+    {
+      "pdf": "pyps/question_papers/BM/BM2024.pdf",
+      "warnings": [
+        "Expected 10 GA questions, found 0",
+        "GA section heading was not explicitly matched in text"
+      ]
+    }
+  ],
+  "pending_ocr_total": 346,
+  "pending_ocr_by_year": {
+    "2021": 29,
+    "2020": 27,
+    "2019": 26,
+    "2018": 25,
+    "2017": 28,
+    "2016": 23,
+    "2015": 22,
+    "2014": 22,
+    "2013": 21,
+    "2012": 21,
+    "2011": 21,
+    "2010": 21,
+    "2009": 20,
+    "2008": 20,
+    "2007": 20
+  },
+  "pending_ocr_sample": [
+    {
+      "year": 2021,
+      "paper_code": "CS",
+      "shift": null,
+      "pattern_id": 4,
+      "expected_ga_position": "BEGINNING",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/CS/2021_CS.pdf"
+    },
+    {
+      "year": 2020,
+      "paper_code": "CS",
+      "shift": null,
+      "pattern_id": 3,
+      "expected_ga_position": "BEGINNING",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/CS/2020_CS.pdf"
+    },
+    {
+      "year": 2019,
+      "paper_code": "CS",
+      "shift": null,
+      "pattern_id": 3,
+      "expected_ga_position": "BEGINNING",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/CS/2019_CS.pdf"
+    },
+    {
+      "year": 2018,
+      "paper_code": "CS",
+      "shift": null,
+      "pattern_id": 3,
+      "expected_ga_position": "BEGINNING",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/CS/2018_CS.pdf"
+    },
+    {
+      "year": 2017,
+      "paper_code": "CS",
+      "shift": "S1",
+      "pattern_id": 3,
+      "expected_ga_position": "BEGINNING",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/CS/2017_CS1.pdf"
+    },
+    {
+      "year": 2017,
+      "paper_code": "CS",
+      "shift": "S2",
+      "pattern_id": 3,
+      "expected_ga_position": "BEGINNING",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/CS/2017_CS2.pdf"
+    },
+    {
+      "year": 2016,
+      "paper_code": "CS",
+      "shift": null,
+      "pattern_id": 3,
+      "expected_ga_position": "BEGINNING",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/CS/2016_CS.pdf"
+    },
+    {
+      "year": 2015,
+      "paper_code": "CS",
+      "shift": null,
+      "pattern_id": 3,
+      "expected_ga_position": "BEGINNING",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/CS/2015_CS.pdf"
+    },
+    {
+      "year": 2014,
+      "paper_code": "CS",
+      "shift": null,
+      "pattern_id": 3,
+      "expected_ga_position": "BEGINNING",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/CS/2014_CS.pdf"
+    },
+    {
+      "year": 2013,
+      "paper_code": "CS",
+      "shift": null,
+      "pattern_id": 3,
+      "expected_ga_position": "END",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/CS/2013_CS.pdf"
+    },
+    {
+      "year": 2012,
+      "paper_code": "CS",
+      "shift": null,
+      "pattern_id": 3,
+      "expected_ga_position": "END",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/CS/2012_CS.pdf"
+    },
+    {
+      "year": 2011,
+      "paper_code": "CS",
+      "shift": null,
+      "pattern_id": 3,
+      "expected_ga_position": "END",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/CS/2011_CS.pdf"
+    },
+    {
+      "year": 2010,
+      "paper_code": "CS",
+      "shift": null,
+      "pattern_id": 3,
+      "expected_ga_position": "END",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/CS/2010_CS.pdf"
+    },
+    {
+      "year": 2009,
+      "paper_code": "CS",
+      "shift": null,
+      "pattern_id": 2,
+      "expected_ga_position": "NONE",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/CS/2009_CS.pdf"
+    },
+    {
+      "year": 2008,
+      "paper_code": "CS",
+      "shift": null,
+      "pattern_id": 1,
+      "expected_ga_position": "NONE",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/CS/2008_CS.pdf"
+    },
+    {
+      "year": 2007,
+      "paper_code": "CS",
+      "shift": null,
+      "pattern_id": 1,
+      "expected_ga_position": "NONE",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/CS/2007_CS.pdf"
+    },
+    {
+      "year": 2021,
+      "paper_code": "AE",
+      "shift": null,
+      "pattern_id": 4,
+      "expected_ga_position": "BEGINNING",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/AE/AE2021.pdf"
+    },
+    {
+      "year": 2021,
+      "paper_code": "AG",
+      "shift": null,
+      "pattern_id": 4,
+      "expected_ga_position": "BEGINNING",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/AG/AG2021.pdf"
+    },
+    {
+      "year": 2021,
+      "paper_code": "AR",
+      "shift": null,
+      "pattern_id": 4,
+      "expected_ga_position": "BEGINNING",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/AR/AR2021.pdf"
+    },
+    {
+      "year": 2021,
+      "paper_code": "BM",
+      "shift": null,
+      "pattern_id": 4,
+      "expected_ga_position": "BEGINNING",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/BM/BM2021.pdf"
+    },
+    {
+      "year": 2021,
+      "paper_code": "BT",
+      "shift": null,
+      "pattern_id": 4,
+      "expected_ga_position": "BEGINNING",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/BT/BT2021.pdf"
+    },
+    {
+      "year": 2021,
+      "paper_code": "CE",
+      "shift": "S1",
+      "pattern_id": 4,
+      "expected_ga_position": "BEGINNING",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/CE/2021_CE1.pdf"
+    },
+    {
+      "year": 2021,
+      "paper_code": "CE",
+      "shift": "S2",
+      "pattern_id": 4,
+      "expected_ga_position": "BEGINNING",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/CE/2021_CE2.pdf"
+    },
+    {
+      "year": 2021,
+      "paper_code": "CH",
+      "shift": null,
+      "pattern_id": 4,
+      "expected_ga_position": "BEGINNING",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/CH/CH2021.pdf"
+    },
+    {
+      "year": 2021,
+      "paper_code": "CY",
+      "shift": null,
+      "pattern_id": 4,
+      "expected_ga_position": "BEGINNING",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/CY/CY2021.pdf"
+    },
+    {
+      "year": 2021,
+      "paper_code": "EC",
+      "shift": null,
+      "pattern_id": 4,
+      "expected_ga_position": "BEGINNING",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/EC/EC2021.pdf"
+    },
+    {
+      "year": 2021,
+      "paper_code": "EE",
+      "shift": null,
+      "pattern_id": 4,
+      "expected_ga_position": "BEGINNING",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/EE/EE2021.pdf"
+    },
+    {
+      "year": 2021,
+      "paper_code": "ES",
+      "shift": null,
+      "pattern_id": 4,
+      "expected_ga_position": "BEGINNING",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/ES/ES2021.pdf"
+    },
+    {
+      "year": 2021,
+      "paper_code": "EY",
+      "shift": null,
+      "pattern_id": 4,
+      "expected_ga_position": "BEGINNING",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/EY/EY2021.pdf"
+    },
+    {
+      "year": 2021,
+      "paper_code": "GG",
+      "shift": null,
+      "pattern_id": 4,
+      "expected_ga_position": "BEGINNING",
+      "reason": "year_outside_current_run",
+      "source_pdf": "pyps/question_papers/GG/2021_GG.pdf"
+    }
+  ]
+}
