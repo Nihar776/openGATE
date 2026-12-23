@@ -7,6 +7,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Commit 
 ## [Unreleased]
 
 ### Added
+- **Official GATE 2027 Syllabi (`syllabus/`)**: downloaded official **CS** (`10` sections), **DA** (`7` sections), and **GA** (`4` sections) PDFs from IIT Madras (`gate2027.iitm.ac.in/exam_papers_and_syllabus`) into `syllabus/raw/`, plus structured JSON (`cs_syllabus.json`, `da_syllabus.json`, `ga_syllabus.json`) and `syllabus/README.md` for Phase 2 topic tagging.
 - **Batches D & E — Completed all 20 years (`2007–2026`) of Phase 1!**
   - Visually-verified official `2019` key file `question-extraction/keys_2019_verified.json` (`135/135` exact keys across all `8` GA sets + `2019_CS`, incl. `Set-4 GA Q.4 = Mark to All`, `Set-9 GA Q.10 = B OR D`, `CS Q.12 = C OR D`, `CS Q.42 = 3.7 to 3.8 OR 4.0 to 4.1`).
   - `question-extraction/run_batches_d_e.py` covering `2019` (`26` PDFs / `8` sets), `2011` (`4` native + `17` scanned), `2010` (`21` scanned), and Batch E (`2009_CS` `60` Qs, `2008_CS` `85` Qs, `2007_CS` `85` Qs; `57` non-CS PDFs skipped).

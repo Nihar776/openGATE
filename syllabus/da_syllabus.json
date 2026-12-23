@@ -1,0 +1,116 @@
+{
+  "exam": "GATE 2027",
+  "organizing_institute": "IIT Madras",
+  "paper_code": "DA",
+  "paper_name": "Data Science and Artificial Intelligence",
+  "source_url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/DA_GATE2027_Syllabus.pdf",
+  "local_pdf": "syllabus/raw/DA_GATE2027_Syllabus.pdf",
+  "sections": [
+    {
+      "id": "DA-S01",
+      "number": 1,
+      "name": "Probability and Statistics",
+      "topics": [
+        "Counting (permutation and combinations), probability axioms",
+        "Sample space, events, independent events, mutually exclusive events",
+        "Marginal, conditional and joint probability, Bayes Theorem",
+        "Conditional expectation and variance",
+        "Mean, median, mode and standard deviation, correlation, and covariance",
+        "Random variables",
+        "Discrete random variables and probability mass functions: uniform, Bernoulli, binomial distribution",
+        "Continuous random variables and probability distribution function: uniform, exponential, Poisson, normal, standard normal, t-distribution, chi-squared distributions",
+        "Cumulative distribution function, Conditional PDF",
+        "Central limit theorem, confidence interval, z-test, t-test, chi-squared test"
+      ]
+    },
+    {
+      "id": "DA-S02",
+      "number": 2,
+      "name": "Linear Algebra",
+      "topics": [
+        "Vector space, subspaces, linear dependence and independence of vectors",
+        "Matrices: projection matrix, orthogonal matrix, idempotent matrix, partition matrix and their properties",
+        "Quadratic forms",
+        "Systems of linear equations and solutions; Gaussian elimination",
+        "Eigenvalues and eigenvectors, determinant, rank, nullity, projections",
+        "LU decomposition, singular value decomposition"
+      ]
+    },
+    {
+      "id": "DA-S03",
+      "number": 3,
+      "name": "Calculus and Optimization",
+      "topics": [
+        "Functions of a single variable",
+        "Limit, continuity and differentiability",
+        "Taylor series",
+        "Maxima and minima",
+        "Optimization involving a single variable"
+      ]
+    },
+    {
+      "id": "DA-S04",
+      "number": 4,
+      "name": "Programming, Data Structures and Algorithms",
+      "topics": [
+        "Programming in Python",
+        "Basic data structures: stacks, queues, linked lists, trees, hash tables",
+        "Search algorithms: linear search and binary search",
+        "Basic sorting algorithms: selection sort, bubble sort and insertion sort",
+        "Divide and conquer: mergesort, quicksort",
+        "Introduction to graph theory",
+        "Basic graph algorithms: traversals and shortest path"
+      ]
+    },
+    {
+      "id": "DA-S05",
+      "number": 5,
+      "name": "Database Management and Warehousing",
+      "topics": [
+        "ER-model",
+        "Relational model: relational algebra, tuple calculus, SQL",
+        "Integrity constraints, normal form",
+        "File organization, indexing",
+        "Data types, data transformation: normalization, discretization, sampling, compression",
+        "Data warehouse modelling: schema for multidimensional data models, concept hierarchies, measures: categorization and computations"
+      ]
+    },
+    {
+      "id": "DA-S06",
+      "number": 6,
+      "name": "Machine Learning",
+      "subsections": [
+        {
+          "name": "Supervised Learning",
+          "topics": [
+            "Regression and classification problems",
+            "Simple linear regression, multiple linear regression, ridge regression, logistic regression",
+            "k-nearest neighbour, naive Bayes classifier, linear discriminant analysis",
+            "Support vector machine, decision trees",
+            "Bias-variance trade-off",
+            "Cross-validation methods: leave-one-out (LOO), k-folds cross-validation",
+            "Multi-layer perceptron, feed-forward neural network"
+          ]
+        },
+        {
+          "name": "Unsupervised Learning",
+          "topics": [
+            "Clustering algorithms: k-means/k-medoid, hierarchical clustering (top-down, bottom-up: single-linkage, multiple-linkage)",
+            "Dimensionality reduction",
+            "Principal component analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DA-S07",
+      "number": 7,
+      "name": "AI",
+      "topics": [
+        "Search: informed, uninformed, adversarial",
+        "Logic: propositional, predicate",
+        "Reasoning under uncertainty: conditional independence representation, exact inference through variable elimination, approximate inference through sampling"
+      ]
+    }
+  ]
+}

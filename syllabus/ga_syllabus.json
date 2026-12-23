@@ -1,0 +1,50 @@
+{
+  "exam": "GATE 2027",
+  "organizing_institute": "IIT Madras",
+  "paper_code": "GA",
+  "paper_name": "General Aptitude",
+  "source_url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/GA_GATE2027_Syllabus.pdf",
+  "local_pdf": "syllabus/raw/GA_GATE2027_Syllabus.pdf",
+  "sections": [
+    {
+      "id": "GA-S01",
+      "number": 1,
+      "name": "Verbal Aptitude",
+      "topics": [
+        "Basic English grammar: tenses, articles, adjectives, prepositions, conjunctions, verb-noun agreement, and other parts of speech",
+        "Basic vocabulary: words, idioms, and phrases in context",
+        "Reading and comprehension, Narrative sequencing"
+      ]
+    },
+    {
+      "id": "GA-S02",
+      "number": 2,
+      "name": "Quantitative Aptitude",
+      "topics": [
+        "Data interpretation: data graphs (bar graphs, pie charts, and other graphs), 2- and 3-dimensional plots, maps, and tables",
+        "Numerical computation and estimation: ratios, percentages, powers, exponents and logarithms, permutations and combinations, and series",
+        "Mensuration and geometry",
+        "Elementary statistics and probability"
+      ]
+    },
+    {
+      "id": "GA-S03",
+      "number": 3,
+      "name": "Analytical Aptitude",
+      "topics": [
+        "Logic: deduction and induction",
+        "Analogy",
+        "Numerical relations and reasoning"
+      ]
+    },
+    {
+      "id": "GA-S04",
+      "number": 4,
+      "name": "Spatial Aptitude",
+      "topics": [
+        "Transformation of shapes: translation, rotation, scaling, mirroring, assembling, and grouping",
+        "Paper folding, cutting, and patterns in 2 and 3 dimensions"
+      ]
+    }
+  ]
+}

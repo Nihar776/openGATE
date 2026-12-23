@@ -1,0 +1,162 @@
+{
+  "exam": "GATE 2027",
+  "organizing_institute": "IIT Madras",
+  "paper_code": "CS",
+  "paper_name": "Computer Science and Information Technology",
+  "source_url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/CS_GATE2027_Syllabus.pdf",
+  "local_pdf": "syllabus/raw/CS_GATE2027_Syllabus.pdf",
+  "sections": [
+    {
+      "id": "CS-S01",
+      "number": 1,
+      "name": "Engineering Mathematics",
+      "subsections": [
+        {
+          "name": "Discrete Mathematics",
+          "topics": [
+            "Propositional and first order logic",
+            "Sets, relations, functions, partial orders and lattices",
+            "Monoids, Groups",
+            "Graphs: connectivity, matching, colouring",
+            "Combinatorics: counting, recurrence relations, generating functions"
+          ]
+        },
+        {
+          "name": "Linear Algebra",
+          "topics": [
+            "Matrices, determinants",
+            "System of linear equations",
+            "Eigenvalues and eigenvectors",
+            "LU decomposition"
+          ]
+        },
+        {
+          "name": "Calculus",
+          "topics": [
+            "Limits, continuity and differentiability",
+            "Maxima and minima",
+            "Mean value theorem",
+            "Integration"
+          ]
+        },
+        {
+          "name": "Probability and Statistics",
+          "topics": [
+            "Random variables",
+            "Uniform, normal, exponential, Poisson and binomial distributions",
+            "Mean, median, mode and standard deviation",
+            "Conditional probability and Bayes theorem"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CS-S02",
+      "number": 2,
+      "name": "Digital Logic",
+      "topics": [
+        "Boolean algebra and minimization – algebraic technique, Karnaugh map, tabular method",
+        "Design of combinational and sequential circuits",
+        "Number representation and arithmetic (fixed and floating point)"
+      ]
+    },
+    {
+      "id": "CS-S03",
+      "number": 3,
+      "name": "Computer Organization and Architecture",
+      "topics": [
+        "Instruction set and addressing modes",
+        "Design of arithmetic and logic unit (ALU)",
+        "Design of control unit – hardwired and microprogrammed",
+        "Memory interfacing and hierarchy: performance, cache memory mapping",
+        "I/O interface (interrupt and DMA)",
+        "Instruction pipelining, pipeline hazards"
+      ]
+    },
+    {
+      "id": "CS-S04",
+      "number": 4,
+      "name": "Programming and Data Structures",
+      "topics": [
+        "Programming in C",
+        "Recursion",
+        "Arrays, stacks, queues, linked lists",
+        "Trees, binary search trees, binary heaps",
+        "Graphs"
+      ]
+    },
+    {
+      "id": "CS-S05",
+      "number": 5,
+      "name": "Algorithms",
+      "topics": [
+        "Searching, sorting, hashing",
+        "Asymptotic worst case time and space complexity",
+        "Algorithm design techniques: greedy, dynamic programming and divide-and-conquer",
+        "Graph traversals, minimum spanning trees, shortest paths"
+      ]
+    },
+    {
+      "id": "CS-S06",
+      "number": 6,
+      "name": "Theory of Computation",
+      "topics": [
+        "Regular expressions and finite automata",
+        "Context-free grammars and push-down automata",
+        "Regular and context-free languages, pumping lemma",
+        "Turing machines and undecidability"
+      ]
+    },
+    {
+      "id": "CS-S07",
+      "number": 7,
+      "name": "Compiler Design",
+      "topics": [
+        "Lexical analysis, parsing, syntax-directed translation",
+        "Runtime environments",
+        "Intermediate code generation",
+        "Local optimisation",
+        "Data flow analyses: constant propagation, liveness analysis, common sub expression elimination"
+      ]
+    },
+    {
+      "id": "CS-S08",
+      "number": 8,
+      "name": "Operating System",
+      "topics": [
+        "System calls, processes, threads, inter-process communication",
+        "Concurrency and synchronization",
+        "Deadlock",
+        "CPU and I/O scheduling",
+        "Memory management and virtual memory",
+        "File systems"
+      ]
+    },
+    {
+      "id": "CS-S09",
+      "number": 9,
+      "name": "Databases",
+      "topics": [
+        "ER-model",
+        "Relational model: relational algebra, tuple calculus, SQL",
+        "Integrity constraints, normal forms",
+        "File organization, indexing (e.g., B and B+ trees)",
+        "Transactions and concurrency control"
+      ]
+    },
+    {
+      "id": "CS-S10",
+      "number": 10,
+      "name": "Computer Networks",
+      "topics": [
+        "Principles of Layering",
+        "Basics of switching (circuit, packet and virtual circuit) and performance metrics",
+        "Data link layer: error detection, Medium Access Control, Ethernet",
+        "Distance vector and link state routing",
+        "IPv4 - Fragmentation, CIDR Notation, Network Address Translation",
+        "TCP - flow control and congestion control, socket API",
+        "DNS and HTTP"
+      ]
+    }
+  ]
+}
