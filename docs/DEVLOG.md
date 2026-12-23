@@ -10,15 +10,13 @@ Build a master PYQ bank (`question-bank/`) for GATE preparation + placement read
 
 ---
 
-## Current Status Snapshot (after `12b6e99`, 2026-12-23)
+## Current Status Snapshot (after Batch B, 2026-12-23)
 
-- **Extracted years (10):** `2026, 2025, 2024, 2023, 2022, 2018, 2016, 2014, 2013, 2012`
-- **PDFs progress (`533` total QPs):** `299` processed (`187` Phase 1 + `112` Batch A) · **`177` active remaining** (Batch B: `77`, Batch C: `29`, Batch D: `68`, Batch E: `3`) · `57` skipped (`2007–2009` non-CS, no GA)
-- **Combined DB (`question-bank/gate_master.db`):** `318` sessions · `1,820` unique Qs (`1,045` Tech + `775` GA) · `4,147` appearances
-- **Question types:** `MCQ: 1,171` · `MSQ: 178` · `NAT: 341` · `UNKNOWN: 130` *(the 130 with missing keys)*
-- **Media:** `189` body diagrams + `113` option PNGs (`37` Qs with ≥1 option image, `25` with all 4, `12` partial) — linked via `has_diagram`, `diagram_path`, and `option_a_img`–`option_d_img` (relative to `question-bank/`)
-- **Answer keys:** `1,013` final (`11` MTA) + `677` integrated (`8` MTA) + `130` missing · total `19` MTA
-- **Integrity checks:** `0` empty `question_text` · `0` non-MTA MCQ/MSQ missing `correct_options` · `0` non-MTA NAT missing `nat_ranges_json`
+- **Extracted years (13):** `2026, 2025, 2024, 2023, 2022, 2020, 2018, 2017, 2016, 2015, 2014, 2013, 2012`
+- **PDFs progress (`533` total QPs):** `376` processed (`187` Phase 1 + `112` Batch A + `77` Batch B) · **`100` active remaining** (Batch C: `29`, Batch D: `68`, Batch E: `3`) · `57` skipped (`2007–2009` non-CS, no GA)
+- **Combined DB (`question-bank/gate_master.db`):** `400` sessions · `2,399` unique Qs (`1,375` Tech + `1,024` GA) · `5,286` appearances
+- **Media:** `189` body diagrams + `113` option PNGs + `579` unique hybrid question snapshots (`question_snapshot_path`)
+- **Answer keys:** `1,013` final (`11` MTA) + `1,199` integrated (`10` MTA) + `187` missing · total `21` MTA
 - **Note:** `extraction_report.json` (`pending_ocr_total: 346`) reflects the pre-Batch-A snapshot from `run_phase1.py`.
 
 | Year | Sessions | Tech | GA | Total | Final | Integrated | Missing | MTA |
@@ -28,8 +26,11 @@ Build a master PYQ bank (`question-bank/`) for GATE preparation + placement read
 | 2024 | 38 | 165 | 80 | 245 | 245 | 0 | 0 | 4 |
 | 2023 | 36 | 55 | 80 | 135 | 135 | 0 | 0 | 2 |
 | 2022 | 37 | 55 | 88 | 143 | 143 | 0 | 0 | 4 |
+| 2020 | 27 | 55 | 80 | 135 | 0 | 135 | 0 | 2 |
 | 2018 | 25 | 55 | 80 | 135 | 0 | 125 | 10 | 2 |
+| 2017 | 25 | 110 | 85 | 195 | 0 | 139 | 56 | 0 |
 | 2016 | 30 | 110 | 82 | 192 | 0 | 192 | 0 | 0 |
+| 2015 | 30 | 165 | 84 | 249 | 0 | 248 | 1 | 0 |
 | 2014 | 34 | 165 | 91 | 256 | 0 | 255 | 1 | 0 |
 | 2013 | 21 | 55 | 59 | 114 | 0 | 0 | 114 | 0 |
 | 2012 | 21 | 55 | 55 | 110 | 0 | 105 | 5 | 6 |
@@ -42,7 +43,7 @@ Build a master PYQ bank (`question-bank/`) for GATE preparation + placement read
 - [x] **Phase 1 (`2022–2026`):** Extract all 187 native-text Pattern 4 papers (`723fe30`, polished in `adfb545` & `12b6e99`)
 - [x] **OCR Pilot:** Evaluated `rapidocr-onnxruntime` (blocked) vs `Windows.Media.Ocr` (working) (`adfb545`)
 - [x] **Batch A (`2012, 2013, 2014, 2016, 2018`):** Extract 112 native-text PDFs / 131 sessions (`12b6e99`)
-- [ ] **Batch B (`2020, 2017, 2015` — 77 PDFs):** Hybrid / image-wrapped papers (`2020`: 27 PDFs, native text keys on 27/27; `2017`: 28 PDFs, `2017_CS2` has text key; `2015`: 22 PDFs, `2015_CS` has inline `Correct Answer :` text) — build `ocr_extract.py` wrapping `win_ocr.ps1` + PNG fallback snapshots
+- [x] **Batch B (`2020, 2017, 2015` — 77 PDFs):** Hybrid / image-wrapped papers extracted via `ocr_extract.py` + `run_batch_b.py` (`2020`: `80/80` GA & `135/135` keys; `2017`: `110` CS + `85` GA, `GG`/`XE`/`XL` cleaned; `2015`: `165` CS + `84` GA, `248/249` keys via green-checkmark + inline NAT)
 - [ ] **Batch C (`2021` — 29 PDFs):** Complete Pattern 4 (`2021_CS.pdf` 91p + GA pages of remaining 26 PDFs; `9` native + `18` higher-DPI preprocessed scanned keys, incl. `CS_2021_key.pdf`)
 - [ ] **Batch D (`2019, 2011, 2010` — 68 PDFs):** Pattern 3 scanned (`2019`: 26 PDFs, GA at beginning; `2011`: 17 scanned + 4 native, GA at **END**; `2010`: 21 PDFs, GA at **END**)
 - [ ] **Batch E (`2009, 2008, 2007` CS only — 3 PDFs):** `2009_CS.pdf` (Pattern 2, 60 Qs), `2008_CS.pdf` & `2007_CS.pdf` (Pattern 1, 85 Qs) — **skip 57 non-CS PDFs (no GA)**
@@ -101,6 +102,13 @@ Build a master PYQ bank (`question-bank/`) for GATE preparation + placement read
 ---
 
 ## Session Log
+
+### 2026-12-23 — Batch B (`2020, 2017, 2015`) Hybrid Extraction
+- Built `ocr_extract.py` batched wrapper around `win_ocr.ps1`; fixed `win_ocr.ps1` sandbox ACL error by switching from `StorageFile.GetFileFromPathAsync` to `[System.IO.File]::OpenRead()` + `AsRandomAccessStream()`.
+- Built `run_batch_b.py`: cropped **1,169 snapshots** across **85 sessions** (`77` PDFs) and OCR'd all 1,169 in **`81.9s`** (~70 ms/image).
+- Discovered **`2015`** PDFs embed green checkmark icons on correct MCQ options (`green=379, red=0` vs `green=0, red=413-460`) and inline `Correct Answer :` text on NATs → **`248/249` keys matched** (incl. **195/195** across all 3 CS shifts!).
+- Discovered **`2017`** uses continuous `1..65` with GA at **END** (`56..65`), and multi-section booklets `GG`/`XE`/`XL` number technical Qs through `56..65` — removed those 30 non-GA rows and merged 4 OCR duplicates.
+- Updated DB totals: **`400` sessions**, **`2,399` unique Qs** (**`1,375`** Tech + **`1,024`** GA), **`5,286` appearances**, **`2,212` matched keys** (`187` missing).
 
 ### 2026-12-23 — Batch A Extraction & Diagram Fix (`12b6e99`)
 - Reviewed `GATE PYQ Extraction And Organization` transcript and committed pending Step 1 changes as `adfb545`.

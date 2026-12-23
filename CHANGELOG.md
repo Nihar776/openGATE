@@ -7,10 +7,19 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Commit 
 ## [Unreleased]
 
 ### Added
-- `CHANGELOG.md` and `docs/DEVLOG.md` (with mini-ADR decisions, edge cases, and Batches B–E checklist).
+- Batched Windows OCR wrapper (`question-extraction/ocr_extract.py`) calling `win_ocr.ps1` with chunked PowerShell runs and reading-order line sorting.
+- Batch B hybrid extractor (`question-extraction/run_batch_b.py`) covering **`2020`, `2017`, `2015`** (`77` PDFs / `85` sessions, `1,169` cropped snapshots OCR'd in `81.9s`):
+  - **`2020`**: `55` CS + exact **`80/80` GA**, **`135/135` integrated keys matched** (`0` missing, `2` MTA).
+  - **`2017`**: `110` CS (`S1` + `S2`) + `85` unique GA (continuous `1..65`, GA at **END**), `139/195` integrated keys (`55` missing from `2017_CS1`). Removed `30` non-GA rows from multi-section booklets `GG`/`XE`/`XL` and merged `4` OCR duplicates.
+  - **`2015`**: `165` CS (all 3 shifts × 55) + `84` unique GA, **`248/249` integrated keys matched** using **deterministic green-checkmark pixel detection** for MCQs + inline `Correct Answer :` text (with next-page wrap fallback) for NATs.
+- Combined DB totals (**13 years, `400` sessions**): **`2,399` unique Qs** (**`1,375`** Tech + **`1,024`** GA), **`5,286` appearances**, **`2,212` matched keys** (`1,013` final + `1,199` integrated, `21` MTA), **`187` missing**, `189` body diagrams + `113` option PNGs + `579` unique hybrid question snapshots.
+
+### Fixed
+- `question-extraction/win_ocr.ps1`: replaced `StorageFile.GetFileFromPathAsync` (blocked by sandbox ACLs) with `[System.IO.File]::OpenRead()` + `AsRandomAccessStream()`.
+- `question-extraction/parse_keys_integrated.py`: added `normalize_to_65` override so `2017` keeps continuous `1..65` numbering (GA `56..65`).
+- `run_batch_b.py`: handled split 2-digit `Question Number : 3\n5` (`2017_CS1 Q.35`), next-page wrapped NAT answers (`2015_CS S1 Q.38='5', Q.58='-1'`), and skipped `2017` `GG`/`XE`/`XL` non-GA booklets.
 
 ### Planned
-- **Batch B** — Hybrid / image-wrapped papers (`2020`, `2017`, `2015`).
 - **Batch C** — Pattern 4 scanned papers (`2021`, plus `9` native / `18` scanned answer keys).
 - **Batch D** — Pattern 3 scanned papers (`2019`, `2011`, `2010`).
 - **Batch E** — Patterns 1 & 2 CS only (`2009_CS`, `2008_CS`, `2007_CS`; 57 non-CS PDFs skipped).

@@ -186,6 +186,33 @@ GATE2022_XH-C4,2022,XH-C4,,4,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/questio
 GATE2022_XH-C5,2022,XH-C5,,4,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/XH-C5/XH_C5-2022.pdf,pyps/answer_keys/2022/XH_2022_key.pdf,OK,
 GATE2022_XH-C6,2022,XH-C6,,4,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/XH-C6/XH_C6-2022.pdf,pyps/answer_keys/2022/XH_2022_key.pdf,OK,
 GATE2022_XL,2022,XL,,6,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/XL/XL2022.pdf,pyps/answer_keys/2022/XL_2022_key.pdf,OK,
+GATE2020_AE,2020,AE,,4,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/AE/AE2020.pdf,pyps/question_papers/AE/AE2020.pdf,ok,2020 hybrid
+GATE2020_AG,2020,AG,,4,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/AG/AG2020.pdf,pyps/question_papers/AG/AG2020.pdf,ok,2020 hybrid
+GATE2020_AR,2020,AR,,3,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/AR/AR2020.pdf,pyps/question_papers/AR/AR2020.pdf,ok,2020 hybrid
+GATE2020_BM,2020,BM,,3,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/BM/BM2020.pdf,pyps/question_papers/BM/BM2020.pdf,ok,2020 hybrid
+GATE2020_BT,2020,BT,,3,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/BT/BT2020.pdf,pyps/question_papers/BT/BT2020.pdf,ok,2020 hybrid
+GATE2020_CE,2020,CE,,7,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/CE/2020_CE1.pdf,pyps/question_papers/CE/2020_CE1.pdf,ok,2020 hybrid
+GATE2020_CE_2,2020,CE,,8,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/CE/2020_CE2.pdf,pyps/question_papers/CE/2020_CE2.pdf,ok,2020 hybrid
+GATE2020_CH,2020,CH,,3,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/CH/CH2020.pdf,pyps/question_papers/CH/CH2020.pdf,ok,2020 hybrid
+GATE2020_CS,2020,CS,,6,3,65,100,BEGINNING,BEGINNING,1,65,10,55,pyps/question_papers/CS/2020_CS.pdf,pyps/question_papers/CS/2020_CS.pdf,ok,2020 hybrid
+GATE2020_CY,2020,CY,,2,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/CY/CY2020.pdf,pyps/question_papers/CY/CY2020.pdf,ok,2020 hybrid
+GATE2020_EC,2020,EC,,4,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/EC/EC2020.pdf,pyps/question_papers/EC/EC2020.pdf,ok,2020 hybrid
+GATE2020_EE,2020,EE,,5,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/EE/EE2020.pdf,pyps/question_papers/EE/EE2020.pdf,ok,2020 hybrid
+GATE2020_EY,2020,EY,,5,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/EY/EY2020.pdf,pyps/question_papers/EY/EY2020.pdf,ok,2020 hybrid
+GATE2020_GG,2020,GG,,4,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/GG/2020_GG.pdf,pyps/question_papers/GG/2020_GG.pdf,ok,2020 hybrid
+GATE2020_IN,2020,IN,,1,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/IN/IN2020.pdf,pyps/question_papers/IN/IN2020.pdf,ok,2020 hybrid
+GATE2020_MA,2020,MA,,3,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/MA/MA2020.pdf,pyps/question_papers/MA/MA2020.pdf,ok,2020 hybrid
+GATE2020_ME,2020,ME,,1,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/ME/ME2020_1.pdf,pyps/question_papers/ME/ME2020_1.pdf,ok,2020 hybrid
+GATE2020_ME_2,2020,ME,,2,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/ME/ME2020_2.pdf,pyps/question_papers/ME/ME2020_2.pdf,ok,2020 hybrid
+GATE2020_MN,2020,MN,,3,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/MN/MN2020.pdf,pyps/question_papers/MN/MN2020.pdf,ok,2020 hybrid
+GATE2020_MT,2020,MT,,1,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/MT/MT2020.pdf,pyps/question_papers/MT/MT2020.pdf,ok,2020 hybrid
+GATE2020_PE,2020,PE,,1,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/PE/PE2020.pdf,pyps/question_papers/PE/PE2020.pdf,ok,2020 hybrid
+GATE2020_PH,2020,PH,,1,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/PH/PH2020.pdf,pyps/question_papers/PH/PH2020.pdf,ok,2020 hybrid
+GATE2020_PI,2020,PI,,2,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/PI/PI2020.pdf,pyps/question_papers/PI/PI2020.pdf,ok,2020 hybrid
+GATE2020_ST,2020,ST,,3,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/ST/ST2020.pdf,pyps/question_papers/ST/ST2020.pdf,ok,2020 hybrid
+GATE2020_TF,2020,TF,,5,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/TF/TF2020.pdf,pyps/question_papers/TF/TF2020.pdf,ok,2020 hybrid
+GATE2020_XE,2020,XE,,3,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/XE/XE2020.pdf,pyps/question_papers/XE/XE2020.pdf,ok,2020 hybrid
+GATE2020_XL,2020,XL,,3,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/XL/XL2020.pdf,pyps/question_papers/XL/XL2020.pdf,ok,2020 hybrid
 GATE2018_AE,2018,AE,,2,3,65,100,BEGINNING,BEGINNING,0,10,10,0,pyps/question_papers/AE/AE2018.pdf,pyps/question_papers/AE/AE2018.pdf,ok,Batch A native-text; pages 1-15
 GATE2018_AG,2018,AG,,4,3,65,100,BEGINNING,BEGINNING,0,10,10,0,pyps/question_papers/AG/AG2018.pdf,pyps/question_papers/AG/AG2018.pdf,ok,Batch A native-text; pages 1-14
 GATE2018_AR,2018,AR,,4,3,65,100,BEGINNING,BEGINNING,0,10,10,0,pyps/question_papers/AR/AR2018.pdf,pyps/question_papers/AR/AR2018.pdf,ok,Batch A native-text; pages 1-16
@@ -211,6 +238,31 @@ GATE2018_PI,2018,PI,,2,3,65,100,BEGINNING,BEGINNING,0,10,10,0,pyps/question_pape
 GATE2018_TF,2018,TF,,4,3,65,100,BEGINNING,BEGINNING,0,10,10,0,pyps/question_papers/TF/TF2018.pdf,pyps/question_papers/TF/TF2018.pdf,ok,Batch A native-text; pages 1-15
 GATE2018_XE,2018,XE,,1,3,65,100,BEGINNING,BEGINNING,0,10,10,0,pyps/question_papers/XE/XE2018.pdf,pyps/question_papers/XE/XE2018.pdf,ok,Batch A native-text; pages 1-48
 GATE2018_XL,2018,XL,,1,3,65,100,BEGINNING,BEGINNING,0,10,10,0,pyps/question_papers/XL/XL2018.pdf,pyps/question_papers/XL/XL2018.pdf,ok,Batch A native-text; pages 1-31
+GATE2017_AE,2017,AE,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/AE/AE2017.pdf,pyps/question_papers/AE/AE2017.pdf,ok,2017 image-wrapped
+GATE2017_AG,2017,AG,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/AG/AG2017.pdf,pyps/question_papers/AG/AG2017.pdf,ok,2017 image-wrapped
+GATE2017_AR,2017,AR,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/AR/AR2017.pdf,pyps/question_papers/AR/AR2017.pdf,ok,2017 image-wrapped
+GATE2017_BT,2017,BT,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/BT/BT2017.pdf,pyps/question_papers/BT/BT2017.pdf,ok,2017 image-wrapped
+GATE2017_CE_S1,2017,CE,S1,,3,65,100,END,END,1,10,10,0,pyps/question_papers/CE/2017_CE1.pdf,,ok,2017 image-wrapped
+GATE2017_CE_S2,2017,CE,S2,,3,65,100,END,END,1,10,10,0,pyps/question_papers/CE/2017_CE2.pdf,pyps/question_papers/CE/2017_CE2.pdf,ok,2017 image-wrapped
+GATE2017_CH,2017,CH,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/CH/CH2017.pdf,pyps/question_papers/CH/CH2017.pdf,ok,2017 image-wrapped
+GATE2017_CS_S1,2017,CS,S1,,3,65,100,END,END,1,65,10,55,pyps/question_papers/CS/2017_CS1.pdf,,ok,2017 image-wrapped
+GATE2017_CS_S2,2017,CS,S2,,3,65,100,END,END,1,65,10,55,pyps/question_papers/CS/2017_CS2.pdf,pyps/question_papers/CS/2017_CS2.pdf,ok,2017 image-wrapped
+GATE2017_CY,2017,CY,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/CY/CY2017.pdf,,ok,2017 image-wrapped
+GATE2017_EC_S1,2017,EC,S1,,3,65,100,END,END,1,10,10,0,pyps/question_papers/EC/EC2017_1.pdf,,ok,2017 image-wrapped
+GATE2017_EC_S2,2017,EC,S2,,3,65,100,END,END,1,10,10,0,pyps/question_papers/EC/EC2017_2.pdf,pyps/question_papers/EC/EC2017_2.pdf,ok,2017 image-wrapped
+GATE2017_EE_S1,2017,EE,S1,,3,65,100,END,END,1,10,10,0,pyps/question_papers/EE/EE2017_1.pdf,pyps/question_papers/EE/EE2017_1.pdf,ok,2017 image-wrapped
+GATE2017_EE_S2,2017,EE,S2,,3,65,100,END,END,1,10,10,0,pyps/question_papers/EE/EE2017_2.pdf,pyps/question_papers/EE/EE2017_2.pdf,ok,2017 image-wrapped
+GATE2017_EY,2017,EY,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/EY/EY2017.pdf,,ok,2017 image-wrapped
+GATE2017_IN,2017,IN,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/IN/IN2017.pdf,,ok,2017 image-wrapped
+GATE2017_MA,2017,MA,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/MA/MA2017.pdf,pyps/question_papers/MA/MA2017.pdf,ok,2017 image-wrapped
+GATE2017_ME_S1,2017,ME,S1,,3,65,100,END,END,1,10,10,0,pyps/question_papers/ME/ME2017_1.pdf,,ok,2017 image-wrapped
+GATE2017_ME_S2,2017,ME,S2,,3,65,100,END,END,1,10,10,0,pyps/question_papers/ME/ME2017_2.pdf,pyps/question_papers/ME/ME2017_2.pdf,ok,2017 image-wrapped
+GATE2017_MN,2017,MN,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/MN/MN2017.pdf,pyps/question_papers/MN/MN2017.pdf,ok,2017 image-wrapped
+GATE2017_MT,2017,MT,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/MT/MT2017.pdf,pyps/question_papers/MT/MT2017.pdf,ok,2017 image-wrapped
+GATE2017_PE,2017,PE,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/PE/PE2017.pdf,pyps/question_papers/PE/PE2017.pdf,ok,2017 image-wrapped
+GATE2017_PH,2017,PH,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/PH/PH2017.pdf,pyps/question_papers/PH/PH2017.pdf,ok,2017 image-wrapped
+GATE2017_PI,2017,PI,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/PI/PI2017.pdf,pyps/question_papers/PI/PI2017.pdf,ok,2017 image-wrapped
+GATE2017_TF,2017,TF,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/TF/TF2017.pdf,pyps/question_papers/TF/TF2017.pdf,ok,2017 image-wrapped
 GATE2016_AE,2016,AE,,8,3,65,100,BEGINNING,BEGINNING,0,10,10,0,pyps/question_papers/AE/AE2016.pdf,pyps/question_papers/AE/AE2016.pdf,ok,Batch A native-text; pages 1-14
 GATE2016_AG,2016,AG,,7,3,65,100,BEGINNING,BEGINNING,0,10,10,0,pyps/question_papers/AG/AG2016.pdf,pyps/question_papers/AG/AG2016.pdf,ok,Batch A native-text; pages 1-13
 GATE2016_AR,2016,AR,,4,3,65,100,BEGINNING,BEGINNING,0,10,10,0,pyps/question_papers/AR/AR2016.pdf,pyps/question_papers/AR/AR2016.pdf,ok,Batch A native-text; pages 1-13
@@ -241,6 +293,36 @@ GATE2016_PI,2016,PI,,7,3,65,100,BEGINNING,BEGINNING,0,10,10,0,pyps/question_pape
 GATE2016_TF,2016,TF,,8,3,65,100,BEGINNING,BEGINNING,0,10,10,0,pyps/question_papers/TF/TF2016.pdf,pyps/question_papers/TF/TF2016.pdf,ok,Batch A native-text; pages 1-12
 GATE2016_XE,2016,XE,,8,3,65,100,BEGINNING,BEGINNING,0,10,10,0,pyps/question_papers/XE/XE2016.pdf,pyps/question_papers/XE/XE2016.pdf,ok,Batch A native-text; pages 1-38
 GATE2016_XL,2016,XL,,8,3,65,100,BEGINNING,BEGINNING,0,10,10,0,pyps/question_papers/XL/XL2016.pdf,pyps/question_papers/XL/XL2016.pdf,ok,Batch A native-text; pages 1-31
+GATE2015_AE,2015,AE,,,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/AE/AE2015.pdf,pyps/question_papers/AE/AE2015.pdf,ok,AE:AEROSPACE ENGINEERING  1st Feb shift2
+GATE2015_AG,2015,AG,,,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/AG/AG2015.pdf,pyps/question_papers/AG/AG2015.pdf,ok,AG: AGRICULTURAL ENGINEERING 31st  Jan shift1
+GATE2015_AR,2015,AR,,,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/AR/AR2015.pdf,pyps/question_papers/AR/AR2015.pdf,ok,AR: ARCHITECTURE AND PLANNING 31st Jan Shift1
+GATE2015_BT,2015,BT,,,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/BT/BT2015.pdf,pyps/question_papers/BT/BT2015.pdf,ok,BT: BIOTECHNOLOGY 31st Jan Shift1
+GATE2015_CE_S1,2015,CE,S1,1,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/CE/2015_CE.pdf,pyps/question_papers/CE/2015_CE.pdf,ok,CE: CIVIL ENGINEERING 8th Feb Shift1
+GATE2015_CE_S2,2015,CE,S2,2,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/CE/2015_CE.pdf,pyps/question_papers/CE/2015_CE.pdf,ok,CE: CIVIL ENGINEERING 8th Feb Shift2
+GATE2015_CH,2015,CH,,,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/CH/CH2015.pdf,pyps/question_papers/CH/CH2015.pdf,ok,CH:  CHEMICAL ENGINEERING 31st Jan Shift1
+GATE2015_CS_S1,2015,CS,S1,1,3,65,100,BEGINNING,BEGINNING,1,65,10,55,pyps/question_papers/CS/2015_CS.pdf,pyps/question_papers/CS/2015_CS.pdf,ok,CS: COMPUTER SCIENCE AND INFORMATION TECHNOLOGY 7th Feb Shif
+GATE2015_CS_S2,2015,CS,S2,2,3,65,100,BEGINNING,BEGINNING,1,65,10,55,pyps/question_papers/CS/2015_CS.pdf,pyps/question_papers/CS/2015_CS.pdf,ok,CS: COMPUTER SCIENCE AND INFORMATION TECHNOLOGY 7th Feb  Shi
+GATE2015_CS_S3,2015,CS,S3,3,3,65,100,BEGINNING,BEGINNING,1,65,10,55,pyps/question_papers/CS/2015_CS.pdf,pyps/question_papers/CS/2015_CS.pdf,ok,CS: COMPUTER SCIENCE AND INFORMATION TECHNOLOGY 8th Feb Shif
+GATE2015_CY,2015,CY,,,3,65,100,BEGINNING,BEGINNING,1,0,0,0,pyps/question_papers/CY/CY2015.pdf,,partial,
+GATE2015_EC_S1,2015,EC,S1,1,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/EC/EC2015.pdf,pyps/question_papers/EC/EC2015.pdf,ok,EC:  ELECTRONICS AND COMMUNICATION ENGINEERING 31st Jan Shif
+GATE2015_EC_S2,2015,EC,S2,2,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/EC/EC2015.pdf,pyps/question_papers/EC/EC2015.pdf,ok,EC: ELECTRONICS AND COMMUNICATION ENGINEERING 31st Jan Shift
+GATE2015_EC_S3,2015,EC,S3,3,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/EC/EC2015.pdf,pyps/question_papers/EC/EC2015.pdf,ok,EC : ELECTRONICS AND COMMUNICATION ENGINEERING 1st Feb Shift
+GATE2015_EE_S1,2015,EE,S1,1,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/EE/EE2015.pdf,pyps/question_papers/EE/EE2015.pdf,ok,EE: ELECTRICAL ENGINEERING 7th Feb Shift1
+GATE2015_EE_S2,2015,EE,S2,2,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/EE/EE2015.pdf,pyps/question_papers/EE/EE2015.pdf,ok,EE: ELECTRICAL ENGINEERING 7th Feb Shift2
+GATE2015_EY,2015,EY,,,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/EY/EY2015.pdf,pyps/question_papers/EY/EY2015.pdf,ok,EY: ECOLOGY AND EVOLUTION 31st Jan shift1
+GATE2015_GG,2015,GG,,,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/GG/2015_GG.pdf,pyps/question_papers/GG/2015_GG.pdf,ok,GG: GEOLOGY AND GEOPHYSICS  1st Feb shift2
+GATE2015_IN,2015,IN,,,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/IN/IN2015.pdf,pyps/question_papers/IN/IN2015.pdf,ok,IN: INSTRUMENTATION ENGINEERING ACTUAL 1st Feb shift2
+GATE2015_MA,2015,MA,,,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/MA/MA2015.pdf,pyps/question_papers/MA/MA2015.pdf,ok,MA: MATHEMATICS 1st Feb shift2
+GATE2015_ME_S1,2015,ME,S1,1,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/ME/ME2015.pdf,pyps/question_papers/ME/ME2015.pdf,ok,ME: MECHANICAL ENGINEERING 31st Jan Shift2
+GATE2015_ME_S2,2015,ME,S2,2,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/ME/ME2015.pdf,pyps/question_papers/ME/ME2015.pdf,ok,ME : MECHANICAL ENGINEERING 1st Feb Shift1
+GATE2015_ME_S3,2015,ME,S3,3,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/ME/ME2015.pdf,pyps/question_papers/ME/ME2015.pdf,ok,ME: MECHANICAL ENGINEERING 1st Feb shift2
+GATE2015_MN,2015,MN,,,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/MN/MN2015.pdf,pyps/question_papers/MN/MN2015.pdf,ok,MN: MINING ENGINEERING 1st Feb shift2
+GATE2015_MT,2015,MT,,,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/MT/MT2015.pdf,pyps/question_papers/MT/MT2015.pdf,ok,MT: METALLURGICAL ENGINEERING 1st Feb shift2
+GATE2015_PH,2015,PH,,,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/PH/PH2015.pdf,pyps/question_papers/PH/PH2015.pdf,ok,PH: PHYSICS 1st Feb Shift2
+GATE2015_PI,2015,PI,,,3,65,100,BEGINNING,BEGINNING,1,9,9,0,pyps/question_papers/PI/PI2015.pdf,pyps/question_papers/PI/PI2015.pdf,partial,PI : PRODUCTION AND INDUSTRIAL ENGINEERING 1st  Feb Shift2
+GATE2015_TF,2015,TF,,,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/TF/TF2015.pdf,pyps/question_papers/TF/TF2015.pdf,ok,TF: TEXTILE ENGINEERING AND FIBRE SCIENCE 1st Feb Shift2
+GATE2015_XE,2015,XE,,,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/XE/XE2015.pdf,pyps/question_papers/XE/XE2015.pdf,ok,XE: ENGINEERING SCIENCES  31st Jan Shift1
+GATE2015_XL,2015,XL,,,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/XL/XL2015.pdf,pyps/question_papers/XL/XL2015.pdf,ok,XL: LIFE SCIENCES 31st Jan Shift1
 GATE2014_AE,2014,AE,,1,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/AE/AE2014.pdf,pyps/question_papers/AE/AE2014.pdf,ok,Batch A native-text; pages 1-18
 GATE2014_AG,2014,AG,,2,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/AG/AG2014.pdf,pyps/question_papers/AG/AG2014.pdf,ok,Batch A native-text; pages 1-14
 GATE2014_AR,2014,AR,,1,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/AR/AR2014.pdf,pyps/question_papers/AR/AR2014.pdf,ok,Batch A native-text; pages 1-16

@@ -1,0 +1,65 @@
+{
+  "years_extracted": [
+    2020,
+    2017,
+    2015
+  ],
+  "elapsed_seconds": 329.28,
+  "stats": {
+    "pdfs_processed": 77,
+    "sessions_processed": 85,
+    "tech_extracted": 330,
+    "ga_raw_seen": 839,
+    "ga_unique_stored": 283,
+    "ga_duplicates_skipped": 556,
+    "ga_fuzzy_merged": 83,
+    "snapshots_saved": 1169,
+    "keys_matched": 545,
+    "keys_missing": 68,
+    "mta_count": 2
+  },
+  "ga_unique_by_year": {
+    "2020": 80,
+    "2017": 119,
+    "2015": 84
+  },
+  "technical_by_paper": {
+    "GATE2020_CS": 55,
+    "GATE2017_CS_S1": 55,
+    "GATE2017_CS_S2": 55,
+    "GATE2015_CS_S1": 55,
+    "GATE2015_CS_S2": 55,
+    "GATE2015_CS_S3": 55
+  },
+  "warnings_count": 2,
+  "warnings": [
+    {
+      "paper_id": "GATE2015_CY",
+      "pdf": "pyps/question_papers/CY/CY2015.pdf",
+      "warning": "Expected 10 GA Qs, found 0"
+    },
+    {
+      "paper_id": "GATE2015_PI",
+      "pdf": "pyps/question_papers/PI/PI2015.pdf",
+      "warning": "Expected 10 GA Qs, found 9"
+    }
+  ],
+  "db_totals_after_merge": {
+    "papers": 403,
+    "questions_total": 2433,
+    "questions_technical": 1375,
+    "questions_ga": 1058,
+    "keys_final": 1013,
+    "keys_integrated": 1222,
+    "keys_missing": 198
+  },
+  "csv_row_counts": {
+    "papers.csv": 403,
+    "questions_technical.csv": 1375,
+    "questions_ga.csv": 1058,
+    "questions_all.csv": 2433,
+    "answer_keys.csv": 2433,
+    "question_appearances.csv": 5316,
+    "master_with_answers.csv": 2433
+  }
+}

@@ -325,6 +325,7 @@ def parse_integrated_keys_for_pages(
     year: int,
     source_key_pdf: str,
     booklet_code: str = "A",
+    normalize_to_65: Optional[bool] = None,
 ) -> List[KeyEntry]:
     """Extract integrated answer key entries from a slice of pages in a PDF document."""
     text = "\n".join(doc[i].get_text("text") for i in page_indices if 0 <= i < len(doc))
@@ -332,12 +333,13 @@ def parse_integrated_keys_for_pages(
         return []
     if year == 2012:
         return _extract_2012_from_text(text, source_key_pdf, booklet_code=booklet_code)
+    norm_65 = (year != 2017) if normalize_to_65 is None else normalize_to_65
     if year == 2014:
-        return _extract_2014_from_text(text, source_key_pdf, normalize_to_65=True)
+        return _extract_2014_from_text(text, source_key_pdf, normalize_to_65=norm_65)
     # 2016, 2017, 2018, 2020 (and fallback for others)
-    entries = _extract_2018_2016_2020_from_text(text, source_key_pdf, normalize_to_65=True)
+    entries = _extract_2018_2016_2020_from_text(text, source_key_pdf, normalize_to_65=norm_65)
     if not entries:
-        entries = _extract_2014_from_text(text, source_key_pdf, normalize_to_65=True)
+        entries = _extract_2014_from_text(text, source_key_pdf, normalize_to_65=norm_65)
     return entries
 
 

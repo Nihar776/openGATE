@@ -6390,6 +6390,628 @@ Using this translation scheme, the computed value of
 S
 for root of the parse tree
 for the expression 20#10%5#8%2%2 is _____________.",,,,,0,,,,,,a0a693e0c2048c2bc0468a1c1dadff497ccc46a43336bd095d69634e6e45b4da,pyps/question_papers/CS/2022_CS.pdf,41,41,1,native_text,
+TECH_GATE2020_CS_Q11,TECHNICAL,2020,CS,,6,11,MCQ,1,"Consider the functions
+Q.NO. 1
+1.
+—X
+11.
+x2 — sin x
+111.
+Which of the above functions is/are increasing everywhere in [0,1]?","Ill only
+11 only",11 and Ill only,I and Ill only,,1,,,,,,717769dee034b6c0,pyps/question_papers/CS/2020_CS.pdf,3,3,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q11.png
+TECH_GATE2020_CS_Q12,TECHNICAL,2020,CS,,6,12,MCQ,1,"Q.NO. 2
+-T(nl 0+1, and
+For parameters a and b, both of which are 0(1), T(n)—
+Then T (n) is
+logb n)
+(A)
+(B)
+loga n)
+(C)
+log2 n)
+(D)",,,,,1,,,,,,4c94e98f45e72192,pyps/question_papers/CS/2020_CS.pdf,3,4,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q12.png
+TECH_GATE2020_CS_Q13,TECHNICAL,2020,CS,,6,13,MCQ,1,"Consider the following statements.
+Q.NO. 3
+I.
+Daisy chaining is used to assign priorities in attending interrupts.
+11.
+When a device raises a vectored interrupt, the CPU does polling to identify
+the source of interrupt.
+111.
+In polling, the CPU periodically checks the status bits to know if any device
+needs its attention.
+IV.
+During DMA, both the CPU and DMA controller can be bus masters at the
+same time.
+Which of the above statements is/are TRUE?
+I and 11 only",I and IV only,I and Ill only,Ill only,,1,,,,,,bd1b14d641629af1,pyps/question_papers/CS/2020_CS.pdf,4,4,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q13.png
+TECH_GATE2020_CS_Q14,TECHNICAL,2020,CS,,6,14,MCQ,1,"Consider the following data path diagram.
+Q.NO. 4
+BUS
+TEMPI
+MAR
+MDR
+RO
+PC
+RI
+TEMP2
+ALU
+TO Memory
+Consider an instruction: RO RI + R2. The following steps are used to execute
+it over the given data path. Assume that PC is incremented appropriately. The
+subscripts r and w indicate read and write operations, respectively.
+1.
+R2r, TEMPIr, ALUadd, TEMP2w
+2.
+Rir, TEMPIw
+3.
+pcr, MARw, MEMr
+4.
+TEMP2r, ROW
+5.
+MDRr, IRw
+Which one of the following is the correct order of execution of the above steps?
+(A)
+(B)
+(C)
+(D)",,,,,1,,,,,,f442536b96599923,pyps/question_papers/CS/2020_CS.pdf,4,5,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q14.png
+TECH_GATE2020_CS_Q15,TECHNICAL,2020,CS,,6,15,MCQ,1,"The preorder traversal of a binary search tree is 15, IO, 12, 11, 20, 18, 16, 19.
+Q. No.
+5
+Which one of the following is the postorder traversal of the tree?
+10, 11, 12, 15, 16, 18, 19, 20
+(A)
+(B)
+11, 12, 10, 16, 19, 18, 20, 15
+20, 19, 18, 16, 15, 12, 11, 10
+(C)
+19, 16, 18, 20, 11, 12, 10, 15
+(D)",,,,,1,,,,,,fd928edb52c01741,pyps/question_papers/CS/2020_CS.pdf,5,5,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q15.png
+TECH_GATE2020_CS_Q16,TECHNICAL,2020,CS,,6,16,MCQ,1,"What is the worst case time complexity of inserting n2 elements into an AVL-tree
+Q.NO. 6
+with n elements initially?
+0(n4)
+(A)
+(B)
+0012)
+0(n210g n)
+(C)
+0013)
+(D)",,,,,1,,,,,,b1fb74440d8f28ee,pyps/question_papers/CS/2020_CS.pdf,5,5,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q16.png
+TECH_GATE2020_CS_Q17,TECHNICAL,2020,CS,,6,17,MCQ,1,"Which one of the following regular expressions represents the set of all binary
+Q.NO. 7
+strings with an odd number of 1 's?
+(A)
+(B)
+(C)
+(D)",,,,,1,,,,,,468ccfb1c6de0434,pyps/question_papers/CS/2020_CS.pdf,5,5,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q17.png
+TECH_GATE2020_CS_Q18,TECHNICAL,2020,CS,,6,18,MCQ,1,"Consider the following statements.
+Q.NO. 8
+1.
+If LI U 142 is regular, then both LI and 142 must be regular.
+11. The class of regular languages is closed under infinite union.
+Which of the above statements is/are TRUE?
+I only
+(A)
+(B)
+11 only
+(C)
+Both I and 11
+Neither I nor 11
+(D)",,,,,1,,,,,,12ea362b607e3109,pyps/question_papers/CS/2020_CS.pdf,5,5,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q18.png
+TECH_GATE2020_CS_Q19,TECHNICAL,2020,CS,,6,19,MCQ,1,"Consider the following statements.
+Q.NO. 9
+I.
+Symbol table is accessed only during lexical analysis and syntax analysis.
+11.
+Compilers for programming languages that support recursion necessarily
+need heap storage for memory allocation in the run-time environment.
+111.
+Errors violating the condition 'any variable must be declared before its
+use ' are detected during syntax analysis.
+Which of the above statements is/are TRUE?
+I only",I and Ill only,11 only,"None of I, 11, and Ill",,1,,,,,,25c151b000e1eac2,pyps/question_papers/CS/2020_CS.pdf,5,5,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q19.png
+TECH_GATE2020_CS_Q20,TECHNICAL,2020,CS,,6,20,MCQ,1,"Q.NO. 10
+Consider the language L
+= {an In 2 0) u (anbn In 2 0)
+and the following
+statements.
+I.
+L is deterministic context-free.
+11.
+L is context-free but not deterministic context-free.
+111.
+L is not LL(k) for any k.
+Which of the above statements is/are TRUE?",I only,11 only,"I and Ill only
+Ill only",,1,,,,,,f6f9bd7cc9c01b2f,pyps/question_papers/CS/2020_CS.pdf,5,6,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q20.png
+TECH_GATE2020_CS_Q21,TECHNICAL,2020,CS,,6,21,MCQ,1,"Consider allocation of memory to a new process. Assume that none of the existing
+Q.NO. 11
+holes in the memory will exactly fit the process's memory requirement. Hence, a
+new hole of smaller size will be created if allocation is made in any of the existing
+holes. Which one of the following statements is TRUE?
+The hole created by first fit is always larger than the hole created by next fit.
+(A)
+The hole created by worst fit is always larger than the hole created by first fit.
+(B)
+(C)
+The hole created by best fit is never larger than the hole created by first fit.
+(D)
+The hole created by next fit is never larger than the hole created by best fit.",,,,,1,,,,,,2892e46c68169966,pyps/question_papers/CS/2020_CS.pdf,6,6,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q21.png
+TECH_GATE2020_CS_Q22,TECHNICAL,2020,CS,,6,22,MCQ,1,"Consider the following statements about process state transitions for a system
+Q.NO. 12
+using preemptive scheduling.
+I.
+A running process can move to ready state.
+11.
+A ready process can move to running state.
+111.
+A blocked process can move to running state.
+IV.
+A blocked process can move to ready state.
+Which of the above statements are TRUE?
+I, 11, and Ill only",11 and Ill only,"I, 11, and IV only","1, 11, 111, and IV",,1,,,,,,f944d11075d817e2,pyps/question_papers/CS/2020_CS.pdf,6,6,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q22.png
+TECH_GATE2020_CS_Q23,TECHNICAL,2020,CS,,6,23,MCQ,1,"Q.NO. 13
+Consider a relational database containing the following schemas.
+Catalo ue
+Su liers
+cost
+location
+sno
+pno
+sno
+sname
+150
+Sl
+M/s Royal furniture
+Delhi
+50
+S2
+Ws Balaji furniture
+Bangalore
+Sl
+100
+Ws Premium furniture
+Chennai
+200
+Parts
+250
+pno
+pname
+part_spec
+250
+150
+Table
+Wood
+P2
+Chair
+wood
+300
+Table
+Steel
+250
+P4
+Almirah
+Steel
+Almirah
+Wood
+The primary key of each table is indicated by underlining the constituent fields.
+SELECT s . sno, s. snarne
+FROM
+Suppliers s, Catalogue c
+WHERE
+s. sno
+= c. sno AND
+cost > (SELECT AVG (cost)
+FROM Catalogue
+WHERE pno
+GROUP BY pno) ;
+The number of rows returned by the above SQL query is
+(A)
+4
+5
+(B)
+(C)
+2
+(D)",,,,,1,,,,,,3b4d6cf9f38ee682,pyps/question_papers/CS/2020_CS.pdf,6,7,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q23.png
+TECH_GATE2020_CS_Q24,TECHNICAL,2020,CS,,6,24,MCQ,1,"Which one of the following is used to represent the supporting many-one
+Q. No.
+14
+relationships of a weak entity set in an entity-relationship diagram?
+Diamonds with double/bold border
+(A)
+Rectangles with double/bold border
+(B)
+Ovals with double/bold border
+(C)
+(D)
+Ovals that contain underlined identifiers",,,,,1,,,,,,40a10a749620b220,pyps/question_papers/CS/2020_CS.pdf,7,7,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q24.png
+TECH_GATE2020_CS_Q25,TECHNICAL,2020,CS,,6,25,MCQ,1,"Consider the following statements about the functionality of an IP based router.
+Q.NO. 15
+I.
+A router does not modify the IP packets during forwarding.
+11.
+It is not necessary for a router to implement any routing protocol.
+111.
+A router should reassemble IP fragments if the MTU of the outgoing link is
+larger than the size of the incoming IP packet.
+Which of the above statements is/are TRUE?
+I and 11 only
+(A)
+(B)
+I only
+(C)
+11 and Ill only
+(D)
+11 only",,,,,1,,,,,,43b926fd5fc202bf,pyps/question_papers/CS/2020_CS.pdf,7,7,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q25.png
+TECH_GATE2020_CS_Q26,TECHNICAL,2020,CS,,6,26,MCQ,1,"What is the worst case time complexity of inserting n elements into an empty
+Q. No.
+16
+linked list, if the linked list needs to be maintained in sorted order?",001),log n),"0(n2)
+0(1)",,1,,,,,,d78cf9782428f244,pyps/question_papers/CS/2020_CS.pdf,7,8,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q26.png
+TECH_GATE2020_CS_Q27,TECHNICAL,2020,CS,,6,27,NAT,1,"Q.NO. 17 Let R be the set of all binary relations on the set Suppose a relation is
+chosen from R at random. The probability that the chosen relation is reflexive
+(round off to 3 decimal places) is _",,,,,1,,,,,,0ffccad7b4c9be49,pyps/question_papers/CS/2020_CS.pdf,8,8,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q27.png
+TECH_GATE2020_CS_Q28,TECHNICAL,2020,CS,,6,28,NAT,1,"Q.NO. 18 Let G be a group of 35 elements. Then the largest possible size ofa subgroup of G
+other than G itself is",,,,,1,,,,,,566fe09ab111476d,pyps/question_papers/CS/2020_CS.pdf,8,8,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q28.png
+TECH_GATE2020_CS_Q29,TECHNICAL,2020,CS,,6,29,NAT,1,"A multiplexer is placed between a group of 32 registers and an accumulator to
+Q.NO. 19
+regulate data movement such that at any given point in time the content of only
+one register will move to the accumulator. The minimum number of select lines
+needed for the multiplexer is",,,,,1,,,,,,8c8fb8470638eb09,pyps/question_papers/CS/2020_CS.pdf,8,8,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q29.png
+TECH_GATE2020_CS_Q30,TECHNICAL,2020,CS,,6,30,NAT,1,"Q.NO. 20 If there are m input lines and n output lines for a decoder that is used to uniquely
+address a byte addressable 1 KB RAM, then the minimum value of m + n is",,,,,1,,,,,,ea4df31b80d347f9,pyps/question_papers/CS/2020_CS.pdf,8,8,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q30.png
+TECH_GATE2020_CS_Q31,TECHNICAL,2020,CS,,6,31,NAT,1,"A direct mapped cache memory of 1 MB has a block size of 256 bytes. The cache
+Q.NO. 21
+has an access time of 3 ns and a hit rate of 94%. During a cache miss, it takes
+20 ns to bring the first word of a block from the main memory, while each
+subsequent word takes 5 ns. The word size is 64 bits. The average memory access
+time in ns (round off to I decimal place) is _",,,,,1,,,,,,a38aae8dd6fc3d36,pyps/question_papers/CS/2020_CS.pdf,8,8,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q31.png
+TECH_GATE2020_CS_Q32,TECHNICAL,2020,CS,,6,32,NAT,1,"Consider the following C program.
+Q.NO. 22
+#include <stdio.
+int main()
+int a [4]
+5},
+{6,
+10},
+{11,
+12, 13,
+14, 15},
+u6,
+17, 18
+19, 20}};
+return (0) ;
+The output of the program is",,,,,1,,,,,,7ca42b920c3c0897,pyps/question_papers/CS/2020_CS.pdf,8,8,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q32.png
+TECH_GATE2020_CS_Q33,TECHNICAL,2020,CS,,6,33,NAT,1,"Consider a double hashing scheme in which the primary hash function is
+Q.NO. 23
+hl(k) =kmod 23, and the secondary hash function is mod 19).
+Assume that the table size is 23. Then the address returned by probe I in the probe
+sequence (assume that the probe sequence begins at probe O) for key value k = 90
+is",,,,,1,,,,,,f9c58211ae2c4fe3,pyps/question_papers/CS/2020_CS.pdf,8,8,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q33.png
+TECH_GATE2020_CS_Q34,TECHNICAL,2020,CS,,6,34,NAT,1,"Q.NO. 24
+Consider the following grammar.
+The number of reduction steps taken by a bottom-up parser while accepting the
+string aaadbbb is",,,,,1,,,,,,a8b9c1a0db6396f4,pyps/question_papers/CS/2020_CS.pdf,8,9,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q34.png
+TECH_GATE2020_CS_Q35,TECHNICAL,2020,CS,,6,35,NAT,1,"Assume that you have made a request for a web page through your web browser
+Q.NO. 25
+to a web server. Initially the browser cache is empty. Further, the browser is
+configured to send HTTP requests in non-persistent mode. The web page contains
+text and five very small images. The minimum number of TCP connections
+required to display the web page completely in your browser is
+Q26 -
+Q55 carry two marks each.",,,,,1,,,,,,c1b53aafcb99b210,pyps/question_papers/CS/2020_CS.pdf,9,9,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q35.png
+TECH_GATE2020_CS_Q36,TECHNICAL,2020,CS,,6,36,MCQ,2,"Which of the following languages are undecidable? Note that (M) indicates
+Q.NO. 26
+encoding of the Turing machine M.
+LI = {(M)I L(M) = Ø)
+L2 = w, M on input w reaches state q in exactly 100 steps)
+143 = {(M)I L(M) is not recursive)
+= {(M)I L(M) contains at least 21 members)
+LI, L3, and 144 only
+(A)
+(B)
+LI and 103 only
+(C)
+142 and L3 only
+(D)
+102, L3, and L4 only",,,,,1,,,,,,a035f43dfde44dc7,pyps/question_papers/CS/2020_CS.pdf,9,9,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q36.png
+TECH_GATE2020_CS_Q37,TECHNICAL,2020,CS,,6,37,MCQ,2,"Let A and B be two n x n matrices over real numbers. Let rank(M) and det(M)
+Q.NO. 27
+denote the rank and determinant of a matrix M, respectively. Consider the
+following statements.
+I.
+rank(AB) = rank(A) rank(B)
+det(AB) = det(A) det(B)
+11.
+111.
+rank(A + B) rank(A) + rank(B)
+IV.
+det(A + B) det(A) + det(B)
+Which of the above statements are TRUE?
+I and 11 only",I and IV only,11 and Ill only,Ill and IV only,,1,,,,,,3d6eeb11a1a3dad1,pyps/question_papers/CS/2020_CS.pdf,9,9,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q37.png
+TECH_GATE2020_CS_Q38,TECHNICAL,2020,CS,,6,38,MCQ,2,"Q.NO. 28
+Consider the Boolean function z(a, b, c).
+a
+z
+b
+Which one of the following minterm lists represents the circuit given above?
+(A)
+(B)
+(C)
+(D)",,,,,1,,,,,,5d452df93173631a,pyps/question_papers/CS/2020_CS.pdf,9,10,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q38.png
+TECH_GATE2020_CS_Q39,TECHNICAL,2020,CS,,6,39,MCQ,2,"Consider three registers RI, R2, and R3 that store numbers in IEEE-754 single
+Q.NO. 29
+precision floating point format. Assume that RI and R2 contain the values (in
+hexadecimal notation) Ox422000()O and OxCI 200000, respectively.
+RI
+If R3
+what is the value stored in R3?
+R2
+Ox40800000
+(A)
+OxC0800000
+(B)
+(C)
+ox83400000
+OxC8500000
+(D)",,,,,1,,,,,,ea14003e829d4011,pyps/question_papers/CS/2020_CS.pdf,10,10,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q39.png
+TECH_GATE2020_CS_Q40,TECHNICAL,2020,CS,,6,40,MCQ,2,"A computer system with a word length of 32 bits has a 16 MB byte-addressable
+Q.NO. 30
+main memory and a 64 KB, 4-way set associative cache memory with a block size
+of 256 bytes. Consider the following four physical addresses represented in
+hexadecimal notation.
+A1 = Ox42C8A4, A2=Ox546888, A3=Ox6A289C,
+A4 = Ox5E4880
+Which one of the following is TRUE?
+A1 and A4 are mapped to different cache sets.",A2 and A3 are mapped to the same cache set.,A3 and A4 are mapped to the same cache set.,A1 and A3 are mapped to the same cache set.,,1,,,,,,c1c086fc04b6dcd7,pyps/question_papers/CS/2020_CS.pdf,10,10,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q40.png
+TECH_GATE2020_CS_Q41,TECHNICAL,2020,CS,,6,41,MCQ,2,"Let G = (V, E) be a weighted undirected graph and let T be a Minimum
+Q.NO. 31
+Spanning Tree (MST) of G maintained using adjacency lists. Suppose a new
+weighted edge (u, v) E V x V is added to G. The worst case time complexity of
+determining if T is still an MST of the resultant graph is
++ IVI)
+(A)
+O(IEIIVI)
+(B)
+O(IEI log WI)
+(C)
+(D)",,,,,1,,,,,,7c108d51b53e7ac5,pyps/question_papers/CS/2020_CS.pdf,10,11,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q41.png
+TECH_GATE2020_CS_Q42,TECHNICAL,2020,CS,,6,42,MCQ,2,"Consider the following languages.
+Q.NO. 32
+LI = {wxyx I w, x, y e (O + 1)+)
+142 = {xy x, y (a + IXI = lyl,x
+Which one of the following is TRUE?
+LI is regular and 102 is context-free.
+(A)
+(B)
+LI is context-free but not regular and L2 is context-free.
+(C)
+Neither LI nor 142 is context-free.
+(D)
+LI is context-free but 102 is not context-free.",,,,,1,,,,,,87a8f9cdfd279941,pyps/question_papers/CS/2020_CS.pdf,11,11,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q42.png
+TECH_GATE2020_CS_Q43,TECHNICAL,2020,CS,,6,43,MCQ,2,"Consider the productions A PQ and X Y. Each of the five non-terminals A,
+Q.NO. 33
+P, Q, X, and Y has two attributes: s is a synthesized attribute, and i is an inherited
+attribute. Consider the following rules.
+Rule 1: P.i = A.i + 2, Q.i = P.i + A.i, and As = P.s + Q.S
+Rule 2: X.i = A.i + and Y.i = + A.i
+Which one of the following is TRUE?
+Both Rule 1 and Rule 2 are L-attributed.",Only Rule I is L-attributed.,Only Rule 2 is L-attributed.,Neither Rule 1 nor Rule 2 is L-attributed.,,1,,,,,,84631f8d3d61d34a,pyps/question_papers/CS/2020_CS.pdf,11,11,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q43.png
+TECH_GATE2020_CS_Q44,TECHNICAL,2020,CS,,6,44,MCQ,2,"Each of a set of n processes executes the following code using two semaphores
+Q.NO. 34
+a and b initialized to I and O, respectively. Assume that count is a shared
+variable initialized to O and not used in CODE SECTION P.
+CODE SECTION P
+wait (a); count=count+l;
+if (count==n) signal (b) ;
+signal (a); wait (b); signal (b) ;
+CODE SECTION Q
+What does the code achieve?
+It ensures that no process executes CODE SECTION Q before every process has","finished CODE SECTION P.
+It ensures that at most two processes are in CODE SECTION Q at any time.",It ensures that all processes execute CODE SECTION P mutually exclusively.,It ensures that at most n—l processes are in CODE SECTION P at any time.,,1,,,,,,cf5ee5d03da8982b,pyps/question_papers/CS/2020_CS.pdf,11,11,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q44.png
+TECH_GATE2020_CS_Q45,TECHNICAL,2020,CS,,6,45,MCQ,2,"Q.NO. 35
+Consider the following five disk access requests of the form (request id, cylinder
+number) that are present in the disk scheduler queue at a given time.
+(P, 155), (Q, 85), (R, 110), (S, 30), (T, 115)
+Assume the head is positioned at cylinder 100. The scheduler follows Shortest
+Seek Time First scheduling to service the requests.
+Which one of the following statements is FALSE?","T is serviced before P.
+Q is serviced after S, but before T.",The head reverses its direction of movement between servicing of Q and P.,R is serviced before P.,,1,,,,,,51c6bcc68130861e,pyps/question_papers/CS/2020_CS.pdf,11,12,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q45.png
+TECH_GATE2020_CS_Q46,TECHNICAL,2020,CS,,6,46,MCQ,2,"Consider a relational table R that is in 3NF, but not in BCNF. Which one of the
+Q.NO. 36
+following statements is TRUE?
+R has a nontrivial functional dependency X —Y A, where X is not a superkey","and A is a prime attribute.
+R has a nontrivial functional dependency X —Y A, where X is not a superkey",and A is a non-prime attribute and X is not a proper subset of any key.,"R has a nontrivial functional dependency X —s A, where X is not a superkey
+and A is a non-prime attribute and X is a proper subset of some key.",A cell in R holds a set instead of an atomic value.,1,,,,,,415f6b2e0487ea1d,pyps/question_papers/CS/2020_CS.pdf,12,12,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q46.png
+TECH_GATE2020_CS_Q47,TECHNICAL,2020,CS,,6,47,MCQ,2,"Consider a schedule of transactions
+Tl and
+Q.NO. 37
+RC
+WI)
+WB
+Commit
+WB
+wc
+Commit
+Here, RX stands for ""Read(X)"" and WX stands for ""Write(X)"". Which one of the
+following schedules is conflict equivalent to the above schedule?","RA
+RC
+WI)
+WB
+Commit
+RB
+WB
+RI)
+Commit","RA
+RC
+WI)
+WB
+Commit
+WB
+wc
+Commit","RC
+WI)
+WB
+Commit
+RB
+WB
+Commit","RC
+WD
+WB
+Commit
+WB
+RI)
+Commit",1,,,,,,80f43e9af86e5a34,pyps/question_papers/CS/2020_CS.pdf,12,12,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q47.png
+TECH_GATE2020_CS_Q48,TECHNICAL,2020,CS,,6,48,MCQ,2,"Q.NO. 38
+An organization requires a range of IP addresses to assign one to each of its 1500
+computers. The organization has approached an Internet Service Provider (ISP)
+for this task. The ISP uses CIDR and serves the requests from the available IP
+address space 202.61.0.0/17. The ISP wants to assign an address space to the
+organization which will minimize the number of routing entries in the ISP's router
+using route aggregation. Which of the following address spaces are potential
+candidates from which the ISP can allot any one to the organization?
+1.
+202.61.84.0/21
+11.
+202.61.104.0/21
+111.
+202.61.64.0/21
+lv.
+202.61.144.0/21","I and 11 only
+11 and Ill only",Ill and IV only,I and IV only,,1,,,,,,f1544fb382944882,pyps/question_papers/CS/2020_CS.pdf,12,13,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q48.png
+TECH_GATE2020_CS_Q49,TECHNICAL,2020,CS,,6,49,MCQ,2,"Which one of the following predicate formulae is NOT logically valid?
+Q.NO. 39
+Note that W is a predicate formula without any free occurrence of x.",Vx(p(x) V W) Vx p(x) V W,3x(p(x) A W) 3x p(x) A W,— Vx p(x) W,"3x(p(x) —i W)
+Vx p(x) W",1,,,,,,292e6db40f8ab6b2,pyps/question_papers/CS/2020_CS.pdf,13,13,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q49.png
+TECH_GATE2020_CS_Q50,TECHNICAL,2020,CS,,6,50,MCQ,2,"Let G = (V, E) be a directed, weighted graph with weight function
+Q.NO. 40
+For some functionf:V •R, for each edge (u, v) E, define w'(u,v) as
+w(u, v) + f (u) — f
+Which one of the options completes the following sentence so that it is TRUE?
+""The shortest paths in G under w are shortest paths under w' too,",for every f : V R,"if and only if Vu e V, f (u) is positive
+if and only if Vu e V, f (u) is negative",if and only if f (u) is the distance from s to u in the graph obtained by adding a,new vertex s to G and edges of zero weight from s to every vertex of G,1,,,,,,5c68617082e31f3a,pyps/question_papers/CS/2020_CS.pdf,13,13,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q50.png
+TECH_GATE2020_CS_Q51,TECHNICAL,2020,CS,,6,51,MCQ,2,"In a balanced binary search tree with n elements, what is the worst case time
+Q.NO. 41
+complexity of reporting all elements in range [a, b]? Assume that the number of
+reported elements is k.",O(logn),O(logn + k),log n),log k),1,,,,,,d86944f1e1d88154,pyps/question_papers/CS/2020_CS.pdf,13,13,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q51.png
+TECH_GATE2020_CS_Q52,TECHNICAL,2020,CS,,6,52,NAT,2,"Q.NO. 42 The number of permutations of the characters in LILAC so that no character
+appears in its original position, if the two L's are indistinguishable, is",,,,,1,,,,,,7f4aa1523aa2136d,pyps/question_papers/CS/2020_CS.pdf,13,14,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q52.png
+TECH_GATE2020_CS_Q53,TECHNICAL,2020,CS,,6,53,NAT,2,"Consider a non-pipelined processor operating at 2.5 GHz. It takes 5 clock cycles
+Q.NO. 43
+to complete an instruction. You are going to make a 5-stage pipeline out of this
+processor. Overheads associated with pipelining force you to operate the pipelined
+processor at 2 GHz. In a given program, assume that 30% are memory
+instructions, 60% are ALU instructions and the rest are branch instructions.
+5% of the memory instructions cause stalls of 50 clock cycles each due to cache
+misses and 50% of the branch instructions cause stalls of 2 cycles each. Assume
+that there are no stalls associated with the execution of ALU instructions. For this
+program, the speedup achieved by the pipelined processor over the non-pipelined
+processor (round off to 2 decimal places) is",,,,,1,,,,,,6e1dfc1fac65f83c,pyps/question_papers/CS/2020_CS.pdf,14,14,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q53.png
+TECH_GATE2020_CS_Q54,TECHNICAL,2020,CS,,6,54,NAT,2,"A processor has 64 registers and uses 16-bit instruction format. It has two types of
+Q.NO. 44
+instructions: I-type and R-type. Each I-type instruction contains an opcode, a
+register name, and a 4-bit immediate value. Each R-type instruction contains an
+opcode and two register names. If there are 8 distinct I-type opcodes, then the
+maximum number of distinct R-type opcodes is",,,,,1,,,,,,01e6090c0811051b,pyps/question_papers/CS/2020_CS.pdf,14,14,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q54.png
+TECH_GATE2020_CS_Q55,TECHNICAL,2020,CS,,6,55,NAT,2,"Q.NO. 45 For n > 2, let a E be a non-zero vector. Suppose that x is chosen
+uniformly at random from Then, the probability that aiXi is an odd
+number is",,,,,1,,,,,,f8ed52b932ffcd3c,pyps/question_papers/CS/2020_CS.pdf,14,14,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q55.png
+TECH_GATE2020_CS_Q56,TECHNICAL,2020,CS,,6,56,NAT,2,"Consider the following C functions.
+Q.NO. 46
+int funl (int
+n)
+int fun2 (int
+n)
+static int
+o;
+static int
+O;
+if (n > 0)
+if (n > 0)
+funl (n) ;
+funl (n—l) ;
+fun2 (n—l) ;
+return (i) ;
+return (i) ;
+The return value of fun2 (5) is",,,,,1,,,,,,6da2c47951edb381,pyps/question_papers/CS/2020_CS.pdf,14,14,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q56.png
+TECH_GATE2020_CS_Q57,TECHNICAL,2020,CS,,6,57,NAT,2,"Q.NO. 47 Consider the array representation ofa binary min-heap containing 1023 elements.
+The minimum number of comparisons required to find the maximum in the heap
+is",,,,,1,,,,,,edacacb6a977947b,pyps/question_papers/CS/2020_CS.pdf,14,14,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q57.png
+TECH_GATE2020_CS_Q58,TECHNICAL,2020,CS,,6,58,NAT,2,"Q.NO. 48
+Consider the following C functions.
+int tob (int b, int* arr) {
+int pp(int a, int b)
+int i;
+int arr[20];
+for (1=0; b>0; i + + ) {
+int i, tot
+len;
+ex,
+ex = a;
+len = tob (b,arr) ;
+for (1=0; i<len; i++) {
+if (arr[i]
+return (i) ;
+tot tot * ex;
+ex * ex;
+return (tot) ;
+The value returned by pp ( 3 , 4 )
+is",,,,,1,,,,,,89be2dc4d15ad1a7,pyps/question_papers/CS/2020_CS.pdf,14,15,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q58.png
+TECH_GATE2020_CS_Q59,TECHNICAL,2020,CS,,6,59,NAT,2,"Q. No. 49
+Consider a graph G = (V, E), where V —
+j 100), and weight of the edge (Vi,vj) is li —jl. The weight of minimum
+spanning tree of G is",,,,,1,,,,,,59229f5891417bf8,pyps/question_papers/CS/2020_CS.pdf,15,15,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q59.png
+TECH_GATE2020_CS_Q60,TECHNICAL,2020,CS,,6,60,NAT,2,"Consider the
+following set of processes, assumed
+to have arrived at time O.
+Q.NO. 50
+Consider the
+CPU scheduling algorithms Shortest
+Job First (SJF) and Round
+are scheduled in the order
+Robin (RR).
+For RR, assume that the processes
+PPPP
+Processes
+Burst time (in ms) 8
+7
+2
+4
+If the time quantum for RR is 4 ms, then the absolute value of the difference
+between the average turnaround times (in ms) of SJF and RR (round off to 2
+decimal places) is",,,,,1,,,,,,305679b04241cea5,pyps/question_papers/CS/2020_CS.pdf,15,15,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q60.png
+TECH_GATE2020_CS_Q61,TECHNICAL,2020,CS,,6,61,NAT,2,"Q. No. 51 Consider the following language.
+L = {x E {a, number of a's in x is divisible by 2 but not divisible by 3)
+The minimum number of states in a DFA that accepts L is",,,,,1,,,,,,7e8c45f48f7da680,pyps/question_papers/CS/2020_CS.pdf,15,15,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q61.png
+TECH_GATE2020_CS_Q62,TECHNICAL,2020,CS,,6,62,NAT,2,"Graph G is obtained by adding vertex s to K34 and making s adjacent to every
+Q.NO. 52
+vertex of K34. The minimum number of colours required to edge-colour G
+is",,,,,1,,,,,,74af94691662c3d3,pyps/question_papers/CS/2020_CS.pdf,15,15,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q62.png
+TECH_GATE2020_CS_Q63,TECHNICAL,2020,CS,,6,63,NAT,2,"Q.NO. 53
+Consider a paging system that uses I-level page table residing in main memory
+and a TLB for address translation. Each main memory access takes 100 ns and
+TLB lookup takes 20 ns. Each page transfer to/from the disk takes 5000 ns.
+Assume that the TLB hit ratio is 95%, page fault rate is 10%. Assume that for
+20% of the total page faults, a dirty page has to be written back to disk before the
+required page is read in from disk. TLB update time is negligible. The average
+memory access time in ns (round off to I decimal places) is",,,,,1,,,,,,adbe756b08e12cf6,pyps/question_papers/CS/2020_CS.pdf,15,16,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q63.png
+TECH_GATE2020_CS_Q64,TECHNICAL,2020,CS,,6,64,NAT,2,"Consider a database implemented using B+ tree for file indexing and installed on
+Q.NO. 54
+a disk drive with block size of 4 KB. The size of search key is 12 bytes and the
+size of tree/disk pointer is 8 bytes. Assume that the database has one million
+records. Also assume that no node of the B+ tree and no records are present
+initially in main memory. Consider that each record fits into one disk block. The
+minimum number of disk accesses required to retrieve any record in the database
+is",,,,,1,,,,,,42aa2fe2ec2da1c4,pyps/question_papers/CS/2020_CS.pdf,16,16,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q64.png
+TECH_GATE2020_CS_Q65,TECHNICAL,2020,CS,,6,65,NAT,2,"Consider a TCP connection between a client and a server with the following
+Q.NO. 55
+specifications: the round trip time is 6 ms, the size of the receiver advertised
+window is 50 KB, slow-start threshold at the client is 32 KB, and the maximum
+segment size is 2 KB. The connection is established at time t = 0. Assume that
+there are no timeouts and errors during transmission. Then the size of the
+congestion window (in KB) at time t + 60 ms after all acknowledgements are
+processed is
+Copyright : GATE 2020, IIT Delhi",,,,,1,,,,,,90b402b4c90829f6,pyps/question_papers/CS/2020_CS.pdf,16,16,1,hybrid,snapshots/technical/2020/CS/2020_CS_TECHNICAL_Q65.png
 TECH_GATE2018_CS_Q11,TECHNICAL,2018,CS,,3,11,MCQ,1,"Which one of the following is a closed form expression for the generating function of the
 sequence {an}, where an = 2n + 3 for all n = 0, 1, 2,… ?
 2
@@ -6943,6 +7565,1031 @@ phase. Node Q has a packet to transmit at time t=0 and begins to carrier-sense t
 The maximum distance d (in meters, rounded to the closest integer) that allows Q to
 successfully avoid a collision between its proposed transmission and P’s ongoing
 transmission is _____.",,,,,0,,,,,,164f8ffd927a2110,pyps/question_papers/CS/2018_CS.pdf,23,23,1,native_text,
+TECH_GATE2017_CS_S1_Q01,TECHNICAL,2017,CS,S1,,1,UNKNOWN,1,"The statement (—1 p) (7 q) is logically equivalent to which of the statements below?
+l.
+11.
+111. G q) v P",I only,landlVon1y,11 only,11 and 111 only,1,,,,,,a7dfbf3f51a6cc7d,pyps/question_papers/CS/2017_CS1.pdf,2,2,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q01.png
+TECH_GATE2017_CS_S1_Q02,TECHNICAL,2017,CS,S1,,2,UNKNOWN,1,"Consider the first-order logic sentence F: . Assuming non-empty logical
+domains. which of the sentences below are implied by F?
+11.
+111.",IVon1y,landlVon1y,11 only,11 andlllonly,1,,,,,,059e04077708728a,pyps/question_papers/CS/2017_CS1.pdf,2,3,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q02.png
+TECH_GATE2017_CS_S1_Q03,TECHNICAL,2017,CS,S1,,3,UNKNOWN,1,"- i = O where q are column vectors in
+Let c ..
+r. , cn be scalars. not all zero. such that qa
+Consider the set of linear equations
+Ax=b
+n
+, an] and b =
+where
+. The set of equations has
+i=l
+a unique solution at x = Jn where Jn denotes a n -dimensional vector of all 1
+(B)
+no solution
+(C)
+infinitely many solutions
+(D)
+finitely many solutions",,,,,1,,,,,,0282143c662800f6,pyps/question_papers/CS/2017_CS1.pdf,3,3,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q03.png
+TECH_GATE2017_CS_S1_Q04,TECHNICAL,2017,CS,S1,,4,UNKNOWN,1,"Consider the following functions from positive integers to real numbers:
+100
+10, Cn. n, log211,
+n
+The CORRECT anangement of the above functions in increasing order of asymptotic complexity
+is:
+100
+(A) log2 n ,
+n
+100
+10, log2 n.
+n
+100
+(C) 10. — cn, log2n, n
+n
+100
+n",,,,,1,,,,,,23050efd1ba0f97e,pyps/question_papers/CS/2017_CS1.pdf,3,4,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q04.png
+TECH_GATE2017_CS_S1_Q05,TECHNICAL,2017,CS,S1,,5,UNKNOWN,1,"Consider the following table:
+Al orithms
+Desi n Paradi ms
+(P) Kruskal
+(i) Divide and Conquer
+uicksort
+ii Greed
+Flo d-Warsha11
+namic Programmmg
+111
+Match the algorithms to the design paradigms they are based on.
+(Q) (iii).
+(B) (P) (iii).
+(R) (iii)",,,,,1,,,,,,70746289c3a58e7f,pyps/question_papers/CS/2017_CS1.pdf,4,4,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q05.png
+TECH_GATE2017_CS_S1_Q06,TECHNICAL,2017,CS,S1,,6,UNKNOWN,1,"Let T be a binary search tree with 15 nodes. The minimum and maximum possible heights of T are:
+Note: The height ofa tree Il'ith a single node is 0.",4 and 15 respectively,3 and 14 respectively,4 and 14 respectively,3 and 15 respectively,1,,,,,,df08c305cec32bf4,pyps/question_papers/CS/2017_CS1.pdf,4,4,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q06.png
+TECH_GATE2017_CS_S1_Q07,TECHNICAL,2017,CS,S1,,7,UNKNOWN,1,"The n-bit fixed-point representation of an unsigned real number Xusesfbits for the fraction part. Let
+i = n — f. The range of decimal values for Xin this representation is",to 2i,2-1 to (2i -2-1),ot02i,oto (2i - 2-1),1,,,,,,795aa8c5478cb659,pyps/question_papers/CS/2017_CS1.pdf,4,5,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q07.png
+TECH_GATE2017_CS_S1_Q08,TECHNICAL,2017,CS,S1,,8,UNKNOWN,1,"Consider the C code fragment given below.
+typedef struct node {
+int data;
+node* next;
+} node;
+void join (node* m,
+node* n) {
+node* p = n;
+while (p—>next ! =
+NULL) {
+p = p—>next;
+p—>next = m;
+Assuming that m and n point to valid NULL-tenninated linked lists. invocation of j oin will",append list m to the end of list n for all inputs.,either cause a null pointer dereference or append list m to the end of list n.,cause a null pointer dereference for all inputs.,append list n to the end of list m for all inputs.,1,,,,,,e10876731a7afe57,pyps/question_papers/CS/2017_CS1.pdf,5,5,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q08.png
+TECH_GATE2017_CS_S1_Q09,TECHNICAL,2017,CS,S1,,9,UNKNOWN,1,"When two 8-bit numbers .47 and B7 • • •Bo in 2's complement representation (with Ao and
+as the least significant bits) are added using a ripple-carry adder, the sum bits obtained are
+S7 • • • So and the cany bits are C7 • • •Co . An overflow is said to have occurecl if
+the cany bit C7 is 1
+(B)
+all the early bits ( C 7 ,
+, C 0) are 1
+(C)
+•S7) is 1
+(D)
+(Ao.Bo.S0+Ao.B0
+•So) isl",,,,,1,,,,,,9b885537cbc8a130,pyps/question_papers/CS/2017_CS1.pdf,5,6,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q09.png
+TECH_GATE2017_CS_S1_Q10,TECHNICAL,2017,CS,S1,,10,UNKNOWN,1,"Consider the follovång context-free grammar over the alphabet = {a, b, c) with S as the start
+symbol:
+S -+ abScT I abcT
+Which one of the following represents the language generated by the above grammar?
+(A) In 21)
+(B) ... cbtnnl n, mi, 1712, , mn 2 1)
+(C) {(ab)n (cbtn)n I m, n 2 1)",,,,,1,,,,,,f94e617d73b1c490,pyps/question_papers/CS/2017_CS1.pdf,6,6,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q10.png
+TECH_GATE2017_CS_S1_Q11,TECHNICAL,2017,CS,S1,,11,UNKNOWN,1,"Consider the C struct defined below:
+struct data {
+int marks [100] ;
+char grade;
+int cnumber;
+struct data student;
+The base address of student is available in register RI. The field student . grade can be
+accessed efficiently using
+Post-increment addressing mode, (RI)+
+(B)
+Pre-decrement addressing mode, — (RI)
+(C)
+Register direct addressing mode. RI
+(D)
+Index addressing mode, X(RI), where X is an offset represented in 2's complement 16-
+bit representation.",,,,,1,,,,,,bc5c0e8a47ee06e4,pyps/question_papers/CS/2017_CS1.pdf,6,7,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q11.png
+TECH_GATE2017_CS_S1_Q12,TECHNICAL,2017,CS,S1,,12,UNKNOWN,1,"Consider the following intermediate program in three address code
+one of the following conesponds to a static single assignment fonn of the above code?
+(B)
+(C)
+(D)
+Cll = P * c",,,,,1,,,,,,3f81c2825ec9cac5,pyps/question_papers/CS/2017_CS1.pdf,7,8,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q12.png
+TECH_GATE2017_CS_S1_Q13,TECHNICAL,2017,CS,S1,,13,UNKNOWN,1,"Consider the following C code:
+#include <stdio
+int *assignval (int *x,
+int val)
+-k
+x = val;
+return x;
+void main ( )
+int =
+malloc (sizeof (int) ) ;
+if (NULL ==
+x) return;
+assignval (x, 0) ;
+if (x) {
+x = (int * ) malloc (sizeof (int) ) ;
+if (NULL -
+— x) return;
+x = assignval (x, 10) ;
+print f
+free (x) ;
+The code suffers from which one of the following problems:
+compiler enor as the return of malloc is not typecast appropriately
+(B)
+compiler elT01' because the comparison should be made as x =— NULL and not as shown
+(C)
+compiles successfully but execution may result in danglmg pointer
+(D)
+compiles successfully but execution may result in memory leak",,,,,1,,,,,,c35a5bac87be96a7,pyps/question_papers/CS/2017_CS1.pdf,8,8,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q13.png
+TECH_GATE2017_CS_S1_Q14,TECHNICAL,2017,CS,S1,,14,UNKNOWN,1,"Consider a TCP client and a TCP server nmning on two different machines. After completing data
+transfer. the TCP client calls close to tenninate the connection and a FIN segment is sent to the
+TCP server. Server-side TCP responds by sending an ACK, which is received by the client-side TCP.
+As per the TCP connection state diagram (RFC 793). in which state does the client-side TCP
+connection wait for the FIN from the server-side TCP?",LAST-ACK,TIME-WAIT,FN-WAIT-I,FN-WAIT-2,1,,,,,,640bed9d00e92b76,pyps/question_papers/CS/2017_CS1.pdf,8,9,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q14.png
+TECH_GATE2017_CS_S1_Q15,TECHNICAL,2017,CS,S1,,15,UNKNOWN,1,"A sender S sends a message m to receiver R. which is digitally signed by S with its private key. In
+this scenario. one or more of the following security violations can take place.
+(I) S can launch a bilthday attack to replace m with a fraudulent message.
+(11) A third party attacker can launcha bilthday attack to replace witha fraudulent message.
+(Ill) R can launch a bilthday attack to replace with a fraudulent message.
+Which of the following are possible security violations?
+(I) and (11) only
+(B)
+(I) only
+(C)
+(11) only
+(D)
+(11) and (111) only",,,,,1,,,,,,39cc82fcc893cdcb,pyps/question_papers/CS/2017_CS1.pdf,9,9,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q15.png
+TECH_GATE2017_CS_S1_Q16,TECHNICAL,2017,CS,S1,,16,UNKNOWN,1,"The following functional dependencies hold true for the relational schema R{V, W, X, Y, Z):
+vw x
+Which of the following is ineducible equivalent for this set of functional dependencies?",,,,,1,,,,,,b79a26f8321d3a73,pyps/question_papers/CS/2017_CS1.pdf,9,10,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q16.png
+TECH_GATE2017_CS_S1_Q17,TECHNICAL,2017,CS,S1,,17,UNKNOWN,1,"Consider the following grammar:
+p XQRS
+What is FOLLOW(Q)?",,,,,1,,,,,,a90cc0dc4c30960f,pyps/question_papers/CS/2017_CS1.pdf,10,10,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q17.png
+TECH_GATE2017_CS_S1_Q18,TECHNICAL,2017,CS,S1,,18,UNKNOWN,1,Threads of a process share,global variables but not heap.,heap but not global variables.,neither global variables nor heap.,both heap and global variables.,1,,,,,,bd6a27f48182bff5,pyps/question_papers/CS/2017_CS1.pdf,10,10,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q18.png
+TECH_GATE2017_CS_S1_Q19,TECHNICAL,2017,CS,S1,,19,UNKNOWN,1,"Let X be a Gaussian random valiable with mean 0 and variance c . Let Y = max(X, O) where
+max(a, b) is the maximum of a and b . The median of Y is",,,,,1,,,,,,797b3aefa7590b3d,pyps/question_papers/CS/2017_CS1.pdf,10,10,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q19.png
+TECH_GATE2017_CS_S1_Q20,TECHNICAL,2017,CS,S1,,20,UNKNOWN,1,Let T be a tree with 10 vertices. The sum of the degrees of all the vertices in T is,,,,,1,,,,,,4be4545497ca7bb8,pyps/question_papers/CS/2017_CS1.pdf,10,11,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q20.png
+TECH_GATE2017_CS_S1_Q21,TECHNICAL,2017,CS,S1,,21,UNKNOWN,1,"Consider the Kamaugh map given below. where X represents ""don 't care"" and blank represents 0.
+ba
+00 01
+11
+10
+dc
+00
+01
+11
+10
+Assume for all inputs (a, b, c, d), the respective complements (ä,b , ) are also available. The
+above logic is implemented using 2-input NOR gates only. The minimum number of gates required
+is",,,,,1,,,,,,b618239fc12d487d,pyps/question_papers/CS/2017_CS1.pdf,11,11,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q21.png
+TECH_GATE2017_CS_S1_Q22,TECHNICAL,2017,CS,S1,,22,UNKNOWN,1,"Consider the language L given by the regular expression (a + (a + b) over the alphabet
+{a,b} . The smallest number of states needed in a deterministic finite-state automaton (DFA)
+accepting L is",,,,,1,,,,,,b4319321712f89f2,pyps/question_papers/CS/2017_CS1.pdf,11,12,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q22.png
+TECH_GATE2017_CS_S1_Q23,TECHNICAL,2017,CS,S1,,23,UNKNOWN,1,"Consider a database that has the relation schema EMP (Empld, EmpName. and DeptName).
+instance of the schema EMP and a SQL query on it are given below.
+EMP
+Em Id Em Name De tName
+1
+XYA
+2
+3
+SELECT AVG(EC.Num)
+FROM EC
+4
+WHERE (DeptName, Num) IN
+5
+(SELECT DeptName, COUNT(Empld) AS
+6
+EC(DeptName, Num)
+XYG
+FROM EMP
+AC
+GROUP BY DeptName)
+9
+10
+XYJ
+11
+12
+13
+The output of executing the SQL query is",,,,,1,,,,,,69fd7633e22f3d6b,pyps/question_papers/CS/2017_CS1.pdf,12,12,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q23.png
+TECH_GATE2017_CS_S1_Q24,TECHNICAL,2017,CS,S1,,24,UNKNOWN,1,"Consider the following CPU processes with anival times (in milliseconds) and length of CPU bursts
+(in milliseconds) as given below :
+Process Arrival time Burst time
+0
+3
+3
+5
+5
+6
+2
+Ifthe pre-emptive shortest remaining time first scheduling algorithm is used to schedule the processes,
+then the average waiting time across all processes is
+milliseconds.",,,,,1,,,,,,26a0905848e47988,pyps/question_papers/CS/2017_CS1.pdf,12,13,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q24.png
+TECH_GATE2017_CS_S1_Q25,TECHNICAL,2017,CS,S1,,25,UNKNOWN,1,"Consider a two-level cache hierarchy with LI and L2 caches. An application incurs 1.4 memory
+accesses per instruction on average. For this application. the miss rate of LI cache is 0.1: the L2 cache
+experiences. on average. 7 misses per 1000 instructions. The miss rate ofL2 expressed con•ect to tvs-o
+decimal places is",,,,,1,,,,,,a504a4d3d543c775,pyps/question_papers/CS/2017_CS1.pdf,13,13,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q25.png
+TECH_GATE2017_CS_S1_Q26,TECHNICAL,2017,CS,S1,,26,UNKNOWN,2,"Let G = (V, E) be any connected undirected edge-weighted graph. The weights of the edges in E are
+positive and distinct. Consider the following statements:
+(I) Minimum Spanning Tree of G is always unique.
+(11) Shortest path between any two vertices of G is always unique.
+unrich of the above statements is/are necessarily true?",(I) only,(11) only,both (1) and (11),neither (1) nor (11),1,,,,,,79055ad2bd4f7a5a,pyps/question_papers/CS/2017_CS1.pdf,13,13,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q26.png
+TECH_GATE2017_CS_S1_Q27,TECHNICAL,2017,CS,S1,,27,UNKNOWN,2,"A multithreaded program P executes with x number of threads and uses y number of locks for ensuring
+mutual exclusion 'While operating on shared memory' locations, All locks in the program are non-
+reenfr•ant. i.e., if a thread holds a lock I , then it cannot re-acquire lock I without releasing it. If a
+thread is unable to acquire a lock. it blocks until the lock becomes available. The minimuyn value of
+x and the minimwn value of y together for which execution of P can result in a deadlock are:
+(D) x = l.y=l",,,,,1,,,,,,32a045100ba4087e,pyps/question_papers/CS/2017_CS1.pdf,13,14,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q27.png
+TECH_GATE2017_CS_S1_Q28,TECHNICAL,2017,CS,S1,,28,UNKNOWN,2,"x7-2x5+1
+The value of
+lim
+X3 —3X2 +2
+(B) is -1
+(C) is 1
+(D) does not exist",,,,,1,,,,,,dd5f66c8a95c3050,pyps/question_papers/CS/2017_CS1.pdf,14,14,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q28.png
+TECH_GATE2017_CS_S1_Q29,TECHNICAL,2017,CS,S1,,29,UNKNOWN,2,Let p. q. and r be propositions and the expression (p —i q) —i r be a contradiction. Then. the expression,a tautology.,a contradiction.,always TRUE whenp is FALSE.,always TRUE when q is TRUE.,1,,,,,,39127e53981711e5,pyps/question_papers/CS/2017_CS1.pdf,14,14,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q29.png
+TECH_GATE2017_CS_S1_Q30,TECHNICAL,2017,CS,S1,,30,UNKNOWN,2,"R2 whose Euclidean norms satisfy 11 2 v . What is the value
+Let 11 and 1' be two vectors in
+of a such that It' = 11 + av bisects the angle between u and v?
+(B)
+1/2
+(D)
+—1/2",,,,,1,,,,,,adaad8dd64a6bb9a,pyps/question_papers/CS/2017_CS1.pdf,14,14,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q30.png
+TECH_GATE2017_CS_S1_Q31,TECHNICAL,2017,CS,S1,,31,UNKNOWN,2,"Let A be n x n real valued square symmetric matrix of rank 2 with A1
+= 50. Consider the
+following statements.
+(I) One eigenvalue must be in [—5 5 ]
+(11) The eigenvalue with the largest magnitude must be strictly greater than 5
+of the above statements about eigenvalues of A is/are necessarily CORRECT?
+Both (1) and (11)
+(B)
+(I) only
+(C)
+(11) only
+(D)
+Neither (1) nor (11)",,,,,1,,,,,,950e085a9db044f0,pyps/question_papers/CS/2017_CS1.pdf,14,15,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q31.png
+TECH_GATE2017_CS_S1_Q32,TECHNICAL,2017,CS,S1,,32,UNKNOWN,2,"A computer network uses polynomials over GF(2) for error checking with 8 bits as infonnation bits
+and uses x + x +1 as the generator polynomial to generate the check bits. In this netvcork. the
+message 01011011 is transmitted as",01011011010,01011011011,01011011101,01011011100,1,,,,,,3ac133d6ee96fdd4,pyps/question_papers/CS/2017_CS1.pdf,15,15,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q32.png
+TECH_GATE2017_CS_S1_Q33,TECHNICAL,2017,CS,S1,,33,UNKNOWN,2,"Consider a combination of T and D flip-flops connected as shown below. The output of the D flip-
+flop is connected to the input of the T flip-flop and the output of the T flip-flop is connected to the
+input of the D flip-flop.
+T
+QI
+Flip-
+Flip-
+Flop
+Flop
+Clock
+Initially. both Qo and QI are set to 1 (before the clock cycle). The outputs
+QI Qo after the 3rd cycle are 11 and after the 4th cycle are 00 respectively
+QI Qo after the 3rd cycle are 11 and after the cycle are 01 respectively
+(B)
+QI Qo after the 3rd cycle are 00 and after the 4th cycle are 11 respectively
+(C)
+QI Qo after the 3rd cycle are 01 and after the 4å cycle are 01 respectively
+(D)",,,,,1,,,,,,d28f7ad67a5d6d5a,pyps/question_papers/CS/2017_CS1.pdf,15,15,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q33.png
+TECH_GATE2017_CS_S1_Q34,TECHNICAL,2017,CS,S1,,34,UNKNOWN,2,"If G is a grammar with productions
+s -+ Sas I aSb I bSa I ss I
+where S is the start variable. then which one of the following strings is not generated by G?",abab,aaab,abbaa,babba,1,,,,,,c9699fc1e3f6f2ae,pyps/question_papers/CS/2017_CS1.pdf,15,16,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q34.png
+TECH_GATE2017_CS_S1_Q35,TECHNICAL,2017,CS,S1,,35,UNKNOWN,2,"Consider the following two functions.
+void fun 1 (int n) {
+void
+fun2 (int n) {
+if (n
+0) return;
+if (n
+0) return;
+printf (""%d"", n) ;
+print f (""%d"", n) ;
+fun2(n — 2);
+fun 1 (++n) ;
+printf (""%d"", n) ;
+print f (""%d"", n) ;
+The output printed when fun 1 ( 5 )
+is called is",53423122233445,53423120112233,53423122132435,53423120213243,1,,,,,,8ef88650430c75b9,pyps/question_papers/CS/2017_CS1.pdf,16,16,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q35.png
+TECH_GATE2017_CS_S1_Q36,TECHNICAL,2017,CS,S1,,36,UNKNOWN,2,"Consider the C functions foo and bar given below:
+int foo (int val)
+int x = 0;
+while (val > 0) {
+x — x + foo (val——);
+return val;
+int bar (int val)
+int x = 0;
+while (val > 0) {
+x — x + bar (val—l) ;
+return val;
+Invocations of foo (3) and bar (3) will result in :
+Retum of 6 and 6 respectively.
+(B)
+Infinite loop and abnormal tennination respectively.
+(C)
+Abnormal tennination and infinite loop respectively.
+(D)
+Both tenninating abnormally.",,,,,1,,,,,,9307201fd70d4b95,pyps/question_papers/CS/2017_CS1.pdf,16,17,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q36.png
+TECH_GATE2017_CS_S1_Q37,TECHNICAL,2017,CS,S1,,37,UNKNOWN,2,"Consider the context-free grammars over the alphabet {a, b, c} given below. S and T are non-
+tenninals.
+GI:s aSblT, CTI€
+G2:S— lysalT, CTI€
+The language L(GI) n L(G2) is",Finite.,Not finite but regular.,Context-Free but not regular.,Recursive but not context-free.,1,,,,,,147782ffaea92bb6,pyps/question_papers/CS/2017_CS1.pdf,17,17,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q37.png
+TECH_GATE2017_CS_S1_Q38,TECHNICAL,2017,CS,S1,,38,UNKNOWN,2,"Consider the following languages over the alphabet E = (a, b, c).
+Let LI = { an bilcm I m, n 2 0) and { am lyncn I m, n 2 0).
+Which of the following are context-free languages?
+1.
+11.",I only,11 only,1 and 11,Neither 1 nor 11,1,,,,,,93ab830153775b52,pyps/question_papers/CS/2017_CS1.pdf,17,17,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q38.png
+TECH_GATE2017_CS_S1_Q39,TECHNICAL,2017,CS,S1,,39,UNKNOWN,2,"Let A and B be finite alphabets and let # be a symbol outside both and B. Let f be a total
+function from A to B . We say fis computable if there exists a Tilling machine M which given an
+input x in A , always halts withf(x) on its tape. Let L f denote the language {x # f (x) I x E A } .
+of the following statements is true:",fis computable if and only if L f is recursive.,fis computable if and only if L f is recursively enumerable.,If fis computable then L f is recursive. but not conversely.,If fis computable then L f is recursively enumerable. but not conversely.,1,,,,,,04f3b9b54b30b20b,pyps/question_papers/CS/2017_CS1.pdf,17,18,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q39.png
+TECH_GATE2017_CS_S1_Q40,TECHNICAL,2017,CS,S1,,40,UNKNOWN,2,"Recall that Belady's anomaly is that the page-fault rate may increase as the number of allocated
+frames increases. Now, consider the following statements:
+Sl: Random page replacement algorithm (where a page chosen at random is replaced)
+suffers from Belady's anomaly
+S2: LRUpage replacement algorithm suffers from Belady's anomaly
+Which of the following is CORRECT?",Sl is tlue. S2 is tme,Sl is true. S2 is false,Sl is false. S2 is tme,Sl is false. S2 is false,1,,,,,,3a52f97f52614f14,pyps/question_papers/CS/2017_CS1.pdf,18,18,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q40.png
+TECH_GATE2017_CS_S1_Q41,TECHNICAL,2017,CS,S1,,41,UNKNOWN,2,"Consider a database that has the relation schetnas EMP(EmpId. EmpName. Deptld). and
+DEPT(DeptName. Deptld). Note that the Deptld can be pennitted to be NULL in the relation EMP.
+Consider the following queries on the database expressed in tuple relational calculus.
+(l) {t | E = E v[Dept1d]))}
+(11) {t | 311 E EMP(t[EmpName] = u[EmpName] A Bv E DEPT(t[DeptId] v[DeptId]))}
+(111) {t | E = u[EmpName] A E = v[Dept1d]))}
+Which of the above queries are safe?
+(I) and (11) only
+(B)
+(1) and (111) only
+(C)
+(11) and (111) only
+(D) (1). (11) and (111)",,,,,1,,,,,,16c5b6ac56d64c9d,pyps/question_papers/CS/2017_CS1.pdf,18,19,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q41.png
+TECH_GATE2017_CS_S1_Q42,TECHNICAL,2017,CS,S1,,42,UNKNOWN,2,"In a database system. unique timestamps are assigned to each transaction using Lampolt's logical
+clock. Let TS(TI) and TS(T) be the timestamps of transactions Tl and T2 respectively. Besides,
+Tl holds a lock on the resource R, and T2 has requested a conflicting lock on the same resource R.
+The following algorithm is used to prevent deadlocks in the database system assuming that a killed
+transaction is restarted with the saine timestamp.
+if < then
+Tl is killed
+else T2 waits.
+Assume any transaction that is not killed tenninates eventually. Which of the following is TRUE
+about the database system that uses the above algorithm to prevent deadlocks?
+The database system is both deadlock-free and starcation-free.
+(B)
+The database system is deadlock-free. but not starvation-free.
+(C)
+The database system is starvation-free, but not deadlock-free.
+(D)
+The database system is neither deadlock-free nor starvation-free.",,,,,1,,,,,,b0081b6a3a5dda9f,pyps/question_papers/CS/2017_CS1.pdf,19,19,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q42.png
+TECH_GATE2017_CS_S1_Q43,TECHNICAL,2017,CS,S1,,43,UNKNOWN,2,"Consider the following granmar:
+stmt
+if
+expr then
+expr
+else expr;
+stmt I
+relop
+term I term
+expr
+—> term
+term
+—> id I number
+id
+a lb lc
+number —> C
+where relop is a relational operator (e.g., < . > , ...). O refers to the empty statement, and if ,
+then, else are terminals.
+Consider a program P following the above grammar containing ten if terminals. The nulnber of
+control flow paths in P is
+For example. the program
+if e: then
+else
+has 2 control flow paths, ei
+and el es.
+e:",,,,,1,,,,,,a64feb332b45b9c4,pyps/question_papers/CS/2017_CS1.pdf,19,20,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q43.png
+TECH_GATE2017_CS_S1_Q44,TECHNICAL,2017,CS,S1,,44,UNKNOWN,2,"In a RSA cryptosystem. a participant A uses two prime numbers p = 13 and q =17 to generate her
+public and private keys. If the public key of A is 35. then the Plåvate key of A is",,,,,1,,,,,,18cdff0e221f11c8,pyps/question_papers/CS/2017_CS1.pdf,20,20,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q44.png
+TECH_GATE2017_CS_S1_Q45,TECHNICAL,2017,CS,S1,,45,UNKNOWN,2,"The values of parameters for the Stop-and-Wait ARQ protocol are as given below:
+Bit rate of the transmission channel = 1 Mbps.
+Propagation delay from sender to receiver = 0.75 ms.
+Time to process a frame = 0.25 ms.
+Number of bytes in the information frame = 1980.
+Number of bytes in the acknowledge frame = 20.
+Number of overhead bytes in the information frame = 20.
+Assume that there are no transmission enors. Then, the transmission efficiency (expressed in
+percentage) of the Stop-and-Wait ARQ protocol for the above parameters is
+(correct
+to 2 decimal places).",,,,,1,,,,,,f8aef9f515ecb8d9,pyps/question_papers/CS/2017_CS1.pdf,20,21,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q45.png
+TECH_GATE2017_CS_S1_Q46,TECHNICAL,2017,CS,S1,,46,UNKNOWN,2,"Consider a database that has the relation schema CR(StudentName. CourseName). An instance of the
+schema CR is as given below.
+CR
+StudentName
+CourseName
+SA
+CA
+SA
+CB
+cc
+SB
+CB
+SB
+cc
+sc
+CA
+sc
+CB
+sc
+cc
+SD
+CA
+SD
+CB
+SD
+cc
+SD
+CD
+SE
+CD
+SE
+CA
+SE
+CB
+SF
+CA
+SF
+CB
+SF
+cc
+The following quelY is made on the database.
+CourseName StudentName=' SA '
+T2eCR+T1
+The number of rows in T 2 is",,,,,1,,,,,,5e207fb058dc94ea,pyps/question_papers/CS/2017_CS1.pdf,21,21,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q46.png
+TECH_GATE2017_CS_S1_Q47,TECHNICAL,2017,CS,S1,,47,UNKNOWN,2,The number of integers between 1 and 500 (both inclusive) that are divisible by 3 or 5 or 7 is,,,,,1,,,,,,4c512f63b1eb3f4f,pyps/question_papers/CS/2017_CS1.pdf,21,21,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q47.png
+TECH_GATE2017_CS_S1_Q48,TECHNICAL,2017,CS,S1,,48,UNKNOWN,2,"Let A be an array of 31 numbers consisting of a sequence of 0's followed by a sequence of 1 's. The
+problem is to find the smallest index i such that Å[i] is 1 by probing the minimum number of locations
+in A. The li'orst case number of probes performed by an optijnal algorithm is",,,,,1,,,,,,a452b1b3bd920dea,pyps/question_papers/CS/2017_CS1.pdf,21,22,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q48.png
+TECH_GATE2017_CS_S1_Q49,TECHNICAL,2017,CS,S1,,49,UNKNOWN,2,"Consider a RISC machine where each instruction is exactly 4 bytes long. Conditional and
+unconditional branch instructions use PC-relative addressing mode with Offset specified in bytes to
+the target location of the branch instruction. Further the Offset is always with respect to the address
+of the next instmction in the program sequence. Consider the following instruction sequence
+Instruction
+Instr. No.
+add R2, R3, R4
+sub R5, R6, R7
+cmp RI, R9, RIO
+beq RI, Offset
+If the target of the branch instmction is i ,
+then the decimal value of the Offset is",,,,,1,,,,,,abe546e181c48318,pyps/question_papers/CS/2017_CS1.pdf,22,22,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q49.png
+TECH_GATE2017_CS_S1_Q50,TECHNICAL,2017,CS,S1,,50,UNKNOWN,2,"Instruction execution in a processor is divided into 5 stages. Inst77tction Fetch (IF). Instruction
+Decode (ID). Operand Fetch (OF). Execute (EX), and Back (WB). These stages take 5, 4, 20,
+10, and 3 nanoseconds (ns) respectively. A pipelined implementation of the processor requires
+buffering between each pair of consecutive stages witli a delay of 2 ns. Two pipelined
+implementations of the processor are contemplated:
+(i) a naive pipeline implementation (NP) with 5 stages and
+(ii) an efficient pipeline (EP) where the OF stage is divided into stages OFI and OF2 with
+execution times of 12 ns and 8 ns respectively.
+The speedup (con•ect to two decimal places) achieved by EP over NP in executing 20 independent
+instructions with no hazards is",,,,,1,,,,,,a79f3b4d3e87adb9,pyps/question_papers/CS/2017_CS1.pdf,22,23,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q50.png
+TECH_GATE2017_CS_S1_Q51,TECHNICAL,2017,CS,S1,,51,UNKNOWN,2,"Consider a 2-way set associative cache with 256 blocks and uses LRU replacement. Initially the cache
+is empty. Conflict misses are those misses which occur due to contention of multiple blocks for the
+same cache set. Compulsory misses occur due to first time access to the block. The following
+sequence of accesses to memcny blocks
+(0, 128, 256, 128, O, 128, 256, 128, L, 129, 257 , 129, 1, 129, 257 , 129)
+is repeated 10 times. The number of conflict Inisses experienced by the cache is",,,,,1,,,,,,4cd51144d36e73b8,pyps/question_papers/CS/2017_CS1.pdf,23,23,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q51.png
+TECH_GATE2017_CS_S1_Q52,TECHNICAL,2017,CS,S1,,52,UNKNOWN,2,"Consider the expression (a —1) * (((b + c) / 3) + d )) . Let X be the minimum number of registers
+required by an optimal code generation (without any register spill) algorithm for a load/store
+architecture, in which (i) only load and store instructions can have memol.v operands and
+(ii) aritlnnetic instructions can have only register or immediate operands. The value of X
+is",,,,,1,,,,,,8dbfa5c183d6b264,pyps/question_papers/CS/2017_CS1.pdf,23,23,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q52.png
+TECH_GATE2017_CS_S1_Q53,TECHNICAL,2017,CS,S1,,53,UNKNOWN,2,"Consider the following C program.
+#include <stdio
+#include <string
+void print length (char *s,
+char *t) {
+unsigned int c —
+0;
+int len =
+( (strlen (s) —
+strlen (t) )
+? strlen(s) :
+strlen (t) ;
+print f Len) ;
+void main ( ) {
+char *x = ""abc
+char =
+""defgh"" ;
+print length (x, y) ;
+Recall that strlen is defined in string. h as retuming a value of type size _ t. which is an
+unsigned int. The output of the program is",,,,,1,,,,,,3b1aa33160687090,pyps/question_papers/CS/2017_CS1.pdf,23,24,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q53.png
+TECH_GATE2017_CS_S1_Q54,TECHNICAL,2017,CS,S1,,54,UNKNOWN,2,"A cache memoty unit with capacity of N words and block size of B words is to be designed. If it is
+designed as a direct mapped cache, the length of the TAG field is 10 bits. If the cache unit is now
+designed as a 16-way set-associative cache, the length of the TAG field is
+bits.",,,,,1,,,,,,49d040613b4fa9a8,pyps/question_papers/CS/2017_CS1.pdf,24,24,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q54.png
+TECH_GATE2017_CS_S1_Q55,TECHNICAL,2017,CS,S1,,55,UNKNOWN,2,"The output of executing the following C program is
+#include <stdio .
+int total (int
+static int
+count
+o;
+while (v) {
+v&l;
+return count;
+void main ( ) {
+static int x = 0;
+int i —
+for ( ;
+x — x + total (i);
+printf x) ,",,,,,1,,,,,,775adfe1b3c4bbf2,pyps/question_papers/CS/2017_CS1.pdf,24,25,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q55.png
+TECH_GATE2017_CS_S2_Q01,TECHNICAL,2017,CS,S2,,1,MCQ,1,"The representation of the value of a 16-bit unsigned integer X in hexadecimal number system is
+BCA9. The representation of the value of Xin octal number system is",571244,736251,571247,136251,1,,,,,,94214722a7bc2a5a,pyps/question_papers/CS/2017_CS2.pdf,2,2,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q01.png
+TECH_GATE2017_CS_S2_Q02,TECHNICAL,2017,CS,S2,,2,MCQ,1,"Match the following:
+(i) Sequence of memory locations to store addresses
+(P) static char var;
+(Q) m = malloc (10) ;
+(ii) A valiable located in data section of memolY
+m = NULL;
+(R) char *pti ;
+(iii) Request to allocate a CPU register to store data
+(S) register int
+varL,•
+(iv) A lost memoryr which cannot be freed
+R —9 S —s (iii)
+(B) P —s (ii), Q —s R —S (iV), S —Y (iii)
+R —S (iii), S —+ (i)
+(D) P —+ (iii), Q —s (iV), R S —s (ii)",,,,,1,,,,,,e72a6b765484bef8,pyps/question_papers/CS/2017_CS2.pdf,2,2,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q02.png
+TECH_GATE2017_CS_S2_Q03,TECHNICAL,2017,CS,S2,,3,MCQ,1,"Match the algolithms with their time complexities:
+Algorithm
+Time coin lexi
+(P) Towers of Hanoi with n disks
+(i) O(n2)
+(Q) BinalY search given n sorted numbers
+(ii) O (n log n)
+(R) Heap sort given n numbers at the worst case
+(iii) 0(?)
+(S) Addition of two n X n matrices
+(iv) O(log n)","P —+ (iii), Q (iV), R S (ii)","P (i v), Q (iii), R S (ii)","P (iii), Q —Y (iV), R (ii), S —s (i)","P —i (i v), Q —Y (iii), R (ii), S —Y (i)",1,,,,,,ac0c7749d7311980,pyps/question_papers/CS/2017_CS2.pdf,2,3,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q03.png
+TECH_GATE2017_CS_S2_Q04,TECHNICAL,2017,CS,S2,,4,MCQ,1,"Let LI, L2 be any two context-free languages and R be any regular language. Then which of the
+following is/are CORRECT?
+I. LI U L2 is context-free.
+11. LI is context-free.
+Ill. LI — R is context-free.
+IV. LI n L2 is context-free.","1, 11 and IVon1y",land 111 only,11 and IV only,1 only,1,,,,,,793abec120fce48f,pyps/question_papers/CS/2017_CS2.pdf,3,3,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q04.png
+TECH_GATE2017_CS_S2_Q05,TECHNICAL,2017,CS,S2,,5,MCQ,1,"Match the following according to input (from the left column) to the compiler phase (in the right
+column) that processes it:
+(P) Syntax tree
+(i) Code generator
+(Q) Character stream
+(ii) Syntax analyzer
+(R) Intennediate representation
+(iii) Semantic analyzer
+(S) Token stream
+(iv) Lexical analyzer","P (ii), Q —Y (iii), R (iv), S (i)","P —Y (ii), Q —Y R —s (iii), S —Y (iV)","P (iii), Q —Y (iV), R —Y S —Y (ii)","P Q —Y (iV), R (ii), S —Y (iii)",1,,,,,,1af4fc7df782ee02,pyps/question_papers/CS/2017_CS2.pdf,3,3,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q05.png
+TECH_GATE2017_CS_S2_Q06,TECHNICAL,2017,CS,S2,,6,MCQ,1,"Which of the following statements about parser is/are CORRECT?
+I. Canonical LR is more powerful than SLR.
+11. SLR is more powerful than LALR.
+Ill. SLR is more powelful than Canonical LR.",I only,11 only,111 only,11 and 111 only,1,,,,,,a7fbee2a083c9626,pyps/question_papers/CS/2017_CS2.pdf,3,4,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q06.png
+TECH_GATE2017_CS_S2_Q07,TECHNICAL,2017,CS,S2,,7,MCQ,1,"Which of the following is/are shared by all the threads in a process?
+I. Program counter
+11. Stack
+Ill. Address space
+lv. Registers",I and 11 only,111 only,IV only,111 and lv only,1,,,,,,8143152cd4981ebb,pyps/question_papers/CS/2017_CS2.pdf,4,4,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q07.png
+TECH_GATE2017_CS_S2_Q08,TECHNICAL,2017,CS,S2,,8,MCQ,1,"In a file allocation system, which of the following allocation scheme(s) can be used if no extemal
+fragmentation is allowed?
+I. Contiguous
+11. Link-ed
+111. Indexed",1 and 111 only,11 only,111 only,11 and 111 only,1,,,,,,bd6a0582a5e7d728,pyps/question_papers/CS/2017_CS2.pdf,4,4,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q08.png
+TECH_GATE2017_CS_S2_Q09,TECHNICAL,2017,CS,S2,,9,MCQ,1,"Consider the following statements about the routing protocols, Routing Information Protocol (RIP)
+and Open Shortest Path First (OSPF) in an IPv4 network.
+I: RIP uses distance vector routing
+11: RIP packets are sent using UDP
+Ill: OSPF packets are sent using TCP
+IV: OSPF operation is based on link-state routing
+Which of the statements above are CORRECT?",1 and IV only,"1, 11 and 111 only","1, 11 and IV only",11.111 and IV only,1,,,,,,14606c4ee9c9f56c,pyps/question_papers/CS/2017_CS2.pdf,4,5,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q09.png
+TECH_GATE2017_CS_S2_Q10,TECHNICAL,2017,CS,S2,,10,MCQ,1,"= and Jol f(x)dx
+If f (x) = R sin
+= —, then the constants R and S are,
+respectively
+16",— and —,— and 0,"± and 0
+16",— and —,1,,,,,,ac5e9831e80db121,pyps/question_papers/CS/2017_CS2.pdf,5,5,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q10.png
+TECH_GATE2017_CS_S2_Q11,TECHNICAL,2017,CS,S2,,11,MCQ,1,"Let p, q, r denote the statements ""It is raining"", ""It is cold"", and ""It is pleasant"", respectively. Then
+the statement ""It is not raining and it is pleasant, and it is not pleasant only if it is raining and it is
+colct' is represented by",,,,,1,,,,,,af4647051eaf6190,pyps/question_papers/CS/2017_CS2.pdf,5,5,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q11.png
+TECH_GATE2017_CS_S2_Q12,TECHNICAL,2017,CS,S2,,12,MCQ,1,"Given the following binaw number in 32-bit (single precision) IEEE-754 format:
+The decimal value closest to this floating-point number is",1.45 X 101,1.45 x Io-I,2.27 X Io-I,2.27 x 101,1,,,,,,88705c4ad2d2230f,pyps/question_papers/CS/2017_CS2.pdf,5,5,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q12.png
+TECH_GATE2017_CS_S2_Q13,TECHNICAL,2017,CS,S2,,13,MCQ,1,"A circular queue has been implemented using a singly linked list where each node consists of a
+value and a single pointer pointing to the next node. We maintain exactly two extemal pointers
+FRONT and REAR pointing to the front node and the rear node of the queue, respectively. Which of
+the following statements is/are CORRECT for such a circular queue, so that insenion and deletion
+operations can be perfonned in 0(1) time?
+I. Next pointer of front node points to the rear node.
+11. Next pointer of rear node points to the front node.",I only,11 only,Both 1 and 11,Neither 1 nor 11,1,,,,,,b46476645f2a366b,pyps/question_papers/CS/2017_CS2.pdf,5,6,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q13.png
+TECH_GATE2017_CS_S2_Q14,TECHNICAL,2017,CS,S2,,14,MCQ,1,"Consider the following function implemented in C:
+void printxy (int x, int y) {
+int *ptr;
+ptr
+&x;
+printf ( ""*d, , x, y) ;
+The output of invoking pr intxy (1, 1) is
+(B) 0.1",,,,,1,,,,,,63c36eedae26a017,pyps/question_papers/CS/2017_CS2.pdf,6,6,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q14.png
+TECH_GATE2017_CS_S2_Q15,TECHNICAL,2017,CS,S2,,15,MCQ,1,"The Breadth First Search (BFS) algorithm has been implemented using the queue data suucture.
+Which one of the following is a possible order of visiting the nodes in the graph below?
+o",MNOPQR,NQMPOR,QMNROP,POQNMR,1,,,,,,c61914f870e49154,pyps/question_papers/CS/2017_CS2.pdf,6,7,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q15.png
+TECH_GATE2017_CS_S2_Q16,TECHNICAL,2017,CS,S2,,16,MCQ,1,"Identify the language generated by the following grammar, where S is the start variable.
+S + XY
+Y aYb I €
+(A) (am bn 1m 2 n, n > 0)
+(C) (am lyn 1m > n, n 2 0)",,,,,1,,,,,,d7270759f2e0d3e5,pyps/question_papers/CS/2017_CS2.pdf,7,7,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q16.png
+TECH_GATE2017_CS_S2_Q17,TECHNICAL,2017,CS,S2,,17,MCQ,1,"An ER model of a database consists of entity types A and B. These are connected by a relationship
+R which does not have its own attribute. Under which one of the following conditions, can the
+relational table for R be merged with that of A?
+Relationship R is one-to-many and the palticipation of A in R is total.
+(B)
+Relationship R is one-to-many and the panicipation of A in R is paltial.
+(C)
+Relationship R is many-to-one and the paflicipation of A in R is total.
+(D)
+Relationship R is many-to-one and the paflicipation of A in R is paltial.",,,,,1,,,,,,927013259e04ba01,pyps/question_papers/CS/2017_CS2.pdf,7,7,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q17.png
+TECH_GATE2017_CS_S2_Q18,TECHNICAL,2017,CS,S2,,18,MCQ,1,"Consider socket API on a Linux machine that suppofts connected UDP sockets. A connected UDP
+socket is a UDP socket on which connect function has already been called. of the
+following statements is/are CORRECT?
+1.
+A connected UDP socket can be used to communicate with multiple peers
+simultaneously.
+11.
+A process can successfully call connect function again for an already connected UDP
+socket.",I only,11 only,Both 1 and 11,Neither 1 nor 11,1,,,,,,aa2bc60d301d5b1e,pyps/question_papers/CS/2017_CS2.pdf,7,8,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q18.png
+TECH_GATE2017_CS_S2_Q19,TECHNICAL,2017,CS,S2,,19,NAT,1,"Consider the following tables Tl and T2.
+T2
+In table T 1, P is the primary key and Q is the foreign key referencing R in table T2 with on-delete
+cascade and on-update cascade. In table T2, R is the primary key and S is the foreign key
+referencing P in table Tl with on-delete set NULL and on-update cascade. In order to delete record
+(3, 8) from table T 1, the number of additional records that need to be deleted from table Tl is",,,,,1,,,,,,30f784b1658287c9,pyps/question_papers/CS/2017_CS2.pdf,8,8,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q19.png
+TECH_GATE2017_CS_S2_Q20,TECHNICAL,2017,CS,S2,,20,NAT,1,"The maximum number of IPv4 router addresses that can be listed in the record route (RR) option
+field of an IPv4 header is",,,,,1,,,,,,11481dc98d4a2e4c,pyps/question_papers/CS/2017_CS2.pdf,8,9,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q20.png
+TECH_GATE2017_CS_S2_Q21,TECHNICAL,2017,CS,S2,,21,NAT,1,"Consider the set X {a,b,c,d,e} under the partial ordering
+R = a), (a, b), (a, c), (a, d), (a, e), (b, b), (b, c), (b, e), (c, c), (c, e), (d,d), (d, e), (e, e)} .
+The Hasse diagram of the partial order (X, R) is shown below.
+b
+a
+The minimum number of ordered pairs that need to be added to R to make (X, R) a lattice
+is",,,,,1,,,,,,251008c285a87cf0,pyps/question_papers/CS/2017_CS2.pdf,9,9,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q21.png
+TECH_GATE2017_CS_S2_Q22,TECHNICAL,2017,CS,S2,,22,NAT,1,"1
+1
+—1
+Let P
+4 and Q
+6
+12
+6 be two matrices.
+3
+5
+10
+5
+Then the rank of P + Q is",,,,,1,,,,,,98398a361c592c4f,pyps/question_papers/CS/2017_CS2.pdf,9,9,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q22.png
+TECH_GATE2017_CS_S2_Q23,TECHNICAL,2017,CS,S2,,23,NAT,1,"G is an undirected graph with n vertices and 25 edges such that each vertex of G has degree at least
+3. Then the maximum possible value of n is",,,,,1,,,,,,7a9056da31e058e3,pyps/question_papers/CS/2017_CS2.pdf,9,10,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q23.png
+TECH_GATE2017_CS_S2_Q24,TECHNICAL,2017,CS,S2,,24,NAT,1,"Consider a quadratic equation x2 — 13x + 36 = 0 with coefficients in a base b. The solutions of
+this equation in the same base b are x 5 and x = 6. Then b =",,,,,1,,,,,,19eed3f8f5f71f97,pyps/question_papers/CS/2017_CS2.pdf,10,10,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q24.png
+TECH_GATE2017_CS_S2_Q25,TECHNICAL,2017,CS,S2,,25,NAT,1,"The minimum possible number of states of a detenninistic finite automaton that accepts the regular
+language L = I li'l, E {a, b} * , I u'll = 2, | 3} is",,,,,1,,,,,,7ebd9904130c6d76,pyps/question_papers/CS/2017_CS2.pdf,10,10,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q25.png
+TECH_GATE2017_CS_S2_Q26,TECHNICAL,2017,CS,S2,,26,MCQ,2,"P and Q are considering to apply for a job. The probability that P applies for the job is —
+the
+probability that P applies for the job given that Q applies for the job is — , and the probability that Q
+applies for the job given that P applies for the job is — . Then the probability that P does not apply
+for the job given that Q does not apply for the job is
+11
+(B)
+(C)
+(D)
+12",,,,,1,,,,,,bdb62a5e9611650d,pyps/question_papers/CS/2017_CS2.pdf,10,10,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q26.png
+TECH_GATE2017_CS_S2_Q27,TECHNICAL,2017,CS,S2,,27,MCQ,2,"If w, x, y, z are Boolean variables, then which one of the following is NCORRECT?
+(B) wR(y + i) + Tx = + x + jz
+(C) (wf(y + xn) + IT'f)y = xy
+(D) (w + y)(wxy + wyz) wxy + wyz",,,,,1,,,,,,2fe705f3235ec648,pyps/question_papers/CS/2017_CS2.pdf,10,11,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q27.png
+TECH_GATE2017_CS_S2_Q28,TECHNICAL,2017,CS,S2,,28,MCQ,2,"Given f (w, x, y, z) = + where d represents the don't-care
+condition in Kamaugh maps. Which of the following is a minimum product-of-sums (POS) fonn of",,,,,1,,,,,,e372c1759535b395,pyps/question_papers/CS/2017_CS2.pdf,11,11,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q28.png
+TECH_GATE2017_CS_S2_Q29,TECHNICAL,2017,CS,S2,,29,MCQ,2,"In a two-level cache system, the access times of LI and L2 caches are 1 and S clock cycles,
+respectively. The miss penalty from the L2 cache to main memolY is 18 clock cycles. The miss rate
+of LI cache is twice that of L2. The average memory access time (AMAT) of this cache system is 2
+cycles. The miss rates of LI and L2 respectively are:",0.111 and 0.056,0.056 and 0.111,0.0892 and 0.1784,0.1784 and 0.0892,1,,,,,,cd4eb0a08e13ebc0,pyps/question_papers/CS/2017_CS2.pdf,11,11,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q29.png
+TECH_GATE2017_CS_S2_Q30,TECHNICAL,2017,CS,S2,,30,MCQ,2,"Consider the recun•ence function
+(Ft) +1, 11>2
+Then T (n) in tenns of O notation is
+(A) O(log log n)
+(B) O(logn)",,,,,1,,,,,,6699444882e7451e,pyps/question_papers/CS/2017_CS2.pdf,11,12,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q30.png
+TECH_GATE2017_CS_S2_Q31,TECHNICAL,2017,CS,S2,,31,MCQ,2,"For any discrete random variable X , with probability mass function
+p, 2 0, j e .,N}, and = I , define the polynomial function
+For a celtain discrete random variable Y , there exists a scalar e [0, 11 such
+that gy(z) = ( 1—13 + 13 . The expectation of Y is
+(C)
+N(l-ß)
+(D)
+Not expressible in tenns of N and alone",,,,,1,,,,,,189af08701ee84df,pyps/question_papers/CS/2017_CS2.pdf,12,12,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q31.png
+TECH_GATE2017_CS_S2_Q32,TECHNICAL,2017,CS,S2,,32,MCQ,2,"Consider the following expression grammar G :
+TIT
+F -> (E) I id
+Which of the f0110Åing grammars is not left recursive, but is equivalent to G?
+->
+(B)
+(E)
+id
+->
+(D)
+->
+TX
+E
+-> TX I (TX)
+x
+-> -TX I +TX
+T
+FY
+T
+—> id
+->
+(E)",,,,,1,,,,,,7aa0d1479105e75d,pyps/question_papers/CS/2017_CS2.pdf,12,13,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q32.png
+TECH_GATE2017_CS_S2_Q33,TECHNICAL,2017,CS,S2,,33,MCQ,2,"A system shares 9 tape drives. The cun•ent allocation and maximum requirement of tape drives for
+three processes are shown below:
+CillTent Allocation
+Maxilnum Requirement
+Process
+3
+7
+1
+6
+3
+5
+Which of the following best describes culTent state of the systeln?","Safe, Deadlocked","Safe, Not Deadlocked",Not Safe. Deadlocked,"Not safe, Not Deadlocked",1,,,,,,9c66ddcc7f1e6841,pyps/question_papers/CS/2017_CS2.pdf,13,13,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q33.png
+TECH_GATE2017_CS_S2_Q34,TECHNICAL,2017,CS,S2,,34,MCQ,2,"Consider a bina1Y code that consists of only four valid codewords as given below:
+Let the minimum Hamming distance of the code be p and the maximum number of erroneous bits
+that can be corrected by the code be q. Then the values of p and q are",p=3 and,p=3 and q=2,p=4 and,p=4 and q=2,1,,,,,,330437c98cd314a0,pyps/question_papers/CS/2017_CS2.pdf,13,13,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q34.png
+TECH_GATE2017_CS_S2_Q35,TECHNICAL,2017,CS,S2,,35,MCQ,2,"Consider two hosts X and Y, connected by a single direct link of rate 106 bits/sec. The distance
+between the two hosts is 10,000 km and the propagation speed along the link is 2 X 108 m/sec.
+Host X sends a file of 50,000 bytes as one large message to host Y continuously. Let the
+transmission and propagation delays be p milliseconds and q milliseconds, respectively.
+Then the values of p and q are",p=50 and q=100,p=50 and q=400,p=100 and q=50,p=400 and q=50,1,,,,,,f3a164969888f010,pyps/question_papers/CS/2017_CS2.pdf,13,14,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q35.png
+TECH_GATE2017_CS_S2_Q36,TECHNICAL,2017,CS,S2,,36,MCQ,2,"The pre-order traversal of a binaw search tree is given by 12, 8, 6, 2, 7, 9, 10, 16,
+15, 19, 17, 20.
+Then the post-order traversal of this tree is:","2, 6, 7, 8, 9, 10, 12, 15, 16, 17, 19, 20","2, 7, 6, 10, 9, 8, 15, 17, 20, 19, 16, 12","7, 2, 6, 8, 9, 10, 20, 17, 19, 15, 16, 12","7, 6, 2, 10, 9, 8, 15, 16, 17, 20, 19, 12",1,,,,,,4361a983032e150a,pyps/question_papers/CS/2017_CS2.pdf,14,14,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q36.png
+TECH_GATE2017_CS_S2_Q37,TECHNICAL,2017,CS,S2,,37,MCQ,2,"Consider the C program fragment below which is meant to divide x by y using repeated
+subtractions. The variables x, y, and are all unsigned int.
+while (r Y) {
+Which of the conditions on the variables x, y, and r before the execution of the
+fragment will ensure that the loop terminates in a state satisfying the condition x —
+r)
+(r
+0)
+(B)
+0)
+x)
+>
+(C)
+0)
+x)
+(D)
+0)
+(y
+0)
+>",,,,,1,,,,,,fdd0daeda4b47827,pyps/question_papers/CS/2017_CS2.pdf,14,14,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q37.png
+TECH_GATE2017_CS_S2_Q38,TECHNICAL,2017,CS,S2,,38,MCQ,2,"Consider the following C function.
+int fun (int n) {
+int i, j;
+for (i
+for (j ¯
+printf(""
+Time complexity of fun in tenns of O notation is
+(B) 0012)
+(C) log n)
+(D) O(n2 log n)",,,,,1,,,,,,857f7aa0b009c217,pyps/question_papers/CS/2017_CS2.pdf,14,15,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q38.png
+TECH_GATE2017_CS_S2_Q39,TECHNICAL,2017,CS,S2,,39,MCQ,2,"Let 6 denote the transition function and b denote the extended transition function of the €-NFA
+whose transition table is given below:
+b
+a
+{(12}
+{(12}
+{(12}
+{(13}
+ql
+(12
+Ø
+Ø
+Ø
+{(12}
+Then aba) is
+(B) {qo, (11, (13}
+(D) {qo, (12, (13}",,,,,1,,,,,,8588ee7fa3944dbb,pyps/question_papers/CS/2017_CS2.pdf,15,15,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q39.png
+TECH_GATE2017_CS_S2_Q40,TECHNICAL,2017,CS,S2,,40,MCQ,2,"Consider the following languages.
+= {aP I p is a Plime number}
+= {anbtnc2m
+I n 2 0,m 2 0)
+= {anbnc2n
+L4 = {anbn In 2 1)
+Which of the following are CORRECT?
+I. LI is context-free but not regular.
+11. L2 is not context-free.
+Ill. L3 is not context-free but recursive.
+IV. L4 is detenninistic context-free.","1, 11 and IVon1y",11 and 111 only,1 and IV only,111 and IV only,1,,,,,,c0c0b207d3273611,pyps/question_papers/CS/2017_CS2.pdf,15,16,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q40.png
+TECH_GATE2017_CS_S2_Q41,TECHNICAL,2017,CS,S2,,41,MCQ,2,"Let L(R) be the language represented by regular expression R. Let L(G) be the language generated
+by a context free grammar G. Let L(M) be the language accepted by a Turing machine M.
+Which of the following decision problems are undecidable?
+I. Given a regular expression R and a suing w, is w e L(R)?
+11. Given a context-free grammar G, is L(G) = Ø ?
+Ill. Given a context-free grammar G, is L(G) = for some alphabet E ?
+IV. Given a Turing machine M and a stling w, is w e L(M)?",1 and IV only,11 and 111 only,"11, 111 and IVon1y",111 and IV only,1,,,,,,b8f5df2a854a699d,pyps/question_papers/CS/2017_CS2.pdf,16,16,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q41.png
+TECH_GATE2017_CS_S2_Q42,TECHNICAL,2017,CS,S2,,42,MCQ,2,"The next state table of a 2-bit saturating up-counter is given below.
+0
+0
+0
+1
+o
+1
+1
+0
+1
+o
+1
+1
+1
+1
+1
+1
+The counter is built as a synchronous sequential circuit using T flip-flops. The expressions for Tl
+and To are
+(A) Tl = QIQO,
+To=QQ
+= QIQO,
+To = Q + Q
+To = QI + Qo
+QIQO,
+To = QI + Qo",,,,,1,,,,,,d07c22ba7b213c13,pyps/question_papers/CS/2017_CS2.pdf,16,17,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q42.png
+TECH_GATE2017_CS_S2_Q43,TECHNICAL,2017,CS,S2,,43,NAT,2,"Consider the following snippet of a C program. Assume that swap ( &x,
+&y) exchanges the
+contents of x and y.
+int main ( )
+int array C]
+{3,
+5,
+1,
+4,
+6,
+int done = 0;
+int i;
+while (done ==
+0)
+done =
+1;
+for
+if
+(array [i] < array [i +1])
+swap (&array [i] ,
+done =
+C);
+for
+if
+(array [i] > array [i
+swap (&array [i] ,
+done =
+C);
+print f
+The output of the program is",,,,,1,,,,,,995c86d8cbdde04f,pyps/question_papers/CS/2017_CS2.pdf,17,18,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q43.png
+TECH_GATE2017_CS_S2_Q44,TECHNICAL,2017,CS,S2,,44,NAT,2,"Two transactions Tl and T2 are given as
+where ri(v) denotes a read operation by transaction Ti on a variable V and Wi(v) denotes a u•rite
+operation by transaction Ti on a valiable V. The total number of conflict serializable schedules that
+can be fonned by Tl and T2 is",,,,,1,,,,,,fd15113c1fbcd807,pyps/question_papers/CS/2017_CS2.pdf,18,18,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q44.png
+TECH_GATE2017_CS_S2_Q45,TECHNICAL,2017,CS,S2,,45,NAT,2,"The read access times and the hit ratios for different caches in a memory hierarchy are as given
+below.
+Cache
+Read access time Hit ratio
+(in nanoseconds
+I-cache
+2
+0.8
+D-cache
+2
+0.9
+L2-cache
+0.9
+The read access time of main memolY is 90 nanoseconds. Assume that the caches use the refen•ed-
+word-first read policy and the write back policy. Assume that all the caches are direct mapped
+caches. Assume that the dilty bit is always 0 for all the blocks in the caches. In execution of a
+program, 6000 of memory reads are for instluction fetch and 4000 are for memory operand fetch.
+The average read access time in nanoseconds (up to 2 decimal places) is",,,,,1,,,,,,6375b4b495f0b48f,pyps/question_papers/CS/2017_CS2.pdf,18,19,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q45.png
+TECH_GATE2017_CS_S2_Q46,TECHNICAL,2017,CS,S2,,46,NAT,2,"Consider the following database table named top_scorer.
+top scorer
+player
+country
+goals
+Klose
+Gennany
+16
+Ronaldo
+Brazil
+15
+G Müller
+Gennany
+14
+Fontaine
+France
+13
+Pelé
+Brazil
+12
+Klinsmann
+Gennany
+11
+Kocsis
+Hungary
+11
+Batistuta
+Argentina
+10
+Cubillas
+Peru
+10
+Poland
+Lato
+10
+Lineker
+England
+10
+T Müller
+Gennany
+10
+Rahn
+Gennany
+10
+Consider the following SQL query:
+SELECT ta . player FROM top scorer AS ta
+WHERE ta.goals >ALL (SELECT tb.goals
+FROM top scorer AS tb
+WHERE tb. country —
+Spain')
+AND ta.goals >ANY (SELECT tc.goals
+FROM top scorer AS tc
+WHERE tc. country —
+' Germany ' )
+The number of tuples returned by the above SQL quelY is",,,,,1,,,,,,14ee39e7814fb097,pyps/question_papers/CS/2017_CS2.pdf,19,19,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q46.png
+TECH_GATE2017_CS_S2_Q47,TECHNICAL,2017,CS,S2,,47,NAT,2,"If the ordinalY generating function of a sequence {a
+is
+then — ao is equal to
+(I—z)3",,,,,1,,,,,,4bcd924d44248c84,pyps/question_papers/CS/2017_CS2.pdf,19,20,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q47.png
+TECH_GATE2017_CS_S2_Q48,TECHNICAL,2017,CS,S2,,48,NAT,2,"If a random variable X has a Poisson distribution with mean 5, then the expectation E[(X + 2)2]
+equals",,,,,1,,,,,,38aa922ad609fbb4,pyps/question_papers/CS/2017_CS2.pdf,20,20,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q48.png
+TECH_GATE2017_CS_S2_Q49,TECHNICAL,2017,CS,S2,,49,NAT,2,"In a B+ tree, if the search-key value is S bytes long, the block size is 512 bytes and the block
+pointer size is 2 bytes. then the maximum order of the B+ tree is",,,,,1,,,,,,614135081c3e2cc8,pyps/question_papers/CS/2017_CS2.pdf,20,20,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q49.png
+TECH_GATE2017_CS_S2_Q50,TECHNICAL,2017,CS,S2,,50,NAT,2,"A message is made up entirely of characters from the set X
+= The table of
+probabilities for each of the characte1S is shown below:
+Character
+Probability
+0.22
+0.34
+0.17
+0.19
+0.08
+Total
+1.00
+If a message of 100 characters over X is encoded using Huffinan coding, then the expected length
+of the encoded message in bits is",,,,,1,,,,,,7be72971f4dd9926,pyps/question_papers/CS/2017_CS2.pdf,20,21,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q50.png
+TECH_GATE2017_CS_S2_Q51,TECHNICAL,2017,CS,S2,,51,NAT,2,"Consider the set of processes with an•ival time (in milliseconds), CPU burst tilne (in milliseconds),
+and pliority (0 is the highest priority) shown below. None of the processes have 1/0 burst time.
+Process AITival Time Burst Tilne
+Priority
+11
+28
+12
+10
+16
+The average waiting time (in milliseconds) of all the processes using preemptive priority
+scheduling algorithm is",,,,,1,,,,,,83e0f3f9b5f820d4,pyps/question_papers/CS/2017_CS2.pdf,21,21,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q51.png
+TECH_GATE2017_CS_S2_Q52,TECHNICAL,2017,CS,S2,,52,NAT,2,"Ifthe charactefistic polynomial ofa 3 X 3 matlix M over (the set of real numbers) is
+13 — 412 + an + 30, a E R, and one eigenvalue of M is 2, then the largest among the absolute
+values of the eigenvalues of M is",,,,,1,,,,,,4cec74baccd1f866,pyps/question_papers/CS/2017_CS2.pdf,21,21,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q52.png
+TECH_GATE2017_CS_S2_Q53,TECHNICAL,2017,CS,S2,,53,NAT,2,"Consider a machine with a byte addressable main memory of 232 bytes divided into blocks of size
+32 bytes. Assume that a direct mapped cache having 512 cache lines is used with this machine. The
+size of the tag field in bits is",,,,,1,,,,,,1f5339977442aa0c,pyps/question_papers/CS/2017_CS2.pdf,21,22,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q53.png
+TECH_GATE2017_CS_S2_Q54,TECHNICAL,2017,CS,S2,,54,NAT,2,"Consider the following C Program.
+int main ( )
+int m = 10;
+int n, n 1;
+n——;
+——nl;
+n
+print f ( ""%d""
+return O;
+The output of the program is",,,,,1,,,,,,a5339daa825dee8f,pyps/question_papers/CS/2017_CS2.pdf,22,22,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q54.png
+TECH_GATE2017_CS_S2_Q55,TECHNICAL,2017,CS,S2,,55,NAT,2,"Consider the following C Program.
+# include<stdio . h>
+# include<string .
+int main ( )
+char* c
+= ""GATECSIT2017"" ;
+char* p = c;
+print f (l'%d"", (int) stilen (c+2 [p]
+-1));
+return 0;
+The output of the program is",,,,,1,,,,,,a44b827bf93efd3f,pyps/question_papers/CS/2017_CS2.pdf,22,23,1,hybrid,snapshots/technical/2017/CS_S2/2017_CS_S2_TECHNICAL_Q55.png
 TECH_GATE2016_CS_S1_Q11,TECHNICAL,2016,CS,S1,5,11,NAT,1,"Let p,q,r,s represent the following propositions.
 p: x ∈{8,9,10,11,12}
 q: x is a composite number
@@ -7822,6 +9469,1163 @@ minimum number of bits required for the sequence number ﬁeld to achieve 100% u
 is
 .
 CS(Set B)",,,,,0,,,,,,939b376aec21c305,pyps/question_papers/CS/2016_CS.pdf,43,43,1,native_text,
+TECH_GATE2015_CS_S1_Q11,TECHNICAL,2015,CS,S1,1,11,MCQ,1,"= x and h (x) = —E— , then
+If g(x) 1—
+h(g(x))
+h(x)
+-1
+g(x)
+(C)
+(D)
+h(x)",,,,,1,,,,,,31d11cdcb373db55,pyps/question_papers/CS/2015_CS.pdf,6,6,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q11.png
+TECH_GATE2015_CS_S1_Q12,TECHNICAL,2015,CS,S1,1,12,MCQ,1,"limx—ø
+l/x
+(D) Not defined",,,,,1,,,,,,7d29d31e264cc795,pyps/question_papers/CS/2015_CS.pdf,6,6,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q12.png
+TECH_GATE2015_CS_S1_Q13,TECHNICAL,2015,CS,S1,1,13,MCQ,1,"Match the followmg:
+(P) Prim's algorithm for nu.lllmum spannmg tree
+(i) Backtracking
+(Q) Floyd-Warshall algonthm for all pairs shortest paths
+(ii) Greedy method
+(R) Mergesort
+(Ili) Dynamic program.mmg
+(S) Hanultonian circuit
+(iv) Divide and conquer","P-lli, Q-ii, R-iv, S-i","P-i, Q-il, R-iv; S 111","P-ii, Q-ili, R-iv, S-i","P-ii, R-iii, s-iV",1,,,,,,429108022f8f9d69,pyps/question_papers/CS/2015_CS.pdf,7,7,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q13.png
+TECH_GATE2015_CS_S1_Q14,TECHNICAL,2015,CS,S1,1,14,MCQ,1,"WTich one of the following is the recurrence equation for the worst case time complexity of the
+Quicksort algonthm for sotting n ( 2 2) numbers? In the recurence equations given m the options
+below, c is a constant.
+= 2T(n/2) + cn
+(B) T(n) = — 1) + T(l) + cn
+(C) T(n) = 2T(n — 1) + cn
+= T(n/2) + cn",,,,,1,,,,,,c489ad2c1d26e36f,pyps/question_papers/CS/2015_CS.pdf,7,7,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q14.png
+TECH_GATE2015_CS_S1_Q15,TECHNICAL,2015,CS,S1,1,15,MCQ,1,"The height ofa tree is the length of the longest root-to-leaf path in it- The maximum and nummum
+number ofnodes 111 a binary tree of height 5 are","63 and 6, respectively","64 and 5, respectively","32 and 6, respectively","31 and 5, respectively",1,,,,,,da30853c43ebdd8f,pyps/question_papers/CS/2015_CS.pdf,7,7,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q15.png
+TECH_GATE2015_CS_S1_Q16,TECHNICAL,2015,CS,S1,1,16,MCQ,1,"Match the followmg-
+(P) Condition coverage
+(i)
+Black-box testing
+(Q) Equivalence class partitioning
+(li)
+System testing
+(R) Volume testing
+(lil)
+W%te-box testing
+(S) Alpha testing
+(iv)
+Performance testmg","P-ii, Q-lli, R-i, S-iv","P-iii, Q-iv, R-ii, S- i","P-ili, Q-i, R-iv, S-li","P-ili, Q-i, R-ii, S-iv",1,,,,,,38c86e22f005d599,pyps/question_papers/CS/2015_CS.pdf,8,8,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q16.png
+TECH_GATE2015_CS_S1_Q17,TECHNICAL,2015,CS,S1,1,17,MCQ,1,"W111ch of the following is/are con•ect morder traversal sequence(s) of binary search tree(s)?
+1.
+3, 5, 7, 8, 15, 19, 25
+11.
+5, 8, 9, 12, 10, 15, 25
+11L
+2, 7, 10, 8, 14, 16, 20
+4, 6, 7, 9 18, 20, 25",landlV only,llandlllonly,11 andiVon1y,11 only,1,,,,,,7cd6de3754022d7f,pyps/question_papers/CS/2015_CS.pdf,8,8,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q17.png
+TECH_GATE2015_CS_S1_Q18,TECHNICAL,2015,CS,S1,1,18,MCQ,1,W111ch one of the following is TRUE at any valid state in shift-reduce parsmg?,Viable prefixes appear only at the bottom of the stack and not inside,Viable prefixes appear only at the top ofthe stack and not inside,The stack contams only a set of viable prefixes,The stack never contams viable prefixes,1,,,,,,65d791232b138def,pyps/question_papers/CS/2015_CS.pdf,8,8,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q18.png
+TECH_GATE2015_CS_S1_Q19,TECHNICAL,2015,CS,S1,1,19,MCQ,1,WTich one of the followmg is NOT equivalent to p ++ q?,,,,,1,,,,,,b61cc3ce51234fa7,pyps/question_papers/CS/2015_CS.pdf,8,9,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q19.png
+TECH_GATE2015_CS_S1_Q20,TECHNICAL,2015,CS,S1,1,20,MCQ,1,"For a set A, the power set of A is denoted by 2A. If A = (5, {6), (7)}, which of the following options
+are TRUE?",I and Ill only,11 and 111 only,LLand1110n1y,L nand1Von1y,1,,,,,,82983158991b418b,pyps/question_papers/CS/2015_CS.pdf,9,9,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q20.png
+TECH_GATE2015_CS_S1_Q21,TECHNICAL,2015,CS,S1,1,21,MCQ,1,"Consider a 4-bit Johnson counter With an initial value of 0000. The countmg sequence of this
+counter is","O, 1, 3, 7, 15, 14, 12, 8, O","o, 1, 3, 5, 7, 9, 11, 13, 15, o","o, 2, 4, 6, 8, 10, 12, 14, o","o, 8, 12, 14, 15, 7, 3, 1, o",1,,,,,,1babe94842ff0789,pyps/question_papers/CS/2015_CS.pdf,9,9,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q21.png
+TECH_GATE2015_CS_S1_Q22,TECHNICAL,2015,CS,S1,1,22,MCQ,1,"For computers based on three-address Instructlon formats, each address field can be used to spect$r
+which of the followmg:
+(S 1) A memory operand
+(S2) A processor register
+(S3) An Implied accumulator register",Either Sl or S2,Either S2 or S3,only S2 and S3,"All ofS1, S2 and S3",1,,,,,,ef8007cb5d6b6402,pyps/question_papers/CS/2015_CS.pdf,9,10,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q22.png
+TECH_GATE2015_CS_S1_Q23,TECHNICAL,2015,CS,S1,1,23,MCQ,1,"Suppose two hosts use a TCP connection to transfer a large file- W111ch of the followmg statements
+is/are FALSE with respect to the TCP connection?
+L
+If the sequence number of a segment is m, then the sequence number of the subsequent
+segment is always m+l-
+11.
+If the estimated round trip time at any given pomt of time is t sec, the value of the
+retransnussion timeout is always set to geater than or equal to t sec-
+The srze of the advertised wmdow never changes during the course of the TCP connection-
+IIL
+IV.
+The number of unacknowledged bytes at the sender is always less than or equal to the
+advertised window.",111 only,1 and only,landlVon1y,lland1Von1y,1,,,,,,98dd415afc579f4f,pyps/question_papers/CS/2015_CS.pdf,10,10,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q23.png
+TECH_GATE2015_CS_S1_Q24,TECHNICAL,2015,CS,S1,1,24,MCQ,1,"Suppose that everyone m a group of N people wants to commumcate secretly with the N-1 others
+usmg symmetric key cryptographic system The commumcation between any two persons should
+not be decodable by the others m the group. The number of keys required in the system as a whole
+to satisfy the confidentiality requirement is
+(B) NN-I)
+(C) MN-1)/2
+(D) (N-1)2",,,,,1,,,,,,6fe2be8702b9b32a,pyps/question_papers/CS/2015_CS.pdf,10,10,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q24.png
+TECH_GATE2015_CS_S1_Q25,TECHNICAL,2015,CS,S1,1,25,MCQ,1,"WTich of the following statements is/are FALSE?
+L XN•IL overcomes the linutations m I--ITML to suppott a structured way of orgamzmg
+content.
+XN•fL specification is not case sensitive while HTML specification IS case sensitive.
+Ill. XML supports user defined tags while HTML uses pre-defined tags.
+N. >QvfL tags need not be closed while I--ITNIL tags must be closed.",11 only,1 only,11 and IVon1y,111 and IVon1y,1,,,,,,3544f44fcc86f6a4,pyps/question_papers/CS/2015_CS.pdf,10,10,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q25.png
+TECH_GATE2015_CS_S1_Q26,TECHNICAL,2015,CS,S1,1,26,MCQ,1,W111ch one of the following fields of an IP header is NOT modified by a typical IP router?,Checksum,Source address,Time to Live (TTL),Length,1,,,,,,ad96627bc72fb9b1,pyps/question_papers/CS/2015_CS.pdf,11,11,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q26.png
+TECH_GATE2015_CS_S1_Q27,TECHNICAL,2015,CS,S1,1,27,MCQ,1,"In one of the pairs of protocols given below, both the protocols can use multiple TCP connections
+between the same client and the server- W%ch one is that?","HTTP, FTP","HTTP,","FTP, SMTP","HTTP, SMTP",1,,,,,,803cab7133e74681,pyps/question_papers/CS/2015_CS.pdf,11,11,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q27.png
+TECH_GATE2015_CS_S1_Q28,TECHNICAL,2015,CS,S1,1,28,MCQ,1,"For any two languages LI and L2 such that LI is context-free and L2 is recursively enumerable but
+not recursive, which of the following is/are necessanly hue?
+ZI (complement of LI) is recursive
+L
+IL Z2 (complement of L2) is recursive
+Ill. ZI is context-free
+ZI U L2 is recursively enumerable",I only,111 only,111 and1Von1y,landlVon1y,1,,,,,,c4f865d9c36afe0b,pyps/question_papers/CS/2015_CS.pdf,11,11,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q28.png
+TECH_GATE2015_CS_S1_Q29,TECHNICAL,2015,CS,S1,1,29,NAT,1,"Consider a system with byte-addressable memory, 32-bit logical addresses, 4 kilobyte page srze and
+page table entnes of 4 bytes each- The size of the page table in the system 111 megabytes is",,,,,1,,,,,,d6a880a7ad0af99c,pyps/question_papers/CS/2015_CS.pdf,11,12,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q29.png
+TECH_GATE2015_CS_S1_Q30,TECHNICAL,2015,CS,S1,1,30,NAT,1,"The following fivo ftmctions PL
+and P2
+that share a variable B with an initial value of 2 execute
+concurrently.
+c
+D
+The number of distinct values that B can possibly take after the execution is",,,,,1,,,,,,03373f62b953c1c1,pyps/question_papers/CS/2015_CS.pdf,12,12,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q30.png
+TECH_GATE2015_CS_S1_Q31,TECHNICAL,2015,CS,S1,1,31,MCQ,1,SELECT operation in SQL is equivalent to,the selection operation in relational algebra,"the selection operation in relational algebra, except that SELECT in SQL retains duplicates",the projection operation in relational algebra,"the projection operation in relational algebra, except that SELECT in SQL retains duplicates",1,,,,,,594c62a78cf65360,pyps/question_papers/CS/2015_CS.pdf,12,12,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q31.png
+TECH_GATE2015_CS_S1_Q32,TECHNICAL,2015,CS,S1,1,32,MCQ,1,"A file is orgamzed so that the ordering of data records is the same as or close to the ordermg of data
+entnes m some Index- Then that Index is called",Dense,Sparse,Clustered,Unclustered,1,,,,,,18acdcad3f264684,pyps/question_papers/CS/2015_CS.pdf,12,12,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q32.png
+TECH_GATE2015_CS_S1_Q33,TECHNICAL,2015,CS,S1,1,33,NAT,1,"2
+2
+In the LU decomposition of the matrix
+if the diagonal elements of U are both 1, then the
+4
+9
+lower diagonal entry 122 of L is",,,,,1,,,,,,bacbb8d05f09009a,pyps/question_papers/CS/2015_CS.pdf,12,13,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q33.png
+TECH_GATE2015_CS_S1_Q34,TECHNICAL,2015,CS,S1,1,34,NAT,1,"The output of the following C program is
+void f1 (int a, int b) {
+int c;
+c=a; a=b; b=c;
+void f2 (int int
+int c;
+int main ( ) {
+int a=4, b=5,
+c=6;
+printf ( ""*d"", c-a—b) ;",,,,,1,,,,,,66d4d267eaefea3d,pyps/question_papers/CS/2015_CS.pdf,13,13,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q34.png
+TECH_GATE2015_CS_S1_Q35,TECHNICAL,2015,CS,S1,1,35,MCQ,1,WTat are the worst-case complexities of insertion and deletion of a key in a binary search tree?,B(log n) for both insertion and deletion,9(n) for both insertion and deletion,9(n) for inseråon and 9(log n) for deletion,B(logn) for insertion and B(n) for deletion,1,,,,,,69937d28cfb212f7,pyps/question_papers/CS/2015_CS.pdf,13,13,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q35.png
+TECH_GATE2015_CS_S1_Q36,TECHNICAL,2015,CS,S1,1,36,NAT,2,"Suppose that the stop-and-wait protocol is used on a link with a bit rate of 64 kilobits per second
+and 20 nulliseconds propagation delay. Assume that the transnussion tme for the
+acknowledgement and the processmg time at nodes are negligible. Then the m.lmmum frame Size m
+bytes to achieve a link utilization of at least 50% is",,,,,1,,,,,,af8cda7cbac4a847,pyps/question_papers/CS/2015_CS.pdf,14,14,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q36.png
+TECH_GATE2015_CS_S1_Q37,TECHNICAL,2015,CS,S1,1,37,MCQ,2,"Consider a max heap, represented by the array: 40, 30, 20, 10, 15, 16, 17, 8, 4.
+Anay Index
+Value
+40
+30
+20
+10 15
+16
+17
+8
+4
+Now consider that a value 35 is insetted Into this heap. After insertion, the new heap is","40, 30, 20, 10, 15, 16, 17, 8, 4, 35","40, 35, 20, 10, 30, 16, 17, 8, 4, 15","40, 30, 20, 10, 35, 16, 17, 8, 4, 15","40, 35, 20, 10, 15, 16, 17, 8, 4, 30",1,,,,,,af08b5c5fc45e3ea,pyps/question_papers/CS/2015_CS.pdf,14,14,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q37.png
+TECH_GATE2015_CS_S1_Q38,TECHNICAL,2015,CS,S1,1,38,NAT,2,"Consider the following C program segment-
+while (first <= last)
+if (array [middle] < search)
+first = middle + 1;
+else if (array [middle]
+search)
+found = TRUE;
+else last = middle — 1
+middle = (first + last) / 2;
+if (first > last) not?resent =
+TRUE;
+The cyclomatic complexity of the program segment is",,,,,1,,,,,,c6b7355f3c6f37c4,pyps/question_papers/CS/2015_CS.pdf,14,14,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q38.png
+TECH_GATE2015_CS_S1_Q39,TECHNICAL,2015,CS,S1,1,39,NAT,2,"Consider a LAN with four nodes Sl, S2,S3 and S4. Time is divided Into fixed-stze slots, and a node
+can begm its transnussion only at the begmning of a slot- A collision is said to have occured if
+more than one node transmit in the same slot. The probabilities of generation of a frame m a time
+slot by and S4 are 0.1, 0.2, 0.3 and 0.4, respectively- The probability of sending a frame m
+the first slot without any collision by any of these four stations is",,,,,1,,,,,,f52d0dd5e3b6e1db,pyps/question_papers/CS/2015_CS.pdf,15,15,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q39.png
+TECH_GATE2015_CS_S1_Q40,TECHNICAL,2015,CS,S1,1,40,MCQ,2,"The bmary operator is defined by the following truth table.
+0
+0
+0
+o
+1
+1
+1
+0
+1
+1
+1
+0
+WTich one of the following is true about the bmary operator",Both commutative and associative,Commutative but not associative,Not commutative but associative,Neither commutative nor associative,1,,,,,,195e18e495eb9989,pyps/question_papers/CS/2015_CS.pdf,15,15,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q40.png
+TECH_GATE2015_CS_S1_Q41,TECHNICAL,2015,CS,S1,1,41,NAT,2,1,,,,,1,,,,,,bc5055ef1fceeca8,pyps/question_papers/CS/2015_CS.pdf,15,15,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q41.png
+TECH_GATE2015_CS_S1_Q42,TECHNICAL,2015,CS,S1,1,42,MCQ,2,"Suppose C = (p, q, r, s, t) is a lattice represented by the followmg Hasse diagram:
+s
+q
+For any x, y E C, not necessanly distinct, x V y and x A y are jotn and meet of x, y, respectively.
+Let C3 = ((x,y, z): x, y , z E C) be the set of all ordered triplets of the elements of C- Let pr be the
+probability that an element (x, y, z) E T.3 chosen equiprobably satisfies x V (y A z) = (x V y) A
+(x V z). Then
+1",,,,,1,,,,,,fd0c4b78d04e1a65,pyps/question_papers/CS/2015_CS.pdf,15,16,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q42.png
+TECH_GATE2015_CS_S1_Q43,TECHNICAL,2015,CS,S1,1,43,MCQ,2,"Consider the operations
+f(X,Y,Z) = x'yz + W' + Y'z' and g(X,Y,Z) = x'yz + x'yz' + xy
+WTich one ofthe following is correct?",Both (f) and (g) ar ftnctionally complete,Only (f} is ftnctionally complete,Only (g) is functionally complete,Neither (f} nor (g) is ftnctionally complete,1,,,,,,cacceb8ec5e7cef1,pyps/question_papers/CS/2015_CS.pdf,16,16,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q43.png
+TECH_GATE2015_CS_S1_Q44,TECHNICAL,2015,CS,S1,1,44,NAT,2,"Let G be a connected planar graph with 10 vertices- If the number of edges on each face is three,
+then the number of edges in G is",,,,,1,,,,,,fada4db6ec99fa68,pyps/question_papers/CS/2015_CS.pdf,16,17,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q44.png
+TECH_GATE2015_CS_S1_Q45,TECHNICAL,2015,CS,S1,1,45,MCQ,2,"Let an represent the number of bit strings of length n contaming two consecutive Is. is the
+rectu•rence relation fora ?
+(A) an—2 + an—I + 2
+(B) an—2 + 2an_l + 2
+2 an_2 + 2 a + 2",,,,,1,,,,,,0ece8d825bb58403,pyps/question_papers/CS/2015_CS.pdf,17,17,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q45.png
+TECH_GATE2015_CS_S1_Q46,TECHNICAL,2015,CS,S1,1,46,MCQ,2,"A variable x is said to be live at a statement Si m a program if the followmg three conditions hold
+simultaneously:
+There exists a statement Sj that uses x
+1.
+There is a path from Si to Sj in the flow graph conesponding to the program
+11.
+The path has no Intervenmg assignment to x mcludmg at Si and Sj
+2
+The variables which are live both at the statement in basic block 2 and at the statement in basic
+block 3 of the above control flow graph are",,,,,1,,,,,,ab3c6e8c9fba6075,pyps/question_papers/CS/2015_CS.pdf,17,17,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q46.png
+TECH_GATE2015_CS_S1_Q47,TECHNICAL,2015,CS,S1,1,47,NAT,2,"The least number of temporary variables reqmred to create a three-address code in static smgle
+assignment fonnforthe expression q + r/ 3 + s —t* 5 + u * v/w is",,,,,1,,,,,,6e9496c8c4015c25,pyps/question_papers/CS/2015_CS.pdf,17,18,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q47.png
+TECH_GATE2015_CS_S1_Q48,TECHNICAL,2015,CS,S1,1,48,NAT,2,"Consider an Entity-Relationshlp (ER) model in which entity sets El and E2 are connected by an
+m : n relationship R12- El andE3 are connected by a 1 : n (1 on the side of El and n on the side of
+E3) relationship RB-
+El has two single-valued attributes all and an of which all is the key attribute. E2 has ftvo smgle-
+valued attributes and an of which is the key attribute. E; has two single-valued attributes a31
+and an of which is the key attribute- The relationships do not have any attributes.
+If a relational model is denved from the above ER model, then the nummum number of relations
+that would be generated if all the relations are m is",,,,,1,,,,,,d21230b7aeecafbb,pyps/question_papers/CS/2015_CS.pdf,18,18,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q48.png
+TECH_GATE2015_CS_S1_Q49,TECHNICAL,2015,CS,S1,1,49,NAT,2,"Consider the DFAs M and N given above. The number of states m a minimal DFA that accepts the
+language L(M) n L(N) is",,,,,1,,,,,,cac3c2384d3535df,pyps/question_papers/CS/2015_CS.pdf,18,18,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q49.png
+TECH_GATE2015_CS_S1_Q50,TECHNICAL,2015,CS,S1,1,50,MCQ,2,"Consider the NPDA (Q = = (0,1), r = (0,1, I), 6, qo, i, F = (Ch)), where (as
+per usual convention) Q is the set of states, is the input alphabet, r is the stack alphabet, is the
+state transition ftnction, qo is the initial state, L is the initial stack symbol, and F is the set of
+acceptmg states. The state transition is as follows:
+l,oz + z
+W%ch one of the followmg sequences must follow the string 101100 so that the overall string is
+accepted by the automaton?",10110,10010,01010,01001,1,,,,,,3271a71e1d17fc6c,pyps/question_papers/CS/2015_CS.pdf,18,19,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q50.png
+TECH_GATE2015_CS_S1_Q51,TECHNICAL,2015,CS,S1,1,51,MCQ,2,"Let G = (V, E) be a Simple undirected gaph, and s be a particular vertex in it called the source-
+For x e V , let d(x) denote the shortest distance in G from s to x - A breadth first search (BFS) is
+performed starting at s - Let T be the resultant BFS tree- If (u,v) is an edge of G that is not in T ,
+then which one of the following CANNOT be the value of d(u) — d (v) ?",,,,,1,,,,,,598f26f00d245a90,pyps/question_papers/CS/2015_CS.pdf,19,19,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q51.png
+TECH_GATE2015_CS_S1_Q52,TECHNICAL,2015,CS,S1,1,52,NAT,2,"Consider a umprocessor system executing three tasks Tl, T2 and T3, each of which is composed of
+an infinite sequence of jobs (or instances) which amve penodlcally at intervals of 3, 7 and 20
+milliseconds, respectively- The pnonty of each task is the Inverse of its penod, and the available
+tasks are scheduled m order of pnorlty, with the highest priority task scheduled first. Each Instance
+of TI, T2 and T3 requires an execution time of 1, 2 and 4 milliseconds, respectively Given that all
+tasks initially amve at the beginning of the nulhsecond and task preemptions are allowed, the
+first instance ofT3 completes its execution at the end of
+milliseconds.",,,,,1,,,,,,2dbadcc5a537934f,pyps/question_papers/CS/2015_CS.pdf,19,20,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q52.png
+TECH_GATE2015_CS_S1_Q53,TECHNICAL,2015,CS,S1,1,53,MCQ,2,"A positive edge-triggered D flip-flop is connected to a positive edge-triggered JK flip-flop as
+follows. The Q output of the D flip-flop is connected to both the J and K inputs of the JK flip-flop,
+while the Q output of the JK flip-flop is connected to the input of the D flip-flop. Imtially, the
+output of the D flip-flop is set to logic one and the output of the JK flip-flop is cleared. VM1ich one
+of the followmg is the bit sequence (including the initial state) generated at the Q output of the JK
+flip-flop when the flip-flops are connected to a free-runmng common clock? Assume that J = K = 1
+is the toggle mode and J = K = 0 is the state-holding mode of the JK flip-flop. Both the flip-flops
+have non-zero propagation delays.",0110110--,0100100--,011101110--,011001100--,1,,,,,,03bc9c466d97ee60,pyps/question_papers/CS/2015_CS.pdf,20,20,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q53.png
+TECH_GATE2015_CS_S1_Q54,TECHNICAL,2015,CS,S1,1,54,NAT,2,"Consider a disk pack With a seek time of 4 milliseconds and rotational speed of 10000 rotations per
+minute (RPM)- It has 600 sectors per track and each sector can store 512 bytes of data- Consider a
+file stored m the disk The file contains 2000 sectors. Assume that every sector access necessitates a
+seek, and the average rotational latency for accessing each sector is half of the time for one
+complete rotation- The total time (in milliseconds) needed to read the entire file is",,,,,1,,,,,,0b9a0d858fa5f01f,pyps/question_papers/CS/2015_CS.pdf,20,20,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q54.png
+TECH_GATE2015_CS_S1_Q55,TECHNICAL,2015,CS,S1,1,55,NAT,2,"Consider a non-pipelined processor with a clock rate of 2.5 gigahertz and average cycles per
+instruction of four- The same processor is upgraded to a pipelmed processor with five stages; but
+due to the mtemal pipeline delay, the clock speed is reduced to 2 gigahertz Assume that there are
+no stalls m the pipeline. The speed up achieved m this pipelined processor rs",,,,,1,,,,,,6b4fe5895088e0bf,pyps/question_papers/CS/2015_CS.pdf,20,21,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q55.png
+TECH_GATE2015_CS_S1_Q56,TECHNICAL,2015,CS,S1,1,56,NAT,2,"Suppose the following disk request sequence (track numbers) for a disk with 100 tracks is given:
+45, 20, 90, 10, 50, 60, 80, 25, 70. Assume that the mltial position of the P.JW head is on track 50.
+The additional distance that will be traversed by the POW head when the Shortest Seek Tune First
+(SSTF) algorithm is used compared to the SCAN (Elevator) algonthm (assuming that SCANT
+algorithm moves towards 100 when it starts execution) is
+tracks.",,,,,1,,,,,,57a084b283af8c20,pyps/question_papers/CS/2015_CS.pdf,21,21,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q56.png
+TECH_GATE2015_CS_S1_Q57,TECHNICAL,2015,CS,S1,1,57,MCQ,2,"Consider a mam memory with five page frames and the following sequence of page references: 3,
+8, 2, 3, 9, 1, 6, 3, 8, 9, 3, 6, 2, 1, 3. Which one of the following is true with respect to page
+replacement policies First In First Out (FIFO) and Least Recently Used (LRU)?",Both Incur the same number of page faults,ÆO Incurs 2 more page faults than LRU,LRIJ incurs 2 more page faults than ÆC),ÆC) mcurs 1 more page faults than LRU,1,,,,,,254b2aac5e28c783,pyps/question_papers/CS/2015_CS.pdf,21,21,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q57.png
+TECH_GATE2015_CS_S1_Q58,TECHNICAL,2015,CS,S1,1,58,NAT,2,"2/7
+cos(l / x)",,,,,1,,,,,,ffdd6a005d5e5ea6,pyps/question_papers/CS/2015_CS.pdf,21,21,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q58.png
+TECH_GATE2015_CS_S1_Q59,TECHNICAL,2015,CS,S1,1,59,MCQ,2,"Consider the following 2 x 2 matrix A where two elements are unknown and are marked by a and
+b- The eigenvalues of this matrix are -1 and 7. WTat are the values ofa and b?
+=4,b=6
+—3,",,,,,1,,,,,,32ddbd283e2932d2,pyps/question_papers/CS/2015_CS.pdf,22,22,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q59.png
+TECH_GATE2015_CS_S1_Q60,TECHNICAL,2015,CS,S1,1,60,MCQ,2,"An algorithm performs (IogN)V2find operations, N insert operations, (IogN)1/2 delete
+operations, and (log N) decrease-key operations on a set of data items with keys drawn from a
+linearly ordered set For a delete operation, a pomter is provided to the record that must be deleted
+For the decrease-key operation, a pomter is provided to the record that has its key decreased. Which
+one of the followmg data structures is the most suited for the algorithm to use, if the goal is to
+achieve the best total asymptotic complexity considering all the operations?",Unsorted array,Min-heap,Sorted array,Sorted doubly linked list,1,,,,,,922ec4e40d2ffbd2,pyps/question_papers/CS/2015_CS.pdf,22,22,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q60.png
+TECH_GATE2015_CS_S1_Q61,TECHNICAL,2015,CS,S1,1,61,NAT,2,"Consider the following relations:
+Student
+Performance
+Roll No Student Name
+Roll No
+Course Marks
+1
+1
+Math
+80
+2
+Rohit
+1
+En 1ish
+70
+3
+2
+Math
+75
+En 1ish
+3
+80
+2
+Ph ics
+65
+3
+Math
+80
+Consider the following SQL query.
+SELECT S . Student Name, sum (P . Marks)
+FROM Student S, Performance P
+WHERE S. Roll No —
+P.R011 No
+GROUP BY s.sEudent Name
+The number ofrows that will be returned by the SQL query is",,,,,1,,,,,,61c5ecb5e7976fd9,pyps/question_papers/CS/2015_CS.pdf,22,23,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q61.png
+TECH_GATE2015_CS_S1_Q62,TECHNICAL,2015,CS,S1,1,62,MCQ,2,"WTat is the output of the following C code? Assume that the address of x is 2000 (in decimal) and
+an Integer requtres four bytes of memoty
+int main ( ) {
+unsigned int x [4] [3] —
+printf ( ""*u,","2036, 2036, 2036","2012, 4, 2204","2036, 10, 10","2012, 4, 6",1,,,,,,e416977bd1bbf264,pyps/question_papers/CS/2015_CS.pdf,23,23,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q62.png
+TECH_GATE2015_CS_S1_Q63,TECHNICAL,2015,CS,S1,1,63,NAT,2,"The graph shown below has 8 edges with distinct integer edge weights. The mlmmum spannmg tree
+(MST) is of weight 36 and contams the edges: C), (B, C), (B, E), (E, F), (D, F)}. The edge
+weights of only those edges which are in the MST are given in the figure shown below- The
+nummum possible sum of weights of all 8 edges of tins graph is
+15
+4
+2
+9
+6",,,,,1,,,,,,40ef0e8806f22bb6,pyps/question_papers/CS/2015_CS.pdf,23,24,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q63.png
+TECH_GATE2015_CS_S1_Q64,TECHNICAL,2015,CS,S1,1,64,MCQ,2,"Consider the following C function-
+int funi (int n) {
+int
+for (1=1;
+for
+j=j/2)
+for
+(k=l;
+return q;
+W111ch one of the following most closely approximates the retum value of the ftnction funl?
+(A) 113
+(C) nlogn
+(D) n log(log n)
+(B) n(log",,,,,1,,,,,,99dca7897681a131,pyps/question_papers/CS/2015_CS.pdf,24,24,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q64.png
+TECH_GATE2015_CS_S1_Q65,TECHNICAL,2015,CS,S1,1,65,MCQ,2,"Consider the following pseudo code, where x and y are positive Integers.
+begin
+while r 2 y do
+begin
+end
+The post condition that needs to be satisfied after the program temunates is
+(A) (r = qx + y A r < y)
+(B) (x = qy+r A r < y)
+(C) (y = qx+r O < r < y)",,,,,1,,,,,,4c2b9515646aa349,pyps/question_papers/CS/2015_CS.pdf,24,25,1,hybrid,snapshots/technical/2015/CS_S1/2015_CS_S1_TECHNICAL_Q65.png
+TECH_GATE2015_CS_S2_Q11,TECHNICAL,2015,CS,S2,2,11,MCQ,1,"Consider the following two statements.
+Sl: If a candidate is known to be corrupt, then he will not be elected
+S2: If a candidate is kind, he will be elected
+W111ch one of the following statements follows from Sl and S2 as per sound inference rules of
+logic?","If a person is known to be corrupt, he is kind","If a person is not knovm to be comtpt, he is not kind","If a person is kind, he is not known to be corrupt","If a person is not kind, he is not known to be corrupt",1,,,,,,5070ba194d81263b,pyps/question_papers/CS/2015_CS.pdf,30,31,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q11.png
+TECH_GATE2015_CS_S2_Q12,TECHNICAL,2015,CS,S2,2,12,NAT,1,"The cardinality of the power set of { O, 1, 2, .
+10} is",,,,,1,,,,,,c5c9ab8d0fc585d0,pyps/question_papers/CS/2015_CS.pdf,31,31,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q12.png
+TECH_GATE2015_CS_S2_Q13,TECHNICAL,2015,CS,S2,2,13,MCQ,1,"Let R be the relation on the set of positive Integers such that aRb if and only if a and b are distinct
+and have a common divisor other than 1. Which one of the following statements about R is true?",R is symmetric and reflexive but not transitive,R is reflexive but not symmetric and not transitive,R is transitive but not reflexrve and not symmetric,R is symmetric but not reflexive and not transitive,1,,,,,,37af746feeb6c8fc,pyps/question_papers/CS/2015_CS.pdf,31,31,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q13.png
+TECH_GATE2015_CS_S2_Q14,TECHNICAL,2015,CS,S2,2,14,NAT,1,The number of divisors of 2100 is,,,,,1,,,,,,64c648ff5c3d416b,pyps/question_papers/CS/2015_CS.pdf,31,31,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q14.png
+TECH_GATE2015_CS_S2_Q15,TECHNICAL,2015,CS,S2,2,15,NAT,1,"The larger of the two eigenvalues of the matrix
+is",,,,,1,,,,,,68856aa68af53f2d,pyps/question_papers/CS/2015_CS.pdf,31,32,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q15.png
+TECH_GATE2015_CS_S2_Q16,TECHNICAL,2015,CS,S2,2,16,MCQ,1,"An unordered list contams n distmct elements. The number of compansons to find an element m
+this list that is neither maximum nor mmlmum IS",601 log n),ecn),O(log n),6(1),1,,,,,,a9f120247d6dcb2f,pyps/question_papers/CS/2015_CS.pdf,32,32,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q16.png
+TECH_GATE2015_CS_S2_Q17,TECHNICAL,2015,CS,S2,2,17,NAT,1,"The nummum number of JK flip-flops required to construct a synchronous counter with the count
+sequence is",,,,,1,,,,,,05f32db9b9e23566,pyps/question_papers/CS/2015_CS.pdf,32,32,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q17.png
+TECH_GATE2015_CS_S2_Q18,TECHNICAL,2015,CS,S2,2,18,NAT,1,"Assume that for a cefam processor, a read request takes 50 nanoseconds on a cache miss and 5
+nanoseconds on a cache hit- Suppose while runmng a program, it was obsened that 80% of the
+processor's read requests result m a cache hit. The average read access time m nanoseconds is",,,,,1,,,,,,e0d05c4abc8c9cbf,pyps/question_papers/CS/2015_CS.pdf,32,32,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q18.png
+TECH_GATE2015_CS_S2_Q19,TECHNICAL,2015,CS,S2,2,19,NAT,1,"A computer system Implements a 40-bit virtual address, page srze of 8 kilobytes, and a 128-ent1Y
+translation look-aside buffer (TLB) orgamzed into 32 sets each having four ways. Assume that the
+TLB tag does not store any process id. The mmrmum length of the TLB tag m bits IS",,,,,1,,,,,,5f199f219f7184e0,pyps/question_papers/CS/2015_CS.pdf,32,32,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q19.png
+TECH_GATE2015_CS_S2_Q20,TECHNICAL,2015,CS,S2,2,20,MCQ,1,"Consider the following statements.
+The complement of every Tunng decidable language is Turing decidable
+There exists some language which is m NP but is not Turing decidable
+If L is a language m NP, L is Turing decidable
+Wllich of the above statements is/are true?",only 11,Only 111,Onlylandll,Onlylandlll,1,,,,,,d93d2ccc8dd2a23c,pyps/question_papers/CS/2015_CS.pdf,33,33,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q20.png
+TECH_GATE2015_CS_S2_Q21,TECHNICAL,2015,CS,S2,2,21,MCQ,1,"Consider the followmg fimction written m the C programmmg language.
+void foo (char {
+if ( !=
+foo (a+l) ;
+putchar ( *a) ;
+The output of the above fimction on Input
+""ABCD EFGW is",ABCD EFGH,ABCD,HGFE DCBA,DCBA,1,,,,,,8b284697428756bc,pyps/question_papers/CS/2015_CS.pdf,33,33,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q21.png
+TECH_GATE2015_CS_S2_Q22,TECHNICAL,2015,CS,S2,2,22,MCQ,1,"Consider a complete binary tree where the left and the right subtrees of the root are max-heaps. The
+lower bound for the number of operations to convert the tree to a heap is",Q(log n),not),logn),Q(n2),1,,,,,,dcbd4145aef4f08d,pyps/question_papers/CS/2015_CS.pdf,33,33,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q22.png
+TECH_GATE2015_CS_S2_Q23,TECHNICAL,2015,CS,S2,2,23,NAT,1,A binary tree T has 20 leaves. The number of nodes in T having fivo children is,,,,,1,,,,,,f6f6a4656ab56e7b,pyps/question_papers/CS/2015_CS.pdf,34,34,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q23.png
+TECH_GATE2015_CS_S2_Q24,TECHNICAL,2015,CS,S2,2,24,NAT,1,"Consider the following C ftnction-
+int fun (int n) {
+int x=l, k;
+if (n==l) return x;
+for (k=l;
+x = x + fun (k)
+fun (n—k) ;
+return x;
+The retum value of fun (5) is",,,,,1,,,,,,8910801a766a04f4,pyps/question_papers/CS/2015_CS.pdf,34,34,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q24.png
+TECH_GATE2015_CS_S2_Q25,TECHNICAL,2015,CS,S2,2,25,MCQ,1,"A software requirements specification (SRS) document should avoid discussing which one of the
+following?",User interface issues,Non-functional requirements,Design specification,Interfaces with third party software,1,,,,,,96d47fa48e85a200,pyps/question_papers/CS/2015_CS.pdf,34,34,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q25.png
+TECH_GATE2015_CS_S2_Q26,TECHNICAL,2015,CS,S2,2,26,MCQ,1,"Consider two decision problems QI, Q2 such that QI reduces m polynomial time to 3-SAT and
+3-SAT reduces in polynomial tune to Q2- Then which one of the followmg is consistent with the
+above statement?","QI is m NP, Q2 is NP hard.","Q2 is in NP, QI is NP hard.",Both QI and Q2 are m NP,Both QI and Q2 are NP hard,1,,,,,,9ed50c948e0d9bbf,pyps/question_papers/CS/2015_CS.pdf,34,35,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q26.png
+TECH_GATE2015_CS_S2_Q27,TECHNICAL,2015,CS,S2,2,27,MCQ,1,"Match the followmg:
+P.
+Lexical analysis
+1- Graph colonng
+2- DFA numnuzation
+Q Parsmg
+Register allocation
+3. Post-order traversal
+S.
+Expression evaluation
+4- Production tree
+P-2, Q-3, R-1, S-4
+(B)
+P-2, Q-1, R-4, S-3
+(C)
+P-2, Q-4, R-1, S-3
+(D)
+P-2, Q-3, R-4, s-l",,,,,1,,,,,,99db9b09d8fea2ea,pyps/question_papers/CS/2015_CS.pdf,35,35,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q27.png
+TECH_GATE2015_CS_S2_Q28,TECHNICAL,2015,CS,S2,2,28,MCQ,1,"In the context of abstract-syntax-tree (AST) and control-flow-graph (CFG), which one of the
+followmg is TRUE?
+In both AST and CFG, let node N2 be the successor of node Nl. In the input prograru the code
+corresponding to N2 is present after the code conesponding to Nl
+(B)
+For any Input program, neither AST nor CFG will contain a cycle
+(C)
+The maximum number of successors of a node in an AST and a CFG depends on the Input
+program
+(D)
+Each node m AST and CFG conesponds to at most one statement m the Input program",,,,,1,,,,,,860da9e12c79e65a,pyps/question_papers/CS/2015_CS.pdf,35,35,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q28.png
+TECH_GATE2015_CS_S2_Q29,TECHNICAL,2015,CS,S2,2,29,MCQ,1,"Consider the basic COCOMO model where E is the effort applied m person-months, D is the
+development tune in chronological months, KLOC is the estimated number of delivered Imes of
+code (in thousands) and ctb, bb, Cb, db have their usual meanmgs- The basic COCOMO equations
+are of the form
+= at, (KLOC) exp(bb) , D = % (E) exp(db)
+— ab (KLOC) exp(bb) , E = % (D) exp(db)
+ab exp(bb) , D = (KLOC) exp(db)
+= at, exp(db), D = Cb (KLOC) exp(bb)",,,,,1,,,,,,d1df04a33dda7358,pyps/question_papers/CS/2015_CS.pdf,36,36,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q29.png
+TECH_GATE2015_CS_S2_Q30,TECHNICAL,2015,CS,S2,2,30,MCQ,1,"A system has 6 identical resources and N processes competmg for them Each process can request
+atmost 2 resources. W%ch one of the following values of N could lead to a deadlock?",,,,,1,,,,,,823ef493c7567e29,pyps/question_papers/CS/2015_CS.pdf,36,36,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q30.png
+TECH_GATE2015_CS_S2_Q31,TECHNICAL,2015,CS,S2,2,31,MCQ,1,"Consider the following transaction mvolvmg two bank accounts x and y .
+read (x); x
+x — 50; write (x); read (y); y:= y + 50; write (y)
+The constraint that the sum of the accounts x and y should remain constant is that of",Atonucity,Consistency,Isolation,Durability,1,,,,,,0e8f94593c51b826,pyps/question_papers/CS/2015_CS.pdf,36,36,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q31.png
+TECH_GATE2015_CS_S2_Q32,TECHNICAL,2015,CS,S2,2,32,NAT,1,"With reference to the B+ tree Index of order 1 shown below, the nummum number of nodes
+(including the Root node) that must be fetched m order to satis$' the following query: ""Get all
+records with a search key greater than or equal to 7 and less than 15"" is
+13
+17
+11
+13
+15
+17",,,,,1,,,,,,899f4106cfb3f4ca,pyps/question_papers/CS/2015_CS.pdf,36,37,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q32.png
+TECH_GATE2015_CS_S2_Q33,TECHNICAL,2015,CS,S2,2,33,MCQ,1,"Identi$r the corect order m which a server process must Invoke the firnction calls accept,
+bind, listen, and recv accordmg to socket APL","listen, accept, bind, recv","bmd, listen, accept, recv","bmd, accept, listen, recv","accept, listen, bmd, recv",1,,,,,,caaefe6ebc0ff156,pyps/question_papers/CS/2015_CS.pdf,37,37,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q33.png
+TECH_GATE2015_CS_S2_Q34,TECHNICAL,2015,CS,S2,2,34,NAT,1,"A link has a transnussion speed of 106 bits/sec. It uses data packets of srze 1000 bytes each
+Assume that the acknowledgment has negligible transnussion delay, and that its propagation delay
+is the same as the data propagation delay. Also assume that the processing delays at nodes are
+negligible- The efficiency of the stop-and-walt protocol m this setup is exactly 25%- The value of
+the one-way propagation delay (in milliseconds) is",,,,,1,,,,,,bea52b99d3a50e7d,pyps/question_papers/CS/2015_CS.pdf,37,37,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q34.png
+TECH_GATE2015_CS_S2_Q35,TECHNICAL,2015,CS,S2,2,35,MCQ,1,Wluch one of the following statements is NOT correct about HTTP coolaes?,A cookle is a piece of code that has the potential to compromise the security of an Intemet user,A cookie gams entry to the user's work area through an I--ITTP header,A cookie has an expiry date and time,Cookles can be used to track the browsmg pattem of a user at a particular site,1,,,,,,de583a79d57b556e,pyps/question_papers/CS/2015_CS.pdf,37,38,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q35.png
+TECH_GATE2015_CS_S2_Q36,TECHNICAL,2015,CS,S2,2,36,MCQ,2,"Consider the followmg routing table at an IP router:
+Network No.
+Net -Mask
+Next 1--10
+128.96.170.0
+255.255.254.0
+Interface 0
+128.96.168.0
+255.255.254.0
+Interface 1
+128.96.166.0
+255.255.254.0
+128.96.164.0
+255.255.252.0
+o.o.o.o
+Default
+For each IP address in Group I identi$' the correct choice of the next hop from Group usmg the
+entries from the routing table above.
+Group I
+Group 11
+i) 128.96.171.92
+a) Interface 0
+ii) 128.96.167.151
+b) Interface 1
+iii) 128.96.163.151
+c) R2
+iv) 128.96.165.121","i-a, il-c, ill-e, iv-d","i-a, ii-d, iii-b, iv-e","i-b, ii-c, ill-d, iv-e","i-b, ii-c, Ill-e, iv-d",1,,,,,,a6c72da0c80560de,pyps/question_papers/CS/2015_CS.pdf,38,38,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q36.png
+TECH_GATE2015_CS_S2_Q37,TECHNICAL,2015,CS,S2,2,37,MCQ,2,"Host A sends a UDP datagram containing 8880 bytes of user data to host B over an Ethemet LAN
+Ethemet frames may cany data up to 1500 bytes (i.e. MTU=1500 bytes). Size of UDP header is 8
+bytes and size of IP header is 20 bytes. There is no option field in IP header- How many total
+number of IP fragments will be transnutted and what will be the contents of offset field m the last
+fragment?",6 and 925,6 and 7400,7 and 1110,7 and 8880,1,,,,,,78fe20b0aa853fed,pyps/question_papers/CS/2015_CS.pdf,38,39,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q37.png
+TECH_GATE2015_CS_S2_Q38,TECHNICAL,2015,CS,S2,2,38,MCQ,2,"Assume that the bandwidth for a TCP connection is 1048560 bits /sec. Let u be the value of RTT in
+milliseconds (rounded off to the nearest integer) after which the TCP window scale option is
+needed. Let ß be the maximum possible window size with window scale option. Then the values of
+u and are","63 milliseconds, 65535 x 214","63 milliseconds, 65535 x 216","500 milliseconds, 65535 x 214","500 milliseconds, 65535 x 216",1,,,,,,1cb5e0ffeb33e628,pyps/question_papers/CS/2015_CS.pdf,39,39,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q38.png
+TECH_GATE2015_CS_S2_Q39,TECHNICAL,2015,CS,S2,2,39,MCQ,2,"Consider a sunple checkpomtmg protocol and the following set of operations in the log-
+(start, T4); (wnte, T4, y, 2, 3); (start, T 1); (comnut, T4); (write, T 1, z, 5, 7);
+(checkpomt);
+(start, T2); (unte, T2, x, 1, 9); (comnut, T2); (stan, T3), (write, T3, z, 7, 2);
+If a crash happens now and the system tries to recover using both undo and redo operations, what
+are the contents of the undo list and the redo list?","Undo: T3, Tl; Redo: T2","Undo: T3, Tl; Redo: T2, T4","Undo: none; Redo: T2, T4, T3, Tl","Undo: T3, Tl, T4; Redo: T2",1,,,,,,17600127c73c8dc5,pyps/question_papers/CS/2015_CS.pdf,39,39,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q39.png
+TECH_GATE2015_CS_S2_Q40,TECHNICAL,2015,CS,S2,2,40,MCQ,2,"Consider two relations with the tuples (1 ,5), (3,7) and R2(A,C) = (1,7), (4,9). Assume that
+R(A,B,C) is the full natural outer join of RI and R2- Consider the followmg tuples of the form
+(A,B,C): a = (1,5,null), b = (1,null,7), c = (3, null, 9), d = (4,7,null), e = (1,5,7), f = (3,7,null), g =
+(4,null,9). W111ch one of the following statements is correct?","R contains a, b, e, f, g but not c, d.","R contains all of a, b, c, d, e, f, g.","R contams e, f, g but not a, b.","R contains e but not f, g.",1,,,,,,21ecb924ddfe0143,pyps/question_papers/CS/2015_CS.pdf,40,40,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q40.png
+TECH_GATE2015_CS_S2_Q41,TECHNICAL,2015,CS,S2,2,41,MCQ,2,"Consider memory partitions of sizes 200 KB, 400 KB, 600 KB, 500 KB, 300 KB and 250 KB,
+where KB refers to kilobyte- These partitions need to be allotted to four processes of sizes 357 KB,
+210 KB, 468 KB and 491 KB m that order. If the best fit algorithm is used, which partitions are
+NOT allotted to any process?",200 KB and 300 KB,200 KB and 250 KB,250 KB and 300 KB,300 KB and 400 KB,1,,,,,,a73af616acc14495,pyps/question_papers/CS/2015_CS.pdf,40,40,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q41.png
+TECH_GATE2015_CS_S2_Q42,TECHNICAL,2015,CS,S2,2,42,NAT,2,"Consider a typical disk that rotates at 15000 rotations per minute (RPM) and has a transfer rate of
+bytes/sec- Ifthe average seek time of the disk is twice the average rotational delay and the
+controller's transfer time is 10 times the disk transfer time, the average time (in nulliseconds) to
+read or write a 512-byte sector of the disk is",,,,,1,,,,,,767da21e257edc0a,pyps/question_papers/CS/2015_CS.pdf,40,40,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q42.png
+TECH_GATE2015_CS_S2_Q43,TECHNICAL,2015,CS,S2,2,43,NAT,2,"A computer system Implements 8 kilobyte pages and a 32-bit physical address space. Each page
+table enhy contams a valid bit, a duty bit, three pemussion bits, and the translation. If the
+maximum size of the page table of a process is 24 megabytes, the length of the virtual address
+supported by the system is
+bits.",,,,,1,,,,,,852678bad1df0a53,pyps/question_papers/CS/2015_CS.pdf,40,41,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q43.png
+TECH_GATE2015_CS_S2_Q44,TECHNICAL,2015,CS,S2,2,44,MCQ,2,"Consider the intermediate code given below-
+(1)
+(2)
+(3)
+tl
+(4)
+(5)
+(6)
+t4 = t3
+(7)
+a [t4J
+(8)
+(9)
+if goto (3)
+(10)
+(11)
+if goto (2)
+The number of nodes and edges in the control-flow-gaph constructed for the above code,
+respectively, are",5 and 7,6 and 7,5and5,7 and8,1,,,,,,883e8426ecfdd054,pyps/question_papers/CS/2015_CS.pdf,41,41,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q44.png
+TECH_GATE2015_CS_S2_Q45,TECHNICAL,2015,CS,S2,2,45,NAT,2,"The number of states in the minimal detemumstic fmrte automaton corresponding to the regular
+expression (0 + 1)*(10) is",,,,,1,,,,,,6a0ba1135587b014,pyps/question_papers/CS/2015_CS.pdf,41,41,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q45.png
+TECH_GATE2015_CS_S2_Q46,TECHNICAL,2015,CS,S2,2,46,MCQ,2,"Vvlllch of the following languages is/are regular?
+LI: {wx•vRl w, x € {a, and IWI, > O}, w is the reverse of string w
+Io: {an bm I m and m, n 2 0}
+L: {c/bqcr Ip, q, r 2 0}",LI and L3 only,Io only,L2 and L3 only,only,1,,,,,,ba18c8b8fc9ccf5b,pyps/question_papers/CS/2015_CS.pdf,41,42,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q46.png
+TECH_GATE2015_CS_S2_Q47,TECHNICAL,2015,CS,S2,2,47,MCQ,2,"Gwen below are some algorithms, and some algorithm design paradigms.
+1. Dijkstra's Shottest Path
+i. Divide and Conquer
+2- Floyd-Warshall algorithm to compute all
+ii- Dynanuc Programnung
+paus shortest path
+3- Binary search on a sorted array
+iii- Greedy design
+4- Backtracking search on a graph
+iv- Depth-first search
+v- Breadth-first search
+Match the above algorithms on the left to the corresponding design paradigm they follow.
+(B) I-iii, 2-iw 34 4-v-
+(C) I-iii, 2-ii, 3-i, 4-iv-
+(D) I-iii, 2-ii, 3-i, 4-v.",,,,,1,,,,,,d5f1ca1df90f8438,pyps/question_papers/CS/2015_CS.pdf,42,42,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q47.png
+TECH_GATE2015_CS_S2_Q48,TECHNICAL,2015,CS,S2,2,48,NAT,2,"A Young tableau is a 2D an-ay of Integers increasmg from left to right and from top to bottom Any
+unfilled entries are marked with 00, and hence there cannot be any entry to the right of, or below a
+00. The following Young tableau consists of unique entries-
+14
+3
+4 6 23
+10
+12 18 25
+31
+00 00 00
+WIIen an element is removed from a Young tableau, other elements should be moved Into its place
+so that the resulting table is still a Young tableau (unfilled entries may be filled in with a 00)- The
+nummum number of entries (other than 1) to be shifted, to remove 1 from the given Young tableau
+is",,,,,1,,,,,,ab107587850bda42,pyps/question_papers/CS/2015_CS.pdf,42,43,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q48.png
+TECH_GATE2015_CS_S2_Q49,TECHNICAL,2015,CS,S2,2,49,MCQ,2,"Suppose you are provided with the following function declaration in the C programnung language.
+int partition (int a [J, int n) ;
+The ftnction treats the first element of a [ J as a pivot, and rearranges the array so that all elements
+less than or equal to the pivot is m the left pan of the array, and all elements greater than the pivot
+is in the right palt- In addition, it moves the pivot so that the pivot is the last element of the left palt
+The retum value is the number of elements m the left part.
+The followmg partially given ftnction m the C programnung language is used to find the kth
+smallest element in an anay a [ ) of size n using the partition ftnction- We assume k n.
+int kth smallest (int a [J, int n, int k)
+int left end = partition (a, n) ;
+if ( left end+l —— k ) {
+return a [left end] ;
+if ( left end+l > k ) {
+return kth smallest (
+return kth smallest (
+The missmg argument lists are respectively
+(a, left end, k) and (a+left end+l, n—left end—I,
+k—left end—I)
+(B)
+(a, left end, k) and (a, n—left end—I, k—left end—I)
+(C)
+(a+left end+l, n—left end—I, k—left end—I) and (a,
+left end, k)
+(D)
+(a, n-left end—I, k-left end—I) and (a, left end,
+k)",,,,,1,,,,,,e921223489e28057,pyps/question_papers/CS/2015_CS.pdf,43,44,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q49.png
+TECH_GATE2015_CS_S2_Q50,TECHNICAL,2015,CS,S2,2,50,MCQ,2,"W111ch one of the following hash fimctions on Integers will distnbute keys most mifonnly over 10
+buckets numbered 0 to 9 for i rangmg from 0 to 2020?
+(A) h(i) = i2 mod 10
+= i3mod10
+= (11 *i2) mod 10
+(D) h(l) =
+(12 * i) mod 10",,,,,1,,,,,,18f2ab2eae5ea7a9,pyps/question_papers/CS/2015_CS.pdf,44,44,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q50.png
+TECH_GATE2015_CS_S2_Q51,TECHNICAL,2015,CS,S2,2,51,MCQ,2,"The secant method is used to find the root of an equation f(x) = 0. It is started from two distinct
+estimates xa and for the root- It is an iterative procedure Involving linear intetpolation to a root.
+The iteration stops if f(Xb) is very small and then is the solution- The procedure is given below.
+Observe that there is an expression which is nussmg and is marked by W%ch is the suitable
+expression that is to be put in place of ? so that it follows all steps of the secant method?
+Secant
+Initialize: xa, Xb, 8, N
+8 = convergence indicator
+// N = maximum no. of iterations
+while (i < N
+and
+Ifbl
+do
+1
+update counter
+missing expression for
+intermediate value
+reset xa
+reset
+// function value at new
+end while
+if Ifbl > 8 then
+// loop is terminated with i=N
+write ""Non—convergence""
+write ""return
+end if
+—f (xa) ) fb / (Xb—Xa)
+(fa—f (xa) ) fa / (Xb—xa)
+—xa) fb / (fb—f (xa) )
+—xa) fa / (fb—f (xa) )",,,,,1,,,,,,27373bbc8e708152,pyps/question_papers/CS/2015_CS.pdf,45,45,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q51.png
+TECH_GATE2015_CS_S2_Q52,TECHNICAL,2015,CS,S2,2,52,NAT,2,"Consider the C program below
+*include <stdio.
+int stkTop;
+int stkFunc (int opcode,
+int val)
+static int size=0,
+stkTop=0 ;
+switch (opcode) {
+case —1: size = val; break;
+case 0: if
+(stkTop < size) A [stkTop++]
+= val;
+break;
+default: if
+(stkTop)
+return A [——stkTopJ ;
+return —1;
+int main ( )
+int B [20];
+stkTop
+stkFunc
+1, 10);
+stkFunc (
+stkFunc (
+o, 10);
+printf
+stkFunc (1,
+O)
++ stkFunc (1,
+The value prmted by the above program is",,,,,1,,,,,,d84dbe42df3e8d0a,pyps/question_papers/CS/2015_CS.pdf,45,46,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q52.png
+TECH_GATE2015_CS_S2_Q53,TECHNICAL,2015,CS,S2,2,53,NAT,2,"Consider the sequence of machine instructions given below:
+MI-JL
+RS, RO, RI
+R6, R2, R-3
+ADD
+R7, RS, R6
+R8, R7, R4
+SUB
+In the above sequence, RO to R8 are general purpose registers- In the instructions shown, the first
+register stores the result of the operation performed on the second and the third registers. This
+sequence of instructions is to be executed in a pipelined instmctlon processor With the following 4
+stages: (1) Instruction Fetch and Decode (IF), (2) Operand Fetch (OF), (3) Perform Operation (PO)
+and (4) Write back the result (WB). The IF, OF and WB stages take 1 clock cycle each for any
+instruction. The PO stage takes 1 clock cycle for ADD or SUB instruction, 3 clock cycles for MUL
+instruction and 5 clock cycles for DN instruction. The pipelmed processor uses operand
+forwarding from the PO stage to the OF stage. The number of clock cycles taken for the execution
+of the above sequence of insttuctions is",,,,,1,,,,,,51512d8ff41d4817,pyps/question_papers/CS/2015_CS.pdf,46,47,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q53.png
+TECH_GATE2015_CS_S2_Q54,TECHNICAL,2015,CS,S2,2,54,MCQ,2,"Consider a processor with byte-addressable memory. Assume that all registers, including Program
+Counter (PC) and Program Status Word (PSW), are of size 2 bytes. A stack m the main memory is
+Implemented from memory location (0100)16 and it grows upward. The stack pointer (SP) pomts to
+the top element of the stack The current value of SP is (016E) 16- The CALL instruction is of two
+words, the first word is the op-code and the second word is the startmg address of the subroutine
+(one word = 2 bytes). The CALL Instruction is Implemented as follows:
+Store the current value of PC in the stack
+•
+Store the value of PSW register m the stack
+Load the starting address of the subroutme m PC
+The content of PC just before the fetch of a CALL Instruction is (5FAO) 16. After execution of the
+CALL Instruction, the value of the stack pomter is
+(B) (016C)16
+(C) (0170) 16
+(D) (0172) 16
+16",,,,,1,,,,,,2d1f6e83ab1fb3d5,pyps/question_papers/CS/2015_CS.pdf,47,47,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q54.png
+TECH_GATE2015_CS_S2_Q55,TECHNICAL,2015,CS,S2,2,55,NAT,2,"The number of mm-temrs after numnuzmg the following Boolean expression is
+[D' + AB' + A'c + AC'D + A'c'D]'",,,,,1,,,,,,842b7338e2de5397,pyps/question_papers/CS/2015_CS.pdf,47,48,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q55.png
+TECH_GATE2015_CS_S2_Q56,TECHNICAL,2015,CS,S2,2,56,MCQ,2,"Let f (x) = x and A denote the area of the region bounded by f (x) and the X-axis, when x
+vanes from —1 to 1. Which of the followmg statements is/are TRUE?
+1)
+f is continuous in 1, 1]
+11) f is not bounded m [—1, 1]
+Ill) A is nonzero and finite",only,111 only,11 and 111 only,L11and111,1,,,,,,64e9c2862d41dcd1,pyps/question_papers/CS/2015_CS.pdf,48,48,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q56.png
+TECH_GATE2015_CS_S2_Q57,TECHNICAL,2015,CS,S2,2,57,NAT,2,"3
+4
+45
+Perform the following operations on the matrix 7
+9
+105
+13
+2
+195
+(i) Add the third row to the second row
+(ii) Subtract the third column from the first column-
+The detemunant of the resultant matnx is",,,,,1,,,,,,19b2a6bd589edbf2,pyps/question_papers/CS/2015_CS.pdf,48,48,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q57.png
+TECH_GATE2015_CS_S2_Q58,TECHNICAL,2015,CS,S2,2,58,NAT,2,"The number of onto ftnctions (surjective ftnctions) from set X = (1, 2, 3, 4) to set Y = {a, b, c) is",,,,,1,,,,,,3334c846104033f4,pyps/question_papers/CS/2015_CS.pdf,48,49,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q58.png
+TECH_GATE2015_CS_S2_Q59,TECHNICAL,2015,CS,S2,2,59,NAT,2,"Let X and Y denote the sets contaming 2 and 20 distinct objects respectively and Fdenote the set of
+all possible ftnctions defined from X to Y. Let f be randomly chosen from F. The probability of f
+bemg one-to-one is",,,,,1,,,,,,b05a703fdba4cb60,pyps/question_papers/CS/2015_CS.pdf,49,49,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q59.png
+TECH_GATE2015_CS_S2_Q60,TECHNICAL,2015,CS,S2,2,60,MCQ,2,"Consider the alphabet = {O, 1}, the null/empty stnng A and the sets of strings Xo, Xl, and X2
+generated by the conesponding non-ternunals of a regular gammar- Xo, Xl, and X2 are related as
+follows-
+Vv'%ch one of the following choices precisely represents the strings in Xo?
+(C) 1(0+
+(D) 10(0+ + 110(0+",,,,,1,,,,,,608ce43bef2941dd,pyps/question_papers/CS/2015_CS.pdf,49,49,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q60.png
+TECH_GATE2015_CS_S2_Q61,TECHNICAL,2015,CS,S2,2,61,MCQ,2,"A graph is self-complementary if it is isomorphic to its complement- For all self-complementary
+paphs on n vertices, n IS
+A multiple of 4
+(B) Even
+(C) Odd
+(D)
+Congruent to 0 mod 4, or, 1 mod 4.",,,,,1,,,,,,93a58369fce9615b,pyps/question_papers/CS/2015_CS.pdf,49,49,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q61.png
+TECH_GATE2015_CS_S2_Q62,TECHNICAL,2015,CS,S2,2,62,MCQ,2,"In a connected graph, a bndge is an edge whose removal disconnects a gaph. Which one of the
+followmg statements is true?",A tree has no bridges,A bridge cannot be part of a sunple cycle,Every edge of a clique with size 2 3 is a bridge (A clique is any complete subgraph of a graph),A graph with bridges cannot have a cycle,1,,,,,,1d3a06c472a27ec5,pyps/question_papers/CS/2015_CS.pdf,50,50,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q62.png
+TECH_GATE2015_CS_S2_Q63,TECHNICAL,2015,CS,S2,2,63,MCQ,2,W%ch one of the followmg well fonned formulae is a tautology?,"Vx By R(x,y) ++ 3)' Vx R(x,y)","(Vx [By R(x,y) —+ S(x, * Vx3y S(x,y)","[Vx By (P(x, y) —i R(x, y)] ++ [Vx By V R(x,y)]",Vx Vy,1,,,,,,b80366cca8362fcb,pyps/question_papers/CS/2015_CS.pdf,50,50,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q63.png
+TECH_GATE2015_CS_S2_Q64,TECHNICAL,2015,CS,S2,2,64,MCQ,2,W111ch one of the following assertions conceming code inspection and code walkthrough is true?,Code inspection is caried out once the code has been umt tested,Code Inspection and code walkthrough are synonyms,Adherence to coding standards is checked during code Inspection,Code walkthrough is usually camed out by an Independent test team,1,,,,,,c9c78fb839991538,pyps/question_papers/CS/2015_CS.pdf,50,50,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q64.png
+TECH_GATE2015_CS_S2_Q65,TECHNICAL,2015,CS,S2,2,65,NAT,2,"A half adder is Implemented with XOR and AND gates. A adder is Implemented With two half
+adders and one OR gate. The propagation delay of an XOR gate is nuce that of an AND/OR gate.
+The propagation delay of an AND/OR gate is 1.2 microseconds- A 4-bit ripple-cany bmary adder is
+lmplemented by using four full adders- The total propagation time of this 4-bit binary adder m
+microseconds is",,,,,1,,,,,,6d195a4e0dfae74f,pyps/question_papers/CS/2015_CS.pdf,50,51,1,hybrid,snapshots/technical/2015/CS_S2/2015_CS_S2_TECHNICAL_Q65.png
+TECH_GATE2015_CS_S3_Q11,TECHNICAL,2015,CS,S3,3,11,MCQ,1,"Consider the followmg C program segment.
+#include <stdio.h>
+int main ( )
+char sl [7) ¯
+""1234""
+printf (""%s"" ,
+sl);
+WTat will be prmted by the program?",12,120400,1204,1034,1,,,,,,2b77dc3268c0d33b,pyps/question_papers/CS/2015_CS.pdf,57,57,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q11.png
+TECH_GATE2015_CS_S3_Q12,TECHNICAL,2015,CS,S3,3,12,MCQ,1,"Suppose U is the power set of the set S = (1,2,3,4,5,6)- For any T E U, let ITI denote the number
+of elements 111 T and T' denote the complement of T. For any T, R E U, let T \ R be the set of all
+elements m T which are not m R. Which one ofthe following is true?",vxe u (IXI = IX'I),"31' EU E U (IXI = 5, IYI = 5 and X n Y = 0)","VA' EU VY E U (IXI = 2, IYI = = 0)",vxe U VY U (X \ Y = Y' \ X'),1,,,,,,2a3c9bef159ea5b6,pyps/question_papers/CS/2015_CS.pdf,57,57,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q12.png
+TECH_GATE2015_CS_S3_Q13,TECHNICAL,2015,CS,S3,3,13,MCQ,1,"Consider the relation X(P, Q, R, S, T, U) with the followmg set of functional dependencies
+W111ch of the following is the trivial ftnctional dependency in where F + is closure of F ?",,,,,1,,,,,,52639dd3c79e6e38,pyps/question_papers/CS/2015_CS.pdf,57,57,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q13.png
+TECH_GATE2015_CS_S3_Q14,TECHNICAL,2015,CS,S3,3,14,MCQ,1,"The maximum number of processes that can be m Ready state for a computer system with n CPUs
+(D) Independent of n",,,,,1,,,,,,fa53e50e13d81d46,pyps/question_papers/CS/2015_CS.pdf,58,58,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q14.png
+TECH_GATE2015_CS_S3_Q15,TECHNICAL,2015,CS,S3,3,15,MCQ,1,"Among srmple LR (SLR) , canonical LR, and look-ahead LR (LALR), which of the following pars
+identifr the method that is very easy to Implement and the method that is the most powerful , m that
+(B) Canonrcal LR, LALR
+(C) canonical LR
+(D) LALR, canonical LR",,,,,1,,,,,,bc249a83263456af,pyps/question_papers/CS/2015_CS.pdf,58,58,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q15.png
+TECH_GATE2015_CS_S3_Q16,TECHNICAL,2015,CS,S3,3,16,MCQ,1,"Let # be a bmaryr operator defined as
+X # Y = X' + Y' where X and Y are Boolean vanables.
+Consider the following two statements-
+W%ch of the following is/are tme for the Boolean variables P, Q and R?",Only Sl is true,Only S2 is true,Both Sl and S2 are tme,Neither Sl nor S2 are hue,1,,,,,,8d03a197cf143d2b,pyps/question_papers/CS/2015_CS.pdf,58,58,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q16.png
+TECH_GATE2015_CS_S3_Q17,TECHNICAL,2015,CS,S3,3,17,NAT,1,"Consider a software project with the following information domain characteristics for calculation of
+ftnction pomt metnc.
+Number of external Inputs (T) = 30
+Number of extemal outputs (O) = 60
+Number of extemal Inqulnes (E) = 23
+Number of files (F) = 08
+Number of extemal interfaces (N) = 02
+It is given that the complexity weightmg factors for I, O, E, F and N are 4, 5, 4, 10 and 7,
+respectively. It is also given that, out of fourteen value adjustment factors that influence the
+development effort, four factors are not applicable, each of the other four factors have value 3, and
+each of the remammg factors have value 4. The computed value of ftnction point metnc is",,,,,1,,,,,,afefd4a730def950,pyps/question_papers/CS/2015_CS.pdf,59,59,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q17.png
+TECH_GATE2015_CS_S3_Q18,TECHNICAL,2015,CS,S3,3,18,MCQ,1,"In a web server, ten WebPages are stored with the URLs of the form
+http://wvw-yourname.com/varhtml; where, var is a different number from 1 to 10 for each
+Webpage- Suppose, the client stores the Webpage with var = 1 (say WI) in local machine, edits
+and then tests. Rest of the WebPages remams on the web server- WI contains several relative URLs
+of the fonn ""var.html"" refemng to the other WebPages. Vvnucll one of the following statements
+needs to be added m WI, so that all the relative I-RLs in WI refer to the appropnate WebPages on
+the web server?","<a href: ""http://mnv.yourname.com/"", lu•ef: ""...var.html","<base href: ""http://www.youmame.conf'>","<a href: ""http://www.youmame.com/'>","<base lu•ef: ""http:/ftnvw.youmame-convh', range:""- varhtml",1,,,,,,2030ba5f83b6ab98,pyps/question_papers/CS/2015_CS.pdf,59,59,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q18.png
+TECH_GATE2015_CS_S3_Q19,TECHNICAL,2015,CS,S3,3,19,MCQ,1,"Consider the following statements.
+I. TCP connections are full duplex
+II- TCP has no option for selective acknowledgement
+Ill. TCP connections are message streams",Only I is comect,Only I and Ill are correct,Only 11 and are correct,"All ofl, 11 and are correct",1,,,,,,4eaadfd8b67b0ce1,pyps/question_papers/CS/2015_CS.pdf,59,60,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q19.png
+TECH_GATE2015_CS_S3_Q20,TECHNICAL,2015,CS,S3,3,20,MCQ,1,"Consider the equality I
+= X and the following choices for X
+1. e(n4)
+11. 6015)
+111 0(nS)
+lv. n(n3)
+The equality above remains corect if X is replaced by",Only 1,Only 11,lori110r1Vbutnot11,110rmor1Vbutnot1,1,,,,,,8a45e48a90423f65,pyps/question_papers/CS/2015_CS.pdf,60,60,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q20.png
+TECH_GATE2015_CS_S3_Q21,TECHNICAL,2015,CS,S3,3,21,NAT,1,"Consider a binary tree T that has 200 leaf nodes- Then, the number of nodes m T that have exactly
+two children are",,,,,1,,,,,,1da6f1b55a4a7c14,pyps/question_papers/CS/2015_CS.pdf,60,60,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q21.png
+TECH_GATE2015_CS_S3_Q22,TECHNICAL,2015,CS,S3,3,22,NAT,1,"Given a hash table T with 25 slots that stores 2000 elements, the load factor a for T is",,,,,1,,,,,,7a375f7872092c7f,pyps/question_papers/CS/2015_CS.pdf,60,61,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q22.png
+TECH_GATE2015_CS_S3_Q23,TECHNICAL,2015,CS,S3,3,23,MCQ,1,"2
+In the given matrix 0
+1
+0
+one of the eigenvalues is 1- The eigenvectors correspondmg to
+1
+2
+1
+the eigenvalue 1 are
+(C) (a(qä, * E R)",,,,,1,,,,,,a3ecbd667f1b5a17,pyps/question_papers/CS/2015_CS.pdf,61,61,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q23.png
+TECH_GATE2015_CS_S3_Q24,TECHNICAL,2015,CS,S3,3,24,MCQ,1,"2)e-x
+The value of + x",,,,,1,,,,,,10de7dc371cb44de,pyps/question_papers/CS/2015_CS.pdf,61,61,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q24.png
+TECH_GATE2015_CS_S3_Q25,TECHNICAL,2015,CS,S3,3,25,NAT,1,"The number of 4 digit numbers having theu- digits m non-decreasmg order (from left to nght)
+constructed by usmg the digits belongmg to the set {1, 2, 3} is",,,,,1,,,,,,312a8ba7e7000415,pyps/question_papers/CS/2015_CS.pdf,61,61,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q25.png
+TECH_GATE2015_CS_S3_Q26,TECHNICAL,2015,CS,S3,3,26,MCQ,1,"In a room there are only two types of people, namely Type 1 and Type 2. Type 1 people always tell
+the truth and Type 2 people always lie- You give a fau- com to a person in that room, without
+knowmg which type he is from and tell him to toss it and hide the result from you till you ask for it.
+Upon asking, the person replies the following
+""The result of the toss is head if and only if I am telling the truth.""
+Wluch of the following options is corect?",The result is head,The result is tail,"If the person is of Type 2, then the result is tail","If the person is of Type 1, then the result is tail",1,,,,,,3fc7028241c67421,pyps/question_papers/CS/2015_CS.pdf,61,62,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q26.png
+TECH_GATE2015_CS_S3_Q27,TECHNICAL,2015,CS,S3,3,27,MCQ,1,"sequence shown, the element m the lowest level is",65,67,69,83,1,,,,,,78a193f34adb6d24,pyps/question_papers/CS/2015_CS.pdf,62,62,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q27.png
+TECH_GATE2015_CS_S3_Q28,TECHNICAL,2015,CS,S3,3,28,MCQ,1,"The result evaluatmg the postfix expression
+IO 5 + 60 6 / *
+8
+— IS",284,213,142,71,1,,,,,,fd642e391731175e,pyps/question_papers/CS/2015_CS.pdf,62,62,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q28.png
+TECH_GATE2015_CS_S3_Q29,TECHNICAL,2015,CS,S3,3,29,MCQ,1,"Consider the following relation
+Cinema(theater, address, capacity)
+Vvllich of the following options will be needed at the end of the SQL query
+SELECT Pl address
+FROM Cmema Pl
+such that it always finds the addresses of theaters with maximum capacity?",WTIERE Pl -capacity >= All (select P2.capacity from Cmema P2),"W""I--IERE Pl -capacity >= Any (select P2-capacity from Cmema P2)",WTIERE Pl.capacity > All (select max(P2.capaci0') from Cinema P2),WHERE Pl -capacity > Any (select max(P2-capacity) from Cinema P2),1,,,,,,6288f226d938f054,pyps/question_papers/CS/2015_CS.pdf,62,63,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q29.png
+TECH_GATE2015_CS_S3_Q30,TECHNICAL,2015,CS,S3,3,30,MCQ,1,"Consider the following array of elements.
+(89, 19, 50, 17, 12, 15, 2, 5, 7, 11, 6, 9, 100)
+The nummum number of Interchanges needed to convett it Into a max-heap is",,,,,1,,,,,,26246aea32093490,pyps/question_papers/CS/2015_CS.pdf,63,63,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q30.png
+TECH_GATE2015_CS_S3_Q31,TECHNICAL,2015,CS,S3,3,31,MCQ,1,"Two processes X and Y need to access a critical sectiom Consider the followmg synchronization
+construct used by both the processes
+Process X
+Process Y
+/ * other code for process
+/ * other code for process Y * /
+while (true)
+while (true )
+varP = true;
+varQ = true;
+while (varQ
+true)
+while (var?
+t rue )
+/ * Critical
+Section
+/ * Critical
+Section
+varP =
+false;
+varQ =
+false;
+/ * other code for process X
+/ * other code for process Y * /
+Here, var? and varQ are shared variables and both are initialized to false. Wthich one of the
+followmg statements is true?",The proposed solution prevents deadlock but fails to guarantee mutual exclusion,The proposed solution guarantees mutual exclusion but fails to prevent deadlock,The proposed solution guarantees mutual exclusion and prevents deadlock,The proposed solution fails to prevent deadlock and fails to guarantee mutual exclusion,1,,,,,,af1fda49cbb6dffa,pyps/question_papers/CS/2015_CS.pdf,63,64,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q31.png
+TECH_GATE2015_CS_S3_Q32,TECHNICAL,2015,CS,S3,3,32,MCQ,1,"Let L be the language represented by the regular expression where E
+= (0, 1). What is
+the nummum number of states m a DFA that recognizes (complement of L)?",,,,,1,,,,,,96e6a70f01f1de71,pyps/question_papers/CS/2015_CS.pdf,64,64,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q32.png
+TECH_GATE2015_CS_S3_Q33,TECHNICAL,2015,CS,S3,3,33,NAT,1,"Consider a software program that is artificially seeded with 100 faults. WT11e testmg this
+159 faults are detected, out of which 75 faults are from those seeded faults. Assuming
+that both real and seeded faults are of same nature and have same distribution, the estimated
+number of undetected real faults is",,,,,1,,,,,,19efbd09c2a20bc8,pyps/question_papers/CS/2015_CS.pdf,64,65,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q33.png
+TECH_GATE2015_CS_S3_Q34,TECHNICAL,2015,CS,S3,3,34,MCQ,1,"Consider a machine with a byte addressable main memory of 220 bytes, block size of 16 bytes and a
+direct mapped cache having 212 cache lines. Let the addresses of two consecutive bytes m mam
+memory be (E201F)16 and (E2020)16. WIIat are the tag and cache Ime address (m hex) for main
+memory address (E201F)16?","E, 201","F, 201","E, E20","2, OIF",1,,,,,,f7db99abedcd2598,pyps/question_papers/CS/2015_CS.pdf,65,65,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q34.png
+TECH_GATE2015_CS_S3_Q35,TECHNICAL,2015,CS,S3,3,35,MCQ,1,"Consider a CSMA/CD network that transmits data at a rate of 100 Mbps (10 bits per second) over
+a 1 km (kilometer) cable with no repeaters. If the minimum frame size required for this network is
+1250 bytes, what is the signal speed (km/sec) in the cable?",SOOO,10000,16000,20000,1,,,,,,8506c218a7c3b0e8,pyps/question_papers/CS/2015_CS.pdf,65,65,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q35.png
+TECH_GATE2015_CS_S3_Q36,TECHNICAL,2015,CS,S3,3,36,NAT,2,"The velocity v (m kilometer/nunute) of a motorbike which starts from rest,
+is given at fixed
+intervals of time t (in nunutes) as follows:
+10
+12
+14
+16
+18
+20
+10
+18
+25
+29
+32
+20
+11
+The approximate distance (m kilometers) rounded to two places of decimals covered in 20 minutes
+usmg Smpson's 1/31d rule is",,,,,1,,,,,,f6123224c29d18d8,pyps/question_papers/CS/2015_CS.pdf,65,65,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q36.png
+TECH_GATE2015_CS_S3_Q37,TECHNICAL,2015,CS,S3,3,37,MCQ,2,"Assume that a mergesort algorithm in the worst case takes 30 seconds for an input of Size 64.
+W%ch of the followmg most closely approximates the maximum Input size of a problem that can
+be solved m 6 nunutes?",256,512,1024,2048,1,,,,,,beab6e70d270a8a0,pyps/question_papers/CS/2015_CS.pdf,65,66,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q37.png
+TECH_GATE2015_CS_S3_Q38,TECHNICAL,2015,CS,S3,3,38,MCQ,2,"Consider the following recursive C ftnction-
+void get (int n)
+if (n<l) return;
+get (n—l) ;
+get (n—3) ;
+printf ( ""*d"", n) ;
+If get (6) filnction is bemg called m main ( ) then how many times will the get ( ) firnction be
+Invoked before retummg to the main ( ) ?",15,25,35,45,1,,,,,,95669da2a138a334,pyps/question_papers/CS/2015_CS.pdf,66,66,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q38.png
+TECH_GATE2015_CS_S3_Q39,TECHNICAL,2015,CS,S3,3,39,NAT,2,"Consider a B+ tree 111 which the search key is 12 bytes long, block srze is 1024 bytes, record pomter
+is 10 bytes long and block pomter is 8 bytes long. The maxrmum number of keys that can be
+accommodated 111 each non-leaf node of the tree is",,,,,1,,,,,,70e41b7849125064,pyps/question_papers/CS/2015_CS.pdf,66,66,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q39.png
+TECH_GATE2015_CS_S3_Q40,TECHNICAL,2015,CS,S3,3,40,MCQ,2,"Given the fitnctionF = P' + QR, where F is a ftnction m three Boolean vanables P, Q and R and
+! P , consider the following statements.
+(S2) F = 2(0, 1, 2, 3, 7)
+(S3) F = 11(4, 5, 6)
+(s4) F = Il(o, 1, 2, 3, 7)
+WTich of the following is true?","(Sl)- False, (S2)- True, (S3)- True,
+(S4)- False","(Sl)- True, (S2)- False, (S3)- False, (S4)- Tme","(Sl)- False, (S2)- False, (S3)- True, (S4)- True","(Sl)- True, (S2)- True, (S3)- False,
+(S4)- False",1,,,,,,4e3133f87fe01db1,pyps/question_papers/CS/2015_CS.pdf,66,67,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q40.png
+TECH_GATE2015_CS_S3_Q41,TECHNICAL,2015,CS,S3,3,41,MCQ,2,"Language LI is polynonual time reducible to language 4. Language L3 is polynomial time
+reducible to 12, which in turn is polynomial time reducible to language 1-4. Much of the
+followmg is/are true?
+1-
+if L, E P, E P
+11. if LI E PorL3 E P , then L2 E P
+LI E P, if and only if 4 P
+ifL4EP,thenLIEPandL3EP",only,111 only,landlVon1y,1 only,1,,,,,,331ceb4966edf19b,pyps/question_papers/CS/2015_CS.pdf,67,67,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q41.png
+TECH_GATE2015_CS_S3_Q42,TECHNICAL,2015,CS,S3,3,42,NAT,2,"Consider the following C program
+#include<stdio. h>
+int
+f1 (void) ;
+int
+f2 (void) ;
+int
+f 3 (void) ;
+int
+x = 10;
+int
+main( )
+int x = 1;
+printf ( ""*d"", x) ;
+return 0;
+int f 1 ( )
+{ int x = 25;
+return x; }
+int f2()
+{ static int
+x = 50; x++; return x;}
+int f3() { x 10; return x};
+The output of the program is",,,,,1,,,,,,454e01d4ec660445,pyps/question_papers/CS/2015_CS.pdf,67,68,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q42.png
+TECH_GATE2015_CS_S3_Q43,TECHNICAL,2015,CS,S3,3,43,NAT,2,"Consider the following C program.
+#include<stdio. h>
+int main( )
+static int a [ J —
+- {10,
+20, 30, 40, 50};
+static int [ J
+int * *ptr = p;
+ptr++ ;
+printf ptr—p, ± *ptr) ;
+The output of the program is",,,,,1,,,,,,3e531da87829e5f4,pyps/question_papers/CS/2015_CS.pdf,68,68,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q43.png
+TECH_GATE2015_CS_S3_Q44,TECHNICAL,2015,CS,S3,3,44,MCQ,2,"Wllich of the following languages are context-free?
+LI = {a b ab 1m, n 2 1}
+L2={a ba b 1m, n 21}
+L; = {am bn I m = 2n + 1 }",LI and L2 only,LI and L3 only,1.2 and only,L3 only,1,,,,,,53a86c5a83fbe293,pyps/question_papers/CS/2015_CS.pdf,68,69,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q44.png
+TECH_GATE2015_CS_S3_Q45,TECHNICAL,2015,CS,S3,3,45,MCQ,2,"Consider the followmg policies for preventing deadlock m a system with mutually exclusive
+resources-
+L
+Processes should acquire all their resources at the begmmng of execution. If any resource is
+not available, all resources acquired so far are released
+The resources are numbered umquely, and processes are allowed to request for resources
+only m mcreasmg resource numbers
+Ill.
+The resources are numbered umquely, and processes are allowed to request for resources
+only in decreasmg resource numbers
+The resources are numbered umquely A process is allowed to request only for a resource
+with resource number larger than its cumently held resources
+Wluch of the above policies can be used for preventmg deadlock?
+(A) Any one of I and In but not 11 or
+(B) Any one of I, Ill, and IV but not 11
+(C) Any one of 11 and IL but not I or IV",,,,,1,,,,,,cb50dc06e4f47891,pyps/question_papers/CS/2015_CS.pdf,69,69,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q45.png
+TECH_GATE2015_CS_S3_Q46,TECHNICAL,2015,CS,S3,3,46,NAT,2,"In the network 200.10.11.144/27, the fourth octet (in decimal) of the last IP address of the network
+which can be assigned to a host is",,,,,1,,,,,,7bb747c92a649c32,pyps/question_papers/CS/2015_CS.pdf,69,69,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q46.png
+TECH_GATE2015_CS_S3_Q47,TECHNICAL,2015,CS,S3,3,47,NAT,2,"Consider a network connectmg two systems located 8000 kilometers apart. The bandwidth of the
+network is 500x106 bits per second. The propagation speed of the medla is meters per
+second. It is needed to design a Go-Back-N sliding window protocol for this network The average
+packet sue is 10 bits. The network is to be used to its full capacity- Assume that processmg delays
+at nodes are negligible. Then, the nummum size m bits of the sequence number field has to be",,,,,1,,,,,,441a49a0580c2435,pyps/question_papers/CS/2015_CS.pdf,69,70,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q47.png
+TECH_GATE2015_CS_S3_Q48,TECHNICAL,2015,CS,S3,3,48,NAT,2,"Consider the following reservation table for a pipeline havmg three stages Sl, S2 and S3.
+The nummum average latency (MAL) is",,,,,1,,,,,,28a50f7a167a1c15,pyps/question_papers/CS/2015_CS.pdf,70,70,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q48.png
+TECH_GATE2015_CS_S3_Q49,TECHNICAL,2015,CS,S3,3,49,MCQ,2,"Consider the following code sequence havmg five instructions 11 to 15. Each of these Instmctions
+has the following format.
+OP
+where operation OP is performed on contents of registers Rj and Rk and the result is stored in
+register Ri-
+ADD RI, R2, R3
+12: MUL R7, RI, R-3
+13: SUB
+14: ADD R-3, R2, R4
+Is-.MUL R7, R8,RS
+Consider the following three statements.
+Sl : There IS an anti-dependence between Instructions 12 and Is
+S2: There IS an anti-dependence between instructions 12 and 14
+S3: Within an instmction pipeline an anti-dependence always creates one or more stalls
+WTich one of above statements is/are corect?",Only Sl is true,Only S2 is tme,Only Sl and S3 are true,Only S2 and S3 are tme,1,,,,,,3c079bd8bcdd1b0f,pyps/question_papers/CS/2015_CS.pdf,70,71,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q49.png
+TECH_GATE2015_CS_S3_Q50,TECHNICAL,2015,CS,S3,3,50,MCQ,2,"Consider the followmg two C code segments. Y and X are one and two dimensional an-ays of size n
+and n x n respectively, where 2 n 10. Assume that in both code segments, elements of Y are
+initialized to 0 and each element X [i] [j of array X is Imtialized to i+j- Further assume that
+when stored m mam memory all elements of X are m same mam memory page frame
+Code segment 1.
+// initialize elements of Y to 0
+// initialize elements x [i] [j] of X to i+j
+for (i = 0; i < n; i++)
+Code Segment 2:
+// initialize elements of Y to 0
+// initialize elements X[i] [j] of X to i+j
+for (1
+W""hlch of the following statements is/are corect?
+Sl : Final contents of an-ay Y will be same m both code segments
+S2: Elements of an-ay X accessed Inside the for loop shown m code segment 1 are
+contiguous m mam memory
+S3: Elements of an-ay X accessed inside the for loop shown in code segment 2 are
+contiguous m mam memory",Only S2 is correct,Only S3 is correct,Only Sl and S2 are con•ect,Only Sl and S3 are correct,1,,,,,,c89f72de56a851dd,pyps/question_papers/CS/2015_CS.pdf,71,72,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q50.png
+TECH_GATE2015_CS_S3_Q51,TECHNICAL,2015,CS,S3,3,51,MCQ,2,"Consider the following partial Schedule S mvolvmg two transactions Tl and T2. Only the read and
+the write operations have been showm The read operation on data item P is denoted by read(P) and
+the write operation on data item P is denoted by write(P)-
+Transaction-id
+Time
+Instance
+T2
+1
+read(A)
+2
+write(A)
+3
+read(C)
+4
+write(C)
+5
+read(B)
+6
+write(B)
+7
+read(A)
+8
+commit
+9
+read(B)
+Schedule S
+Suppose that the transaction Tl fails immediately after time instance 9- Wluch one of the following
+statements is correct?",T2must be aboned and then both Tl and T2 must be re-started to ensure transaction atomicity,Schedule S is non-recoverable and cannot ensure transaction atonucity,Only T2 must be aborted and then re-started to ensure transaction atonucity,Schedule S is recoverable and can ensure atonucity and nothing else needs to be done,1,,,,,,39f2796b3186dd25,pyps/question_papers/CS/2015_CS.pdf,72,73,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q51.png
+TECH_GATE2015_CS_S3_Q52,TECHNICAL,2015,CS,S3,3,52,MCQ,2,"If the followmg system has non-tnvial solution,
+px+qy+rz = 0
+qx+O'+pz = 0
++ py + qz = 0,
+then which one of the followmg options is TRIÆ?
+(B) p +q —r = 0 or p = —q — r
+—0 or p—
+=00rp=—q= r",,,,,1,,,,,,c260f414f07230d2,pyps/question_papers/CS/2015_CS.pdf,73,73,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q52.png
+TECH_GATE2015_CS_S3_Q53,TECHNICAL,2015,CS,S3,3,53,NAT,2,"Consider the following C program-
+int main( )
+int i, j, k
+2*3/4+2.0/5+8/5;
+for (i —
+switch (i + k)
+case 2: printf
+case 3: printf
+default: printf
+return 0;
+The number of times prmtf statement is executed is",,,,,1,,,,,,60915760281b5b8d,pyps/question_papers/CS/2015_CS.pdf,74,74,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q53.png
+TECH_GATE2015_CS_S3_Q54,TECHNICAL,2015,CS,S3,3,54,MCQ,2,"If for non-zero x, bf
+— = ——25 where a then is
+47b
+a(ln2 —
+25) + —
+47b
+(B)
+a(21n2 - 25)
+47b
+(C)
+a(21n2
+— 25)+
+47b
+(D)
+a(ln2
+- 25)-",,,,,1,,,,,,e5170e06b809ab76,pyps/question_papers/CS/2015_CS.pdf,74,74,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q54.png
+TECH_GATE2015_CS_S3_Q55,TECHNICAL,2015,CS,S3,3,55,NAT,2,"Let G be a connected undirected graph of 100 vertices and 300 edges. The weight of a nummum
+spannmg tree of G is 500- the weight of each edge of G is Increased by five, the weight of a
+nummum spannmg tree becomes",,,,,1,,,,,,5d5ff8183c901973,pyps/question_papers/CS/2015_CS.pdf,75,75,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q55.png
+TECH_GATE2015_CS_S3_Q56,TECHNICAL,2015,CS,S3,3,56,NAT,2,"Two hosts are connected via a packet switch with 107 bits per second links. Each link has a
+propagation delay of 20 nucroseconds- The switch begms forwarding a packet 35 nucroseconds
+aner it receives the same. If 10000 bits of data are to be transmitted between the two hosts usmg a
+packet size of 5000 bits, the time elapsed between the transmission of the first bit of data and the
+reception of the last bit of the data m nucroseconds is",,,,,1,,,,,,ae6e0729c1d65589,pyps/question_papers/CS/2015_CS.pdf,75,75,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q56.png
+TECH_GATE2015_CS_S3_Q57,TECHNICAL,2015,CS,S3,3,57,MCQ,2,"For the processes listed m the following table, which of the following scheduling schemes will give
+the lowest average turnaround time?
+Process
+Arnval Time
+Processm Time
+3
+1
+6
+c
+4
+4
+6
+2",First Come First Serve,Non-preemptive Shortest Job First,Shortest Remaming Time,Round Robm with Quantum value two,1,,,,,,57e0835e4910bad1,pyps/question_papers/CS/2015_CS.pdf,75,75,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q57.png
+TECH_GATE2015_CS_S3_Q58,TECHNICAL,2015,CS,S3,3,58,MCQ,2,"Consider three software items: Progam-X, Control Flow Diagram of Program-Y and Control Flow
+Diagam of Prop-am-Z as shown below
+Program-X:
+Control Flow Diagram of Program-Y:
+sumcal (int maxint, int value)
+int result=O, i=0;
+if (value
+value
+= —value;
+while ( (i<value) AND (result
+<= maxint) )
+i=i+l ;
+result =
+result + 1;
+if (result <= maxint)
+printf (result) ;
+printf (""large"") ;
+printf (""end of program"") ;
+Control Flow Diagram of Program-Z:
+Control Flow Diagram of
+Program-X
+Control Flow Diagram of
+Program-Y
+The values of McCabe's Cyclomatic complexity
+of Program-X, Program-Y, and Program-Z
+respectively are",,,,,1,,,,,,4b26c137dbe18de0,pyps/question_papers/CS/2015_CS.pdf,75,76,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q58.png
+TECH_GATE2015_CS_S3_Q59,TECHNICAL,2015,CS,S3,3,59,NAT,2,"Consider the equation (43)x —
+(y3)8 where x and y are unknown. The number of possible
+solutions is",,,,,1,,,,,,25b52d20615c65e4,pyps/question_papers/CS/2015_CS.pdf,76,77,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q59.png
+TECH_GATE2015_CS_S3_Q60,TECHNICAL,2015,CS,S3,3,60,MCQ,2,"Let R be a relaåon on the set of ordered panes of positive Integers such that ((p,q),(r,s)) € R if and
+only if p— s = q— r. W%ch one ofthe following is true about R?",Both reflexive and symmetric,Reflexive but not symmetric,Not reflexive but symmetnc,Neither reflexive nor symmetric,1,,,,,,8a1d6fdedef4306b,pyps/question_papers/CS/2015_CS.pdf,77,77,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q60.png
+TECH_GATE2015_CS_S3_Q61,TECHNICAL,2015,CS,S3,3,61,NAT,2,"Suppose Xi for i = 1,2,3 are Independent and identically distributed random variables whose
+probability mass ftnctions are Pr[Xi = O] = Pr[Xi = 1] = 1/2 for i = 1, 2, 3. Define another
+random variable Y = XIX2 X3, where denotes XOR- Then
+Pr[Y = = O] =",,,,,1,,,,,,6fd449ed89d5cba2,pyps/question_papers/CS/2015_CS.pdf,77,77,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q61.png
+TECH_GATE2015_CS_S3_Q62,TECHNICAL,2015,CS,S3,3,62,NAT,2,"The total number ofpnme Implicants of the function f (w, x, y, z) = 2(0, 2, 4, 5, 6, 10) is",,,,,1,,,,,,3f69e5e05c53bb90,pyps/question_papers/CS/2015_CS.pdf,77,77,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q62.png
+TECH_GATE2015_CS_S3_Q63,TECHNICAL,2015,CS,S3,3,63,NAT,2,"Suppose c = (c[O]
+c[k — 1]) is an an-ay of length k, where all the entrtes are from the set (0, 1).
+For any positive Integers a and n, consider the following pseudocode.
+DOSOMETHING (c, a, n)
+for if—0 to k —1
+do z e— z2 mod n
+if c[i] = 1
+then z f— (z x a) mod n
+return z
+If k = 4, c = (1, O, 1, 1), a = 2 and n = 8, then the output ofDOSOMETHING(c, a, n) is",,,,,1,,,,,,337570d7dfa2447b,pyps/question_papers/CS/2015_CS.pdf,77,78,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q63.png
+TECH_GATE2015_CS_S3_Q64,TECHNICAL,2015,CS,S3,3,64,MCQ,2,"Let f(n) = n andg(n) = n(l+sinn) where n is a positive integer- W'%ch of the following
+statements is/are corect?
+1.
+f(n)
+= O(g(n))
+11.
+f(n)",only 1,Only 11,Both landll,Neither Inorn,1,,,,,,e6e5839b64a73176,pyps/question_papers/CS/2015_CS.pdf,78,78,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q64.png
+TECH_GATE2015_CS_S3_Q65,TECHNICAL,2015,CS,S3,3,65,MCQ,2,"Consider the following gammar G
+where S,F, and H are non-temunal symbols, p, d, and c are temunal symbols. of the
+following statement(s) is/are con•ect?
+Sl. LL(I) can parse all strings that are generated usmg grammar G
+S2. LR(I) can parse all strings that are generated usmg grammar G",only Sl,only S2,Both Sl and,Neither Sl nor S2,1,,,,,,12af580047b4c9b1,pyps/question_papers/CS/2015_CS.pdf,78,79,1,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_TECHNICAL_Q65.png
 TECH_GATE2014_CS_S1_Q11,TECHNICAL,2014,CS,S1,7,11,MCQ,1,"Consider the statement
 “Not all that glitters is gold”
 Predicate ݈݃݅

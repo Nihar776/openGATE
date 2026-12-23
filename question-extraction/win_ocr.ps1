@@ -34,8 +34,8 @@ $results = @()
 
 foreach ($imgPath in $paths) {
     $absPath = [System.IO.Path]::GetFullPath($imgPath)
-    $file = Await ([Windows.Storage.StorageFile]::GetFileFromPathAsync($absPath)) ([Windows.Storage.StorageFile])
-    $stream = Await ($file.OpenAsync([Windows.Storage.FileAccessMode]::Read)) ([Windows.Storage.Streams.IRandomAccessStream])
+    $netStream = [System.IO.File]::OpenRead($absPath)
+    $stream = [System.IO.WindowsRuntimeStreamExtensions]::AsRandomAccessStream($netStream)
     $decoder = Await ([Windows.Graphics.Imaging.BitmapDecoder]::CreateAsync($stream)) ([Windows.Graphics.Imaging.BitmapDecoder])
     $bitmap = Await ($decoder.GetSoftwareBitmapAsync()) ([Windows.Graphics.Imaging.SoftwareBitmap])
     $ocrRes = Await ($engine.RecognizeAsync($bitmap)) ([Windows.Media.Ocr.OcrResult])
@@ -72,6 +72,7 @@ foreach ($imgPath in $paths) {
     }
 
     $stream.Dispose()
+    $netStream.Dispose()
     $results += [ordered]@{
         image = $imgPath
         width = $bitmap.PixelWidth
