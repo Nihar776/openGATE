@@ -65,7 +65,9 @@ CREATE TABLE IF NOT EXISTS questions (
     source_pdf          TEXT NOT NULL,
     source_page_start   INTEGER,
     source_page_end     INTEGER,
-    appearance_count    INTEGER NOT NULL DEFAULT 1
+    appearance_count    INTEGER NOT NULL DEFAULT 1,
+    extraction_method   TEXT NOT NULL DEFAULT 'native_text',
+    question_snapshot_path TEXT
 );
 
 CREATE INDEX IF NOT EXISTS idx_questions_section ON questions(section);
@@ -147,6 +149,19 @@ LEFT JOIN answer_keys a
 """
 
 
+def migrate_db(conn: sqlite3.Connection) -> None:
+    """Safely add newer optional columns to an existing DB without losing data."""
+    cols = {r[1] for r in conn.execute("PRAGMA table_info(questions)").fetchall()}
+    if "extraction_method" not in cols:
+        conn.execute("ALTER TABLE questions ADD COLUMN extraction_method TEXT NOT NULL DEFAULT 'native_text'")
+    if "question_snapshot_path" not in cols:
+        conn.execute("ALTER TABLE questions ADD COLUMN question_snapshot_path TEXT")
+    ak_cols = {r[1] for r in conn.execute("PRAGMA table_info(answer_keys)").fetchall()}
+    if "nat_ranges_json" not in ak_cols:
+        conn.execute("ALTER TABLE answer_keys ADD COLUMN nat_ranges_json TEXT")
+    conn.commit()
+
+
 def init_db(db_path: Path, reset: bool = False) -> sqlite3.Connection:
     db_path.parent.mkdir(parents=True, exist_ok=True)
     if reset and db_path.exists():
@@ -154,6 +169,7 @@ def init_db(db_path: Path, reset: bool = False) -> sqlite3.Connection:
     conn = sqlite3.connect(str(db_path))
     conn.row_factory = sqlite3.Row
     conn.executescript(SCHEMA_SQL)
+    migrate_db(conn)
     conn.commit()
     return conn
 

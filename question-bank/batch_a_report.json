@@ -1,0 +1,101 @@
+{
+  "years_extracted": [
+    2018,
+    2016,
+    2014,
+    2013,
+    2012
+  ],
+  "elapsed_seconds": 145.86,
+  "stats": {
+    "pdfs_processed": 112,
+    "segments_processed": 131,
+    "tech_extracted": 440,
+    "ga_raw_seen": 1242,
+    "ga_unique_stored": 367,
+    "ga_duplicates_skipped": 875,
+    "ga_fuzzy_merged": 35,
+    "diagrams_saved": 29,
+    "keys_matched": 677,
+    "keys_missing": 130,
+    "mta_count": 8
+  },
+  "ga_unique_by_year": {
+    "2018": 80,
+    "2016": 82,
+    "2014": 91,
+    "2013": 59,
+    "2012": 55
+  },
+  "technical_by_paper": {
+    "GATE2018_CS": 55,
+    "GATE2016_CS_S1": 55,
+    "GATE2016_CS_S2": 55,
+    "GATE2014_CS_S1": 55,
+    "GATE2014_CS_S2": 55,
+    "GATE2014_CS_S3": 55,
+    "GATE2013_CS": 55,
+    "GATE2012_CS": 55
+  },
+  "warnings_count": 8,
+  "warnings": [
+    {
+      "paper_id": "GATE2016_EC_S2",
+      "pdf": "pyps/question_papers/EC/EC2016.pdf",
+      "warning": "Expected 10 GA Qs, found 6"
+    },
+    {
+      "paper_id": "GATE2016_ME_S3",
+      "pdf": "pyps/question_papers/ME/ME2016.pdf",
+      "warning": "Expected 10 GA Qs, found 6"
+    },
+    {
+      "paper_id": "GATE2014_XE_S2",
+      "pdf": "pyps/question_papers/XE/XE2014.pdf",
+      "warning": "Expected 10 GA Qs, found 0"
+    },
+    {
+      "paper_id": "GATE2014_XL_S2",
+      "pdf": "pyps/question_papers/XL/XL2014.pdf",
+      "warning": "Expected 10 GA Qs, found 0"
+    },
+    {
+      "paper_id": "GATE2013_XE",
+      "pdf": "pyps/question_papers/XE/XE2013.pdf",
+      "warning": "Expected 10 GA Qs, found 0"
+    },
+    {
+      "paper_id": "GATE2013_XL",
+      "pdf": "pyps/question_papers/XL/XL2013.pdf",
+      "warning": "Expected 10 GA Qs, found 0"
+    },
+    {
+      "paper_id": "GATE2012_XE_S2",
+      "pdf": "pyps/question_papers/XE/XE2012.pdf",
+      "warning": "Expected 10 GA Qs, found 0"
+    },
+    {
+      "paper_id": "GATE2012_XL_S2",
+      "pdf": "pyps/question_papers/XL/XL2012.pdf",
+      "warning": "Expected 10 GA Qs, found 0"
+    }
+  ],
+  "db_totals_after_merge": {
+    "papers": 318,
+    "questions_total": 1820,
+    "questions_technical": 1045,
+    "questions_ga": 775,
+    "keys_integrated": 677,
+    "keys_final": 1013,
+    "keys_missing": 130
+  },
+  "csv_row_counts": {
+    "papers.csv": 318,
+    "questions_technical.csv": 1045,
+    "questions_ga.csv": 775,
+    "questions_all.csv": 1820,
+    "answer_keys.csv": 1820,
+    "question_appearances.csv": 4147,
+    "master_with_answers.csv": 1820
+  }
+}

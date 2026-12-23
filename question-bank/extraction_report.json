@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T05:59:59.656932+00:00",
-  "elapsed_seconds": 709.45,
+  "generated_at": "2026-12-23T16:02:22.710133+00:00",
+  "elapsed_seconds": 471.92,
   "years_extracted": [
     2026,
     2025,
@@ -12,25 +12,25 @@
   "stats": {
     "tech_extracted": 605,
     "ga_raw_seen": 1860,
-    "ga_unique_stored": 406,
-    "ga_duplicates_skipped": 1454,
-    "ga_merged_by_session_slot": 170,
-    "diagrams_saved": 141,
+    "ga_unique_stored": 408,
+    "ga_duplicates_skipped": 1452,
+    "ga_merged_by_session_slot": 176,
+    "diagrams_saved": 160,
     "option_images_saved": 113,
-    "keys_matched": 1011,
+    "keys_matched": 1013,
     "keys_missing": 0,
     "mta_count": 11
   },
   "question_type_counts": {
-    "MCQ": 653,
+    "MCQ": 655,
     "MSQ": 178,
     "NAT": 180
   },
   "ga_unique_by_year": {
-    "2026": 79,
+    "2026": 80,
     "2025": 80,
     "2024": 80,
-    "2023": 79,
+    "2023": 80,
     "2022": 88
   },
   "technical_by_paper": {
@@ -49,11 +49,11 @@
   "csv_row_counts": {
     "papers.csv": 187,
     "questions_technical.csv": 605,
-    "questions_ga.csv": 406,
-    "questions_all.csv": 1011,
-    "answer_keys.csv": 1011,
+    "questions_ga.csv": 408,
+    "questions_all.csv": 1013,
+    "answer_keys.csv": 1013,
     "question_appearances.csv": 2465,
-    "master_with_answers.csv": 1011
+    "master_with_answers.csv": 1013
   },
   "warnings_count": 1,
   "warnings": [
