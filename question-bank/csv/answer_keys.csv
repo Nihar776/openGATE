@@ -615,6 +615,86 @@
 2745,GA_2020_S8_AE18FE93,"[""B""]",,,,0,integrated,1,B,pyps/question_papers/CE/2020_CE2.pdf
 2741,GA_2020_S8_CE0AA5F6,"[""C""]",,,,0,integrated,1,C,pyps/question_papers/CE/2020_CE2.pdf
 2739,GA_2020_S8_EAB0A1BC,"[""D""]",,,,0,integrated,1,D,pyps/question_papers/CE/2020_CE2.pdf
+3465,GA_2021_S1_Q01,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/CE_2021_key.pdf
+3466,GA_2021_S1_Q02,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/CE_2021_key.pdf
+3467,GA_2021_S1_Q03,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CE_2021_key.pdf
+3468,GA_2021_S1_Q04,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/CE_2021_key.pdf
+3469,GA_2021_S1_Q05,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CE_2021_key.pdf
+3470,GA_2021_S1_Q06,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/CE_2021_key.pdf
+3471,GA_2021_S1_Q07,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2021/CE_2021_key.pdf
+3472,GA_2021_S1_Q08,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2021/CE_2021_key.pdf
+3473,GA_2021_S1_Q09,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/CE_2021_key.pdf
+3474,GA_2021_S1_Q10,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CE_2021_key.pdf
+3475,GA_2021_S2_Q01,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/AE_2021_key.pdf
+3476,GA_2021_S2_Q02,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/AE_2021_key.pdf
+3477,GA_2021_S2_Q03,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/AE_2021_key.pdf
+3478,GA_2021_S2_Q04,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/AE_2021_key.pdf
+3479,GA_2021_S2_Q05,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/AE_2021_key.pdf
+3480,GA_2021_S2_Q06,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/AE_2021_key.pdf
+3481,GA_2021_S2_Q07,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2021/AE_2021_key.pdf
+3482,GA_2021_S2_Q08,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/AE_2021_key.pdf
+3483,GA_2021_S2_Q09,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/AE_2021_key.pdf
+3484,GA_2021_S2_Q10,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/AE_2021_key.pdf
+3485,GA_2021_S3_Q01,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/AG_2021_key.pdf
+3486,GA_2021_S3_Q02,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/AG_2021_key.pdf
+3487,GA_2021_S3_Q03,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/AG_2021_key.pdf
+3488,GA_2021_S3_Q04,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/AG_2021_key.pdf
+3489,GA_2021_S3_Q05,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/AG_2021_key.pdf
+3490,GA_2021_S3_Q06,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/AG_2021_key.pdf
+3491,GA_2021_S3_Q07,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/AG_2021_key.pdf
+3492,GA_2021_S3_Q08,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/AG_2021_key.pdf
+3493,GA_2021_S3_Q09,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/AG_2021_key.pdf
+3494,GA_2021_S3_Q10,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2021/AG_2021_key.pdf
+3495,GA_2021_S4_Q01,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/EC_2021_key.pdf
+3496,GA_2021_S4_Q02,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/EC_2021_key.pdf
+3497,GA_2021_S4_Q03,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/EC_2021_key.pdf
+3498,GA_2021_S4_Q04,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/EC_2021_key.pdf
+3499,GA_2021_S4_Q05,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/EC_2021_key.pdf
+3500,GA_2021_S4_Q06,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/EC_2021_key.pdf
+3501,GA_2021_S4_Q07,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/EC_2021_key.pdf
+3502,GA_2021_S4_Q08,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2021/EC_2021_key.pdf
+3503,GA_2021_S4_Q09,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/EC_2021_key.pdf
+3504,GA_2021_S4_Q10,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2021/EC_2021_key.pdf
+3505,GA_2021_S5_Q01,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3506,GA_2021_S5_Q02,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2021/CS_2021_key.pdf
+3507,GA_2021_S5_Q03,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3508,GA_2021_S5_Q04,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2021/CS_2021_key.pdf
+3509,GA_2021_S5_Q05,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3510,GA_2021_S5_Q06,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3511,GA_2021_S5_Q07,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3512,GA_2021_S5_Q08,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3513,GA_2021_S5_Q09,"[""C"", ""D""]",,,,0,final,1,C OR D,pyps/answer_keys/2021/CS_2021_key.pdf
+3514,GA_2021_S5_Q10,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/CS_2021_key.pdf
+3515,GA_2021_S6_Q01,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2021/CS_2021_key.pdf
+3516,GA_2021_S6_Q02,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/CS_2021_key.pdf
+3517,GA_2021_S6_Q03,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/CS_2021_key.pdf
+3518,GA_2021_S6_Q04,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/CS_2021_key.pdf
+3519,GA_2021_S6_Q05,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3520,GA_2021_S6_Q06,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3521,GA_2021_S6_Q07,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2021/CS_2021_key.pdf
+3522,GA_2021_S6_Q08,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3523,GA_2021_S6_Q09,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2021/CS_2021_key.pdf
+3524,GA_2021_S6_Q10,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3525,GA_2021_S7_Q01,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/ME_2021_key.pdf
+3526,GA_2021_S7_Q02,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/ME_2021_key.pdf
+3527,GA_2021_S7_Q03,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/ME_2021_key.pdf
+3528,GA_2021_S7_Q04,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/ME_2021_key.pdf
+3529,GA_2021_S7_Q05,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/ME_2021_key.pdf
+3530,GA_2021_S7_Q06,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/ME_2021_key.pdf
+3531,GA_2021_S7_Q07,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2021/ME_2021_key.pdf
+3532,GA_2021_S7_Q08,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/ME_2021_key.pdf
+3533,GA_2021_S7_Q09,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/ME_2021_key.pdf
+3534,GA_2021_S7_Q10,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/ME_2021_key.pdf
+3535,GA_2021_S8_Q01,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/ME_2021_key.pdf
+3536,GA_2021_S8_Q02,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2021/ME_2021_key.pdf
+3537,GA_2021_S8_Q03,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2021/ME_2021_key.pdf
+3538,GA_2021_S8_Q04,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/ME_2021_key.pdf
+3539,GA_2021_S8_Q05,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/ME_2021_key.pdf
+3540,GA_2021_S8_Q06,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/ME_2021_key.pdf
+3541,GA_2021_S8_Q07,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/ME_2021_key.pdf
+3542,GA_2021_S8_Q08,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/ME_2021_key.pdf
+3543,GA_2021_S8_Q09,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/ME_2021_key.pdf
+3544,GA_2021_S8_Q10,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/ME_2021_key.pdf
 651,GA_2022_S1_2E81DEF5,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2022/CS_2022_key.pdf
 656,GA_2022_S1_3CE2BC0A,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2022/CS_2022_key.pdf
 654,GA_2022_S1_45A5DCAB,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2022/CS_2022_key.pdf
@@ -1793,6 +1873,116 @@
 2704,TECH_GATE2020_CS_Q63,,154.5,155.5,"[[154.5, 155.5]]",0,integrated,1,154.5 to 155.5,pyps/question_papers/CS/2020_CS.pdf
 2705,TECH_GATE2020_CS_Q64,,4.0,4.0,"[[4.0, 4.0]]",0,integrated,1,4 to 4,pyps/question_papers/CS/2020_CS.pdf
 2706,TECH_GATE2020_CS_Q65,,44.0,44.0,"[[44.0, 44.0]]",0,integrated,1,44 to 44,pyps/question_papers/CS/2020_CS.pdf
+3545,TECH_GATE2021_CS_S1_Q11,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3546,TECH_GATE2021_CS_S1_Q12,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3547,TECH_GATE2021_CS_S1_Q13,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/CS_2021_key.pdf
+3548,TECH_GATE2021_CS_S1_Q14,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3549,TECH_GATE2021_CS_S1_Q15,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3550,TECH_GATE2021_CS_S1_Q16,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2021/CS_2021_key.pdf
+3551,TECH_GATE2021_CS_S1_Q17,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/CS_2021_key.pdf
+3552,TECH_GATE2021_CS_S1_Q18,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3553,TECH_GATE2021_CS_S1_Q19,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3554,TECH_GATE2021_CS_S1_Q20,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/CS_2021_key.pdf
+3555,TECH_GATE2021_CS_S1_Q21,"[""A"", ""C""]",,,,0,final,1,A; C,pyps/answer_keys/2021/CS_2021_key.pdf
+3556,TECH_GATE2021_CS_S1_Q22,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/CS_2021_key.pdf
+3557,TECH_GATE2021_CS_S1_Q23,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2021/CS_2021_key.pdf
+3558,TECH_GATE2021_CS_S1_Q24,"[""A"", ""C""]",,,,0,final,1,A; C,pyps/answer_keys/2021/CS_2021_key.pdf
+3559,TECH_GATE2021_CS_S1_Q25,"[""A"", ""C""]",,,,0,final,1,A; C,pyps/answer_keys/2021/CS_2021_key.pdf
+3560,TECH_GATE2021_CS_S1_Q26,,11.0,11.0,"[[11.0, 11.0]]",0,final,1,11 to 11,pyps/answer_keys/2021/CS_2021_key.pdf
+3561,TECH_GATE2021_CS_S1_Q27,,3.0,3.0,"[[3.0, 3.0]]",0,final,1,3 to 3,pyps/answer_keys/2021/CS_2021_key.pdf
+3562,TECH_GATE2021_CS_S1_Q28,,0.35,0.39,"[[0.35, 0.39]]",0,final,1,0.35 to 0.39,pyps/answer_keys/2021/CS_2021_key.pdf
+3563,TECH_GATE2021_CS_S1_Q29,,65.0,65.0,"[[65.0, 65.0]]",0,final,1,65 to 65,pyps/answer_keys/2021/CS_2021_key.pdf
+3564,TECH_GATE2021_CS_S1_Q30,,0.25,0.25,"[[0.25, 0.25]]",0,final,1,0.25 to 0.25,pyps/answer_keys/2021/CS_2021_key.pdf
+3565,TECH_GATE2021_CS_S1_Q31,,86.0,86.0,"[[86.0, 86.0]]",0,final,1,86 to 86,pyps/answer_keys/2021/CS_2021_key.pdf
+3566,TECH_GATE2021_CS_S1_Q32,,17.0,17.0,"[[17.0, 17.0]]",0,final,1,17 to 17,pyps/answer_keys/2021/CS_2021_key.pdf
+3567,TECH_GATE2021_CS_S1_Q33,,,,"[[819.0, 820.0], [205.0, 205.0]]",0,final,1,819 to 820 OR 205 to 205,pyps/answer_keys/2021/CS_2021_key.pdf
+3568,TECH_GATE2021_CS_S1_Q34,,-7.75,-7.75,"[[-7.75, -7.75]]",0,final,1,-7.75 to -7.75,pyps/answer_keys/2021/CS_2021_key.pdf
+3569,TECH_GATE2021_CS_S1_Q35,,12.0,12.0,"[[12.0, 12.0]]",0,final,1,12 to 12,pyps/answer_keys/2021/CS_2021_key.pdf
+3570,TECH_GATE2021_CS_S1_Q36,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/CS_2021_key.pdf
+3571,TECH_GATE2021_CS_S1_Q37,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3572,TECH_GATE2021_CS_S1_Q38,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2021/CS_2021_key.pdf
+3573,TECH_GATE2021_CS_S1_Q39,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2021/CS_2021_key.pdf
+3574,TECH_GATE2021_CS_S1_Q40,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3575,TECH_GATE2021_CS_S1_Q41,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2021/CS_2021_key.pdf
+3576,TECH_GATE2021_CS_S1_Q42,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/CS_2021_key.pdf
+3577,TECH_GATE2021_CS_S1_Q43,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2021/CS_2021_key.pdf
+3578,TECH_GATE2021_CS_S1_Q44,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/CS_2021_key.pdf
+3579,TECH_GATE2021_CS_S1_Q45,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/CS_2021_key.pdf
+3580,TECH_GATE2021_CS_S1_Q46,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2021/CS_2021_key.pdf
+3581,TECH_GATE2021_CS_S1_Q47,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/CS_2021_key.pdf
+3582,TECH_GATE2021_CS_S1_Q48,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/CS_2021_key.pdf
+3583,TECH_GATE2021_CS_S1_Q49,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2021/CS_2021_key.pdf
+3584,TECH_GATE2021_CS_S1_Q50,"[""A"", ""C""]",,,,0,final,1,A; C,pyps/answer_keys/2021/CS_2021_key.pdf
+3585,TECH_GATE2021_CS_S1_Q51,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/CS_2021_key.pdf
+3586,TECH_GATE2021_CS_S1_Q52,"[""B"", ""C"", ""D""]",,,,0,final,1,B; C; D,pyps/answer_keys/2021/CS_2021_key.pdf
+3587,TECH_GATE2021_CS_S1_Q53,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3588,TECH_GATE2021_CS_S1_Q54,"[""A"", ""B"", ""C""]",,,,0,final,1,A; B; C,pyps/answer_keys/2021/CS_2021_key.pdf
+3589,TECH_GATE2021_CS_S1_Q55,"[""A"", ""C""]",,,,0,final,1,A; C,pyps/answer_keys/2021/CS_2021_key.pdf
+3590,TECH_GATE2021_CS_S1_Q56,"[""A"", ""B"", ""D""]",,,,0,final,1,A; B; D,pyps/answer_keys/2021/CS_2021_key.pdf
+3591,TECH_GATE2021_CS_S1_Q57,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3592,TECH_GATE2021_CS_S1_Q58,,1023.0,1023.0,"[[1023.0, 1023.0]]",0,final,1,1023 to 1023,pyps/answer_keys/2021/CS_2021_key.pdf
+3593,TECH_GATE2021_CS_S1_Q59,,50.0,52.0,"[[50.0, 52.0]]",0,final,1,50 to 52,pyps/answer_keys/2021/CS_2021_key.pdf
+3594,TECH_GATE2021_CS_S1_Q60,,6.0,6.0,"[[6.0, 6.0]]",0,final,1,6 to 6,pyps/answer_keys/2021/CS_2021_key.pdf
+3595,TECH_GATE2021_CS_S1_Q61,,50.0,50.0,"[[50.0, 50.0]]",0,final,1,50 to 50,pyps/answer_keys/2021/CS_2021_key.pdf
+3596,TECH_GATE2021_CS_S1_Q62,,3.0,3.0,"[[3.0, 3.0]]",0,final,1,3 to 3,pyps/answer_keys/2021/CS_2021_key.pdf
+3597,TECH_GATE2021_CS_S1_Q63,,17160.0,17160.0,"[[17160.0, 17160.0]]",0,final,1,17160 to 17160,pyps/answer_keys/2021/CS_2021_key.pdf
+3598,TECH_GATE2021_CS_S1_Q64,,0.04,0.04,"[[0.04, 0.04]]",0,final,1,0.04 to 0.04,pyps/answer_keys/2021/CS_2021_key.pdf
+3599,TECH_GATE2021_CS_S1_Q65,,50.0,50.0,"[[50.0, 50.0]]",0,final,1,50 to 50,pyps/answer_keys/2021/CS_2021_key.pdf
+3600,TECH_GATE2021_CS_S2_Q11,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3601,TECH_GATE2021_CS_S2_Q12,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3602,TECH_GATE2021_CS_S2_Q13,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3603,TECH_GATE2021_CS_S2_Q14,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3604,TECH_GATE2021_CS_S2_Q15,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2021/CS_2021_key.pdf
+3605,TECH_GATE2021_CS_S2_Q16,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/CS_2021_key.pdf
+3606,TECH_GATE2021_CS_S2_Q17,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3607,TECH_GATE2021_CS_S2_Q18,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/CS_2021_key.pdf
+3608,TECH_GATE2021_CS_S2_Q19,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3609,TECH_GATE2021_CS_S2_Q20,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3610,TECH_GATE2021_CS_S2_Q21,"[""B"", ""C""]",,,,0,final,1,B; C,pyps/answer_keys/2021/CS_2021_key.pdf
+3611,TECH_GATE2021_CS_S2_Q22,"[""B"", ""C"", ""D""]",,,,0,final,1,B; C; D,pyps/answer_keys/2021/CS_2021_key.pdf
+3612,TECH_GATE2021_CS_S2_Q23,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/CS_2021_key.pdf
+3613,TECH_GATE2021_CS_S2_Q24,"[""A"", ""C"", ""D""]",,,,0,final,1,A; C; D,pyps/answer_keys/2021/CS_2021_key.pdf
+3614,TECH_GATE2021_CS_S2_Q25,"[""B"", ""D""]",,,,0,final,1,B; D,pyps/answer_keys/2021/CS_2021_key.pdf
+3615,TECH_GATE2021_CS_S2_Q26,,1.0,1.0,"[[1.0, 1.0]]",0,final,1,1 to 1,pyps/answer_keys/2021/CS_2021_key.pdf
+3616,TECH_GATE2021_CS_S2_Q27,,256.0,256.0,"[[256.0, 256.0]]",0,final,1,256 to 256,pyps/answer_keys/2021/CS_2021_key.pdf
+3617,TECH_GATE2021_CS_S2_Q28,,3.0,3.0,"[[3.0, 3.0]]",0,final,1,3 to 3,pyps/answer_keys/2021/CS_2021_key.pdf
+3618,TECH_GATE2021_CS_S2_Q29,,2.0,2.0,"[[2.0, 2.0]]",0,final,1,2 to 2,pyps/answer_keys/2021/CS_2021_key.pdf
+3619,TECH_GATE2021_CS_S2_Q30,,80000.0,80000.0,"[[80000.0, 80000.0]]",0,final,1,80000 to 80000,pyps/answer_keys/2021/CS_2021_key.pdf
+3620,TECH_GATE2021_CS_S2_Q31,,698.0,698.0,"[[698.0, 698.0]]",0,final,1,698 to 698,pyps/answer_keys/2021/CS_2021_key.pdf
+3621,TECH_GATE2021_CS_S2_Q32,,15.0,16.0,"[[15.0, 16.0]]",0,final,1,15.00 to 16.00,pyps/answer_keys/2021/CS_2021_key.pdf
+3622,TECH_GATE2021_CS_S2_Q33,,15.0,15.0,"[[15.0, 15.0]]",0,final,1,15 to 15,pyps/answer_keys/2021/CS_2021_key.pdf
+3623,TECH_GATE2021_CS_S2_Q34,,4.0,4.0,"[[4.0, 4.0]]",0,final,1,4 to 4,pyps/answer_keys/2021/CS_2021_key.pdf
+3624,TECH_GATE2021_CS_S2_Q35,,19.0,19.0,"[[19.0, 19.0]]",0,final,1,19 to 19,pyps/answer_keys/2021/CS_2021_key.pdf
+3625,TECH_GATE2021_CS_S2_Q36,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/CS_2021_key.pdf
+3626,TECH_GATE2021_CS_S2_Q37,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2021/CS_2021_key.pdf
+3627,TECH_GATE2021_CS_S2_Q38,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/CS_2021_key.pdf
+3628,TECH_GATE2021_CS_S2_Q39,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/CS_2021_key.pdf
+3629,TECH_GATE2021_CS_S2_Q40,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/CS_2021_key.pdf
+3630,TECH_GATE2021_CS_S2_Q41,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/CS_2021_key.pdf
+3631,TECH_GATE2021_CS_S2_Q42,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/CS_2021_key.pdf
+3632,TECH_GATE2021_CS_S2_Q43,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2021/CS_2021_key.pdf
+3633,TECH_GATE2021_CS_S2_Q44,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3634,TECH_GATE2021_CS_S2_Q45,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2021/CS_2021_key.pdf
+3635,TECH_GATE2021_CS_S2_Q46,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3636,TECH_GATE2021_CS_S2_Q47,"[""B""]",,,,0,final,1,B,pyps/answer_keys/2021/CS_2021_key.pdf
+3637,TECH_GATE2021_CS_S2_Q48,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2021/CS_2021_key.pdf
+3638,TECH_GATE2021_CS_S2_Q49,"[""C""]",,,,0,final,1,C,pyps/answer_keys/2021/CS_2021_key.pdf
+3639,TECH_GATE2021_CS_S2_Q50,"[""A"", ""C"", ""D""]",,,,0,final,1,A; C; D,pyps/answer_keys/2021/CS_2021_key.pdf
+3640,TECH_GATE2021_CS_S2_Q51,"[""B"", ""C"", ""D""]",,,,0,final,1,B; C; D,pyps/answer_keys/2021/CS_2021_key.pdf
+3641,TECH_GATE2021_CS_S2_Q52,"[""A"", ""D""]",,,,0,final,1,A; D,pyps/answer_keys/2021/CS_2021_key.pdf
+3642,TECH_GATE2021_CS_S2_Q53,"[""A"", ""B"", ""C""]",,,,0,final,1,A; B; C,pyps/answer_keys/2021/CS_2021_key.pdf
+3643,TECH_GATE2021_CS_S2_Q54,"[""A"", ""D""]",,,,0,final,1,A; D,pyps/answer_keys/2021/CS_2021_key.pdf
+3644,TECH_GATE2021_CS_S2_Q55,"[""B"", ""C""]",,,,0,final,1,B; C,pyps/answer_keys/2021/CS_2021_key.pdf
+3645,TECH_GATE2021_CS_S2_Q56,"[""A"", ""B""]",,,,0,final,1,A; B,pyps/answer_keys/2021/CS_2021_key.pdf
+3646,TECH_GATE2021_CS_S2_Q57,"[""A"", ""B"", ""C""]",,,,0,final,1,A; B; C,pyps/answer_keys/2021/CS_2021_key.pdf
+3647,TECH_GATE2021_CS_S2_Q58,,4108.0,4108.0,"[[4108.0, 4108.0]]",0,final,1,4108 to 4108,pyps/answer_keys/2021/CS_2021_key.pdf
+3648,TECH_GATE2021_CS_S2_Q59,,60.0,60.0,"[[60.0, 60.0]]",0,final,1,60 to 60,pyps/answer_keys/2021/CS_2021_key.pdf
+3649,TECH_GATE2021_CS_S2_Q60,,59049.0,59049.0,"[[59049.0, 59049.0]]",0,final,1,59049 to 59049,pyps/answer_keys/2021/CS_2021_key.pdf
+3650,TECH_GATE2021_CS_S2_Q61,,8.0,8.0,"[[8.0, 8.0]]",0,final,1,8 to 8,pyps/answer_keys/2021/CS_2021_key.pdf
+3651,TECH_GATE2021_CS_S2_Q62,,6.0,6.0,"[[6.0, 6.0]]",0,final,1,6 to 6,pyps/answer_keys/2021/CS_2021_key.pdf
+3652,TECH_GATE2021_CS_S2_Q63,,1.87,1.88,"[[1.87, 1.88]]",0,final,1,1.87 to 1.88,pyps/answer_keys/2021/CS_2021_key.pdf
+3653,TECH_GATE2021_CS_S2_Q64,,130.0,140.0,"[[130.0, 140.0]]",0,final,1,130 to 140,pyps/answer_keys/2021/CS_2021_key.pdf
+3654,TECH_GATE2021_CS_S2_Q65,,929.0,929.0,"[[929.0, 929.0]]",0,final,1,929 to 929,pyps/answer_keys/2021/CS_2021_key.pdf
 661,TECH_GATE2022_CS_Q11,"[""A""]",,,,0,final,1,A,pyps/answer_keys/2022/CS_2022_key.pdf
 662,TECH_GATE2022_CS_Q12,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2022/CS_2022_key.pdf
 663,TECH_GATE2022_CS_Q13,"[""D""]",,,,0,final,1,D,pyps/answer_keys/2022/CS_2022_key.pdf

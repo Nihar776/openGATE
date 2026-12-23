@@ -7,6 +7,19 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Commit 
 ## [Unreleased]
 
 ### Added
+- **Batch C (`GATE 2021` — completes all of Pattern 4 `2021–2026`!):**
+  - Visually-verified official key files `question-extraction/cs_2021_keys.json` (`130/130` for `CS-1` S5 & `CS-2` S6, incl. `GA Q.9 = C OR D` and `CS Q.23 = 819 to 820 OR 205 to 205`) and `question-extraction/keys_2021_verified.json` (`80/80` GA keys + exact paper→session map for all `8` sessions / `30` paper-sessions).
+  - `question-extraction/run_batch_c.py` combining fuzzy `Windows.Media.Ocr` anchors with left-margin dark-ink band detection (`x=72..118pt`) to extract crisp full-question snapshots for `CS-1` (`55`), `CS-2` (`55`), and all `8` GA sessions (`80/80`).
+  - `2021` totals: **`30` paper-sessions**, **`110/110` CS technical**, exact **`80/80` GA**, **`190/190` verified final keys** (`0` missing, `0` empty text), **`410` appearances** linked across all sibling papers.
+- Combined DB totals (**14 years, `430` sessions**): **`2,589` unique Qs** (**`1,485`** Tech + **`1,104`** GA), **`5,696` appearances**, **`2,402` matched keys** (`1,203` final + `1,199` integrated, `21` MTA), **`187` missing**, `189` body diagrams + `113` option PNGs + `769` unique snapshots.
+
+### Planned
+- **Batch D** — Pattern 3 scanned papers (`2019`, `2011`, `2010` — `68` PDFs).
+- **Batch E** — Patterns 1 & 2 CS only (`2009_CS`, `2008_CS`, `2007_CS`; `57` non-CS PDFs skipped).
+
+## [2026-12-23] — Batch B (`2020, 2017, 2015`) Hybrid Papers (`b42b102`)
+
+### Added
 - Batched Windows OCR wrapper (`question-extraction/ocr_extract.py`) calling `win_ocr.ps1` with chunked PowerShell runs and reading-order line sorting.
 - Batch B hybrid extractor (`question-extraction/run_batch_b.py`) covering **`2020`, `2017`, `2015`** (`77` PDFs / `85` sessions, `1,169` cropped snapshots OCR'd in `81.9s`):
   - **`2020`**: `55` CS + exact **`80/80` GA**, **`135/135` integrated keys matched** (`0` missing, `2` MTA).

@@ -2886,6 +2886,1556 @@ steps in sequence exactly FIVE times before halting.
 1. moves forward for 10 cm.
 2. turns 144o clockwise.
 The pattern made by the trace left behind by the ant is",,,,,1,diagrams/ga/2022/XE/2022_XE_GA_Q10.png,diagrams/ga/2022/XE/2022_XE_GA_Q10_optA.png,diagrams/ga/2022/XE/2022_XE_GA_Q10_optB.png,diagrams/ga/2022/XE/2022_XE_GA_Q10_optC.png,diagrams/ga/2022/XE/2022_XE_GA_Q10_optD.png,"[""C""]",,,,0,C,final,2,8a87d8d9a32d981df82ea7431f051c8ab8b9db3f053c45d32fa4542d10bf6fb7,pyps/question_papers/XE/XE2022.pdf,pyps/answer_keys/2022/XE_2022_key.pdf
+GA_2021_S2_Q01,GA,2021,AE,,2,1,MCQ,1,"Q.I
+(i)
+Arun and Aparna are here.
+(ii)
+Arun and Aparna is here.
+(iii)
+Arun's families is here.
+(iv)
+Arun's family is here.
+Which of the above sentences are grammatically CORRECT?
+(i) and (ii)
+(B)
+(i) and (iv)
+(C)
+(ii) and (iv)
+(D)
+(iii) and (iv)
+Aerospace Engineering (AE)",,,,,1,,,,,,"[""B""]",,,,0,B,final,6,9fd312d935a933d3,pyps/question_papers/AE/AE2021.pdf,pyps/answer_keys/2021/AE_2021_key.pdf
+GA_2021_S2_Q02,GA,2021,AE,,2,2,MCQ,1,"Q.2
+PHYLAXIS
+x
+The mirror image of the above text about the x-axis is
+pHÅFVX12
+(B)
+bHxrYX12
+(C)
+dB-IMVX12
+(D)
+bHMVXIS
+Aerospace Engineering (AE)",,,,,1,,,,,,"[""B""]",,,,0,B,final,6,30a6f3f55d742707,pyps/question_papers/AE/AE2021.pdf,pyps/answer_keys/2021/AE_2021_key.pdf
+GA_2021_S2_Q03,GA,2021,AE,,2,3,MCQ,1,"Q.3
+Two identical cube shaped dice each with faces numbered 1 to 6 are rolled
+simultaneously. The probability that an even number is rolled out on each
+dice is:
+1
+36
+(B)
+1
+12
+1
+8
+(D)
+1",,,,,1,,,,,,"[""D""]",,,,0,D,final,6,7cbff822157244ac,pyps/question_papers/AE/AE2021.pdf,pyps/answer_keys/2021/AE_2021_key.pdf
+GA_2021_S2_Q04,GA,2021,AE,,2,4,MCQ,1,"Q.4
+O and @ are two operators on numbers p and q such that
+p @ q = p — q, and pOq—pxq
+Then, (6 0 0 (6 @
+40
+(B)
+-26
+(C)
+-33
+-40",,,,,1,,,,,,"[""D""]",,,,0,D,final,6,529b205169e5db18,pyps/question_papers/AE/AE2021.pdf,pyps/answer_keys/2021/AE_2021_key.pdf
+GA_2021_S2_Q05,GA,2021,AE,,2,5,MCQ,1,"Q.5
+Four persons P, Q, R and S are to be seated in a row. R should not be seated
+at the second position from the left end of the row. The number of distinct
+seating arrangements possible is:
+6
+(B)
+9
+(C)
+18
+24
+Aerospace Engineering (AE)
+Q. 6 — Q. 10 Multiple Choice Question (MCQ), carry TWO marks each (for each wrong
+- 2/3).
+answer:",,,,,1,,,,,,"[""C""]",,,,0,C,final,6,8e1e1cc7caae5a6f,pyps/question_papers/AE/AE2021.pdf,pyps/answer_keys/2021/AE_2021_key.pdf
+GA_2021_S2_Q06,GA,2021,AE,,2,6,MCQ,2,"Q.6
+On a planar field, you travelled 3 units East from a point O. Next you
+travelled 4 units South to arrive at point P. Then you travelled from P in the
+North-East direction such that you arrive at a point that is 6 units East or
+point O. Next, you travelled in the North-West direction, so that you arrive
+at point Q that is 8 units North of point P.
+The distance of point Q to point O, in the same units, should be
+3
+(B)
+4
+(C)
+5
+(D)
+6",,,,,1,,,,,,"[""C""]",,,,0,C,final,6,2f070285c52cd1e2,pyps/question_papers/AE/AE2021.pdf,pyps/answer_keys/2021/AE_2021_key.pdf
+GA_2021_S2_Q07,GA,2021,AE,,2,7,MCQ,2,"Q.7
+The author said, ""Musicians rehearse before their concerts. Actors rehearse
+their roles before the opening of a new play. On the other hand, I find it
+strange that many public speakers think they can just walk on to the stage
+and start speaking. In my opinion, it is no less important for public speakers
+to rehearse their talks.""
+Based on the above passage, which one of the following is TRUE?
+The author is of the opinion that rehearsing is important for musicians, actors
+and public speakers.
+(B)
+The author is of the opinion that rehearsing is less important for public speakers
+than for musicians and actors.
+(C)
+The author is of the opinion that rehearsing is more important only for
+musicians than public speakers.
+(D)
+The author is of the opinion that rehearsal is more important for actors than
+muslcrans.
+Aerospace Engineering (AE)",,,,,1,,,,,,"[""A""]",,,,0,A,final,6,63b716f74b7e6ee5,pyps/question_papers/AE/AE2021.pdf,pyps/answer_keys/2021/AE_2021_key.pdf
+GA_2021_S2_Q08,GA,2021,AE,,2,8,MCQ,2,"Q.8
+1. Some football players play cricket.
+2. All cricket players play hockey.
+Among the options given below, the statement that logically follows from
+the two statements I and 2 above, is:
+No football player plays hockey.
+(B)
+Some football players play hockey.
+(C)
+All football players play hockey.
+(D)
+All hockey players play football.",,,,,1,,,,,,"[""B""]",,,,0,B,final,6,aeddb042d376f6cf,pyps/question_papers/AE/AE2021.pdf,pyps/answer_keys/2021/AE_2021_key.pdf
+GA_2021_S2_Q09,GA,2021,AE,,2,9,MCQ,2,"Q.9
+s
+In the figure shown above, PQRS is a square. The shaded portion is formed
+by the intersection of sectors of circles with radius equal to the side of the
+square and centers at S and Q.
+The probability that any point picked randomly within the square falls in the
+shaded area is
+2
+(B)
+1
+2
+(C)
+1
+2
+(D)
+4
+Aerospace Engineering (AE)",,,,,1,,,,,,"[""C""]",,,,0,C,final,6,ceec3f512c7f5a02,pyps/question_papers/AE/AE2021.pdf,pyps/answer_keys/2021/AE_2021_key.pdf
+GA_2021_S2_Q10,GA,2021,AE,,2,10,MCQ,2,"Q.10
+In an equilateral triangle PQR, side PQ is divided into four equal parts, side
+QR is divided into six equal parts and side PR is divided into eight equal parts.
+The length of each subdivided part in cm is an integer.
+The minimum area of the triangle PQR possible, in cm2, is
+18
+24
+(C)
+(D)
+144vfi
+Aerospace Engineering (AE)
+Aerospace Enqineerinq (AEI
+Q. I — Q. 13 Multiple Choice Question (MCQ), carry ONE marks each (for each wrong
+- 1/3).
+answer:
+Q.I
+d 2 y dy
+Consider the differential equation
+= 0 and the boundary
+dx2 dx
+dy
+conditions y(()) = I and — (O) = O. The solution to this equation is:
+y = (I — 4x)e4x
+Q.2
+ö2u
+ö2u
+u(x,y) is governed by the following equation
+öx2
+öxöy Qv2
+The nature of this equation is:
+linear
+(B)
+elliptic
+(C)
+hyperbolic
+(D)
+parabolic
+Consider the velocity field V = (2x + 3y)i + (3x + 2y)j. The field is
+divergence-free and curl-free
+(B)
+curl-free but not divergence-free
+(C)
+divergence-free but not curl-free
+(D)
+neither divergence-free nor curl-free
+Aerospace Engineering (AE)
+Q.4
+The figure shows schematics of wave patterns at the exit of nozzles A and B
+operating at different pressure ratios.
+o
+QUE snock
+ANSION FAN
+FLOW
+Nozzle - A
+NOZZLE EXIT
+EXPANSION FAN
+FLOW
+Nozzle
+-B
+NOZZLE EXIT
+Nozzles A and B, respectively, are said to be operating in:
+over-expanded mode and under-expanded mode
+(B)
+under-expanded mode and perfectly expanded mode
+(C)
+perfectly expanded mode and under-expanded mode
+(D)
+under-expanded mode and over-expanded mode
+Q.5
+The combustion process in a turbo-shaft engine during ideal operation is:
+isentropic
+(B)
+isobaric
+(C)
+isochoric
+(D)
+isothennal
+Aerospace Engineering (AE)
+How does the specific thrust of a turbojet engine change for a given flight
+speed with increase in flight altitude?
+Increases monotonically
+(B)
+Decreases monotonically
+(C)
+Remains constant
+(D)
+First increases and then decreases
+How does the propulsion efficiency of a turbofan engine, operating at a
+given Mach number and a given altitude, change with increase in
+compressor pressure ratio?
+Remains constant
+(B)
+Increases monotonically
+(C)
+Decreases monotonically
+(D)
+First decreases and then Increases
+A solid propellant rocket producing 25 MN thrust is fired for 150 seconds.
+The specific impulse of the rocket is 2980 Ns/kg. How much propellant is
+burned during the rocket operation?
+8390 kg
+(B)
+82300 kg
+(C)
+1.26 x 106 kg
+(D)
+11.2 x 106kg
+Aerospace Engineering (AE)
+Q.9
+The shape of a supersonic diffuser that slows down a supersonic flow to
+subsonic flow is
+convergmg
+(B)
+diverging
+(C)
+diverging—converging
+(D)
+converging—diverging
+Q.10
+Uniaxial tension test (see the figure) is conducted on two different samples
+prepared with homogeneous, isotropic materials. One of the materials is
+brittle, whereas the other is ductile.
+x
+450
+x
+Assuming that there is no stress concentration at loading points, the failure
+would initiate:
+along X-X in both materials
+(B)
+along x-x in brittle material and along y-y in ductile material
+(C)
+along y-y in brittle material and along x-x in ductile material
+(D)
+along y-y in both materials
+Aerospace Engineering (AE)
+Q.II
+For the state of stress as shown in the figure, what is the orientation of the
+plane with maximum shear stress with respect to the x-axis?
+20 MPa
+450
+(B)
+-450
+(C)
+22.50
+(D)
+-22.50
+Q.12
+Let VTAS be the true airspeed of an aircraft flying at a certain altitude
+where the density of air is p, and VEAS be the equivalent airspeed. If po is
+the density of air at sea-level, what is the ratio
+equal to?
+po
+(B)
+p
+(C)
+p
+(D)
+p
+Aerospace Engineering (AE)
+Q.13
+C
+— a variation for a certain aircraft is shown in the figure. Which one of
+the following statements is true for this aircraft?
+a
+The aircraft can trim at a positive a and it is stable.
+(B)
+The aircraft can trim at a positive a, but it is unstable.
+(C)
+The aircraft can trim at a negative a and it is stable.
+(D)
+The aircraft can trim at a negative a, but it is unstable.
+Aerospace Engineering (AE)
+Q.14 — Q.16 Multiple Select Question (MSQ), carry ONE mark each (no negative
+marks).
+Q.14
+Which of the following statement(s) is/are true across an oblique shock (in
+adiabatic conditions) over a wedge shown below?
+WEDGE
+Total pressure decreases
+(B)
+Mach number based on velocity tangential to the shock decreases
+(C)
+Total temperature remains constant
+(D)
+Mach number based on velocity tangential to the shock remains the same and
+that based on velocity nonnal to the shock decreases
+Q.15
+Which of the following statement(s) is/are true with regards to Kutta
+condition for flow past airfoils?
+It is utilized to detennine the circulation on an airfoil.
+(B)
+It is applicable only to airfoils with sharp trailing edge.
+(C)
+The trailing edge of an airfoil is a stagnation point.
+(D)
+The flow leaves the trailing edge smoothly.",,,,,1,,,,,,"[""D""]",,,,0,D,final,6,091ed25e53745887,pyps/question_papers/AE/AE2021.pdf,pyps/answer_keys/2021/AE_2021_key.pdf
+GA_2021_S3_Q01,GA,2021,AG,,3,1,MCQ,1,"Q.I
+The people
+were at the demonstration were from all sections
+of society.
+whose
+(B)
+which
+(C)
+who
+(D)
+whom
+Agricultural Engineering (AG)",,,,,1,,,,,,"[""C""]",,,,0,C,final,4,0bad5ee41766e8ee,pyps/question_papers/AG/AG2021.pdf,pyps/answer_keys/2021/AG_2021_key.pdf
+GA_2021_S3_Q02,GA,2021,AG,,3,2,MCQ,1,"Q.2
+A transparent square sheet shown above is folded along the dotted line.
+The folded sheet will look like
+(B)
+(C)
+(D)
+Agricultural Engineering (AG)",,,,,1,,,,,,"[""C""]",,,,0,C,final,4,7061b19e0413ce3f,pyps/question_papers/AG/AG2021.pdf,pyps/answer_keys/2021/AG_2021_key.pdf
+GA_2021_S3_Q03,GA,2021,AG,,3,3,MCQ,1,"Q.3
+For a regular polygon having 10 sides, the interior angle between the sides
+of the polygon, in degrees, is:
+396
+(B)
+324",,,,,1,,,,,,"[""D""]",,,,0,D,final,4,203527368740b020,pyps/question_papers/AG/AG2021.pdf,pyps/answer_keys/2021/AG_2021_key.pdf
+GA_2021_S3_Q04,GA,2021,AG,,3,4,MCQ,1,"(C)
+216
+(D)
+144
+Which one of the following numbers is exactly divisible by 1 113 +1 ?
+1139 _l
+(D)
+1152-1",,,,,1,,,,,,"[""D""]",,,,0,D,final,4,d6ec9e9339756991,pyps/question_papers/AG/AG2021.pdf,pyps/answer_keys/2021/AG_2021_key.pdf
+GA_2021_S3_Q05,GA,2021,AG,,3,5,MCQ,1,"Q.5
+Oasis is to sand as island is to
+Which one of the following options maintains a similar logical relation in
+the above sentence?
+Stone
+(B)
+Land
+(C)
+Water
+(D)
+Mountain
+Agricultural Engineering (AG)
+Q. 6 — Q. 10 Multiple Choice Question (MCQ), carry TWO marks each (for each wrong
+- 2/3).
+answer:",,,,,1,,,,,,"[""C""]",,,,0,C,final,4,b63d276c59f99770,pyps/question_papers/AG/AG2021.pdf,pyps/answer_keys/2021/AG_2021_key.pdf
+GA_2021_S3_Q06,GA,2021,AG,,3,6,MCQ,2,"Q.6
+The importance of sleep is often overlooked by students when they are
+preparing for exams. Research has consistently shown that sleep deprivation
+greatly reduces the ability to recall the material learnt. Hence, cutting down
+on sleep to study longer hours can be counterproductive.
+Which one of the following statements is the CORRECT inference from the
+above passage?
+Sleeping well alone is enough to prepare for an exam. Studying has lesser
+benefit.
+(B)
+Students are efficient and are not wrong in thinking that sleep is a waste of time.
+(C)
+If a student is extremely well prepared for an exam, he needs little or no sleep.
+(D)
+To do well in an exam, adequate sleep must be part of the preparation.",,,,,1,,,,,,"[""D""]",,,,0,D,final,4,6730ab06ba1bd9ce,pyps/question_papers/AG/AG2021.pdf,pyps/answer_keys/2021/AG_2021_key.pdf
+GA_2021_S3_Q07,GA,2021,AG,,3,7,MCQ,2,"Q.7
+In the figure shown above, each inside square is formed by joining the
+midpoints of the sides of the next larger square. The area of the smallest
+square (shaded) as shown, in cm2 is:
+12.50
+(B)
+6.25
+(C)
+3.125
+(D)
+1.5625
+Agricultural Engineering (AG)",,,,,1,,,,,,"[""C""]",,,,0,C,final,4,9f09862c721e5033,pyps/question_papers/AG/AG2021.pdf,pyps/answer_keys/2021/AG_2021_key.pdf
+GA_2021_S3_Q08,GA,2021,AG,,3,8,MCQ,2,"Q.8
+Let X be a continuous random variable denoting the temperature measured.
+The range of temperature is [O, 100] degree Celsius and let the probability
+density function of X beflx) = 0.01 for 0 SXS 100.
+The mean of X is
+2.5
+(B)
+5.0
+(C)
+25.0
+(D)
+50.0",,,,,1,,,,,,"[""D""]",,,,0,D,final,4,ebd07ff528e9d530,pyps/question_papers/AG/AG2021.pdf,pyps/answer_keys/2021/AG_2021_key.pdf
+GA_2021_S3_Q09,GA,2021,AG,,3,9,MCQ,2,"Q.9
+70
+60
+60
+LLL
+50
+40
+30
+20
+10
+Year 1
+Year 2
+Year 3
+7 Pass •Fail
+The number of students passing or failing in an exam for a particular subject
+are presented in the bar chart above. Students who pass the exam cannot
+appear for the exam again. Students who fail the exam in the first attempt
+must appear for the exam in the following year. Students always pass the
+exam in their second attempt.
+The number of students who took the exam for the first time in the year 2 and
+the year 3 respectively, are
+A)
+65 and 53
+(B)
+60 and 50
+(C)
+55 and 53
+(D)
+55 and 48
+Agricultural Engineering (AG)",,,,,1,,,,,,"[""D""]",,,,0,D,final,4,381b89008e24dc55,pyps/question_papers/AG/AG2021.pdf,pyps/answer_keys/2021/AG_2021_key.pdf
+GA_2021_S3_Q10,GA,2021,AG,,3,10,MCQ,2,"Q.10
+Seven cars P, Q, R, S, T, U and V are parked in a row not necessarily in that
+order. The cars T and U should be parked next to each other. The cars S and
+V also should be parked next to each other, whereas P and Q cannot be
+parked next to each other. Q and S must be parked next to each other. R is
+parked to the immediate right of V. T is parked to the left of U.
+Based on the above statements, the only INCORRECT option given below
+is:
+There are two cars parked in between Q and V.
+(B)
+Q and R are not parked together.
+(C)
+V is the only car parked in between S and R.
+(D)
+Car P is parked at the extreme end.
+Agricultural Engineering (AG)
+Aqricultural Enqineerinq (AGI
+Q.I — Q.IO Multiple Choice Question (MCQ), carry ONE marks each (for each wrong
+- 1/3).
+answer:
+Q.I
+Let the vector v = hi+bj+hk be a differentiable vector function of
+Cartesian coordinates x, y and Z. The curl of the vector v is given by curl v
+öV3
+öV'1
+öV2
+Ox
+(B)
+öV3
+öV2
+öV'3
+öV2
+Oz
+Ox
+Oz
+(C)
+öV3
+öV2
+öV1
+öV3
+öV2
+Qv
+(D)
+öV2
+öV3
+OVI
+Qv
+öz
+ax
+If x is an integer with x > 1, the solution of lim
+is
+Zero
+(B)
+0.5
+(C)
+1.0
+(D)
+Q.3
+In a tyre axis system as defined by Society of Automotive Engineers, the
+moment acting about z-axis is called
+aligning torque
+(B)
+over tuming torque
+(C)
+rolling resistance moment
+(D)
+lateral moment
+Agricultural Engineering (AG)
+Q.4
+Pitting is a process of
+of pulses with red earth
+(B)
+mixing of pulses with edible oil
+(C)
+scratching of pulses by emery roller during its milling
+(D)
+beating of oil seeds for oil extraction
+Q.5
+During ploughing with a tractor mounted mould board plough, the mast of
+three point hitch system would be
+inclined 5 to 200 with horizontal
+(B)
+nearly vertical
+(C)
+parallel to the direction of travel of the tractor
+(D)
+parallel to the rear axle of the tractor
+Q.6
+The hydrologic reservoir routing methods use
+Bemoulli 's equation only
+(B)
+hydrologic continuity equation only
+(C)
+Muskingum equation only
+(D)
+both the hydraulic momentum and hydrologic continuity equations
+While assessing the intensity of agricultural drought, a negative value of
+aridity index indicates that the area is classified as
+severely arid
+(B)
+moderately arid
+(C)
+mildly arid
+(D)
+non-arid
+Agricultural Engineering (AG)
+Q.8
+The approximate relationship between Sediment Delivery Ratio (SDR) and
+drainage area","shows that SDR varies
+directly with AC2
+inversely with A02","(C)
+dilectly with A
+(D)
+inversely with A
+Q.9
+One-dimensional generalized heat conduction equation representing
+temperature distribution in a sphere, based on thermal conductivity k,
+specific heat capacity G, density p, and energy generation E, can be written
+öT
+— rnk— +E=pC —J where the value of n is
+as —
+1
+(B)
+2",3,"4
+Q.10
+In butter, the fishy flavor defect is due to the decomposition of
+a-lactalbumin
+(B)
+ß-lactoglobulin
+(C)
+casem
+(D)
+lecithin
+Agricultural Engineering (AG)
+Q.II — Q.25 Numerical Answer Type (NAT), carry ONE mark each (no negative
+marks).
+Q.II
+In a field test of drip irrigation system having an application efficiency of
+90%, the minimum, maximum and average flow rates are found to be
+45 L•h-l, 65 L•h-l and 50 L•h-l, respectively. The manufacturer's coefficient
+of variation of the emitter is 0.07. If there is one emitter per plant, the drip
+irrigation efficiency in percent is
+[round off to 2 decimal places]
+Q.12
+3
+2
+1
+4
+5
+7
+8
+1
+Trace of the matrix
+is
+[in integer]
+2
+4
+6
+7
+9
+6
+4
+2
+Q.13
+The probabilities of A and B are given by P(A) = 0.35 and P(B) = 0.25,
+respectively. If A and B are mutually exclusive so that P(AU B) = P(A) +
+P(B), then the value of P(A/AUB) is
+. [round off to 3 decimal
+places]
+Q.14
+Stoichiometric air-fuel ratio of an SI engine is 14.7:1. If equivalence ratio (X)
+is 0.92, the actual air-fuel ratio maintained during the engine operation is
+. [round off to 2 decimal places]
+Q.15
+While harvesting paddy with a self-propelled vertical conveyor reaper with
+a cutter bar of width 60 cm, the power required for cutting and propelling
+are measured to be 300 W and 350 W, respectively. If the power required
+for conveying the cut crop is 50% of the power required for cutting, the
+power required by the header unit of the vertical conveyor reaper in W will
+be
+. [answer in integer]
+Q.16
+A gear pump has a displacement of 120 cm3 rev-l and it runs at 1500 rpm
+against a system pressure of 18 MPa. If the torque efficiency of the pump is
+90%, actual torque required to run the pump in is
+. [round off
+to 2 decimal places]
+(Take = 3.14)
+Agricultural Engineering (AG)
+Q.17
+Useful soil reaction forces acting on a tractor drawn mould board plough
+during operation are 2.0 kN, 0.9 kN and 0.6 kN along longitudinal,
+transverse and vertical directions, respectively. The soil-metal friction angle
+is 250. Neglecting the effects of weight of the implement and the vertical soil
+reaction, the estimated draft in N is
+. [round off to one decimal place]
+Q.18
+Cohesionless soil is naturally deposited and makes a slope of infinite extent
+having slope angle of 250. If the effective angle of internal friction of this soil
+is 300, the factor of safety of slope is
+. [round off to 2 decimal places]
+Q.19
+A pump, discharging water at a rate of 80 L•s-l, is used to irrigate 2 ha of
+land in 10 h. On irrigation, moisture content of the soil (on weight basis) in
+the root zone depth of 50 cm is increased from 18% to 30%. If bulk density
+of the soil is 1500 kg•m-3, water application efficiency in per cent is
+[round off to 2 decimal places]
+Q.20
+Pumping test is carried out at a constant discharge of 5400 L•min-l for 24 h
+in a main well of 30 cm diameter penetrated 25 m below the static water
+table. The water level in observation wells located at 30 m and 90 m away
+from the main well are lowered by 1.11 m and 0.53 m, respectively.
+Considering steady state flow condition, drawdown estimated in the main
+well in m is
+[round off to 2 decimal places] (Take = 3.14)
+Agricultural Engineering (AG)
+Q • 21
+The observed concentrations of magnesium (Mg2+), sodium (Na+), and
+bicarbonate (HCOO in saturated extract of a soil sample taken from the
+root zone are 5.68 meq•L-l, 9.90 meq•L-l, and 11.20 meq•L-l, respectively. If
+the concentration ratio of HC03¯ /Ca2+ is 2.8, the sodium adsorption ratio is
+. [round off to 2 decimal places]
+Q.22
+Fresh potatoes of mass 1000 kg are dried from 14% to 93% total solids. If
+7% of original potatoes is lost in peeling, the product yield from fresh
+potatoes in percent is
+. [answer in integer]
+Q.23
+In an ordinary chimney, the draught is 12 mm of water column. Assuming
+density of water to be 1000 kg•m-3, the pressure difference between the
+outside air and gas at the base of the chimney in Pa is
+[round off
+to one decimal place]
+Q.24
+A ball mill of 200 cm diameter grinds solid materials while operating with
+IO cm size balls. If the same ball mill is used for wet grinding, charged with
+20 cm diameter balls, the change in the operating speed in rpm is
+[round off to 2 decimal places] (Take It = 3.14 and g = 9.81 m•s-2)
+Q.25
+Rushton turbine having an impeller diameter of 20 cm and operating at a
+stirrer speed of 200 rpm is used in a mixing tank. If the tank receives air at
+a volumetric flow rate of 0.2 m3•min-l, the non-dimensional Froude Number,
+NFr is
+. [round off to 2 decimal places]",1,,,,,,"[""A""]",,,,0,A,final,4,6d88331315807393,pyps/question_papers/AG/AG2021.pdf,pyps/answer_keys/2021/AG_2021_key.pdf
+GA_2021_S1_Q01,GA,2021,CE,S1,1,1,MCQ,1,"Q.I
+Getting to the top is
+than staying on top.
+more easy
+(B)
+much easy
+(C)
+easiest
+(D)
+easier
+Civil Engineering (CE, set-I)",,,,,1,,,,,,"[""D""]",,,,0,D,final,3,b04447166e718a31,pyps/question_papers/CE/2021_CE1.pdf,pyps/answer_keys/2021/CE_2021_key.pdf
+GA_2021_S1_Q02,GA,2021,CE,S1,1,2,MCQ,1,"Q.2
+TRIANGLE
+x
+The mirror image of the above text about the X-axis is
+LKIVV19rE
+LYIvuere
+(B)
+LUIVNere
+(C)
+LUIvmer3",,,,,1,,,,,,"[""B""]",,,,0,B,final,3,f1ad78cdda0f57e5,pyps/question_papers/CE/2021_CE1.pdf,pyps/answer_keys/2021/CE_2021_key.pdf
+GA_2021_S1_Q03,GA,2021,CE,S1,1,3,MCQ,1,"Q.3
+In a company, 35% of the employees drink coffee, 40% of the employees
+drink tea and 10% of the employees drink both tea and coffee. What % of
+employees drink neither tea nor coffee?
+15",,,,,1,,,,,,"[""C""]",,,,0,C,final,3,3c0692af112c806b,pyps/question_papers/CE/2021_CE1.pdf,pyps/answer_keys/2021/CE_2021_key.pdf
+GA_2021_S1_Q04,GA,2021,CE,S1,1,4,MCQ,1,"(B)
+25
+(C)
+35
+(D)
+40
+Civil Engineering (CE, set-I)",,,,,1,,,,,,"[""B""]",,,,0,B,final,3,bca5d3452a8455c5,pyps/question_papers/CE/2021_CE1.pdf,pyps/answer_keys/2021/CE_2021_key.pdf
+GA_2021_S1_Q05,GA,2021,CE,S1,1,5,MCQ,1,"O and @ are two operators on numbers p and q such that
+2
+and p @ q
+q
+Ifx0y
+2 @ 2, then x =
+2
+(B)
+y
+(C)
+2
+(D)
+Four persons P, Q, R and S are to be seated in a row, all facing the same
+direction, but not necessarily in the same order. P and R cannot sit adjacent
+to each other. S should be seated to the right of Q. The number of distinct
+seating arrangements possible is:
+2
+(B)
+4
+(C)
+6
+(D)
+8
+Civil Engineering (CE, set-I)
+Q. 6 — Q. 10 Multiple Choice Question (MCQ), carry TWO marks each (for each wrong
+- 2/3).
+answer:",,,,,1,,,,,,"[""C""]",,,,0,C,final,3,1340bc6948b7c695,pyps/question_papers/CE/2021_CE1.pdf,pyps/answer_keys/2021/CE_2021_key.pdf
+GA_2021_S1_Q06,GA,2021,CE,S1,1,6,MCQ,2,"Q.6
+Statement: Either P marries Q or X marries Y
+Among the options below, the logical NEGATION of the above statement is:
+P does not many Q and X marries Y.
+(B)
+Neither P manies Q nor X man-ies Y.
+(C)
+X does not many Y and P man•ies Q.
+(D)
+P man-ies Q and X man-ies Y.",,,,,1,,,,,,"[""B""]",,,,0,B,final,3,41071e5b2749307d,pyps/question_papers/CE/2021_CE1.pdf,pyps/answer_keys/2021/CE_2021_key.pdf
+GA_2021_S1_Q07,GA,2021,CE,S1,1,7,MCQ,2,"Q.7
+Consider two rectangular sheets, Sheet M and Sheet N of dimensions
+6 cm x 4 cm each.
+Folding operation 1: The sheet is folded into half by joining the short edges of
+the current shape.
+Folding operation 2: The sheet is folded into half by joining the long edges of
+the current shape.
+Folding operation 1 is carried out on Sheet M three times.
+Folding operation 2 is carried out on Sheet N three times.
+The ratio of perimeters of the final folded shape of Sheet N to the final folded
+shape of Sheet M is
+13: 7
+(B)
+(C)
+(D)
+5:13
+Civil Engineering (CE, set-I)",,,,,1,,,,,,"[""A""]",,,,0,A,final,3,9374a2131f18f46f,pyps/question_papers/CE/2021_CE1.pdf,pyps/answer_keys/2021/CE_2021_key.pdf
+GA_2021_S1_Q08,GA,2021,CE,S1,1,8,MCQ,2,"Q.8
+O
+s
+Five line segments of equal lengths, PR, PS, QS, QT and RT are used to
+form a star as shown in the figure above.
+The value of 0, in degrees, is
+36
+(B)
+45
+(C)
+72
+(D)
+108",,,,,1,,,,,,"[""A""]",,,,0,A,final,3,ef13b972705f36c1,pyps/question_papers/CE/2021_CE1.pdf,pyps/answer_keys/2021/CE_2021_key.pdf
+GA_2021_S1_Q09,GA,2021,CE,S1,1,9,MCQ,2,"Q.9
+A function, A, is defined by
+if p 2 q,
+if p < q.
+The value of the expression
+is:
+—1
+(B)
+0
+(C)
+16
+3
+(D)
+16
+Civil Engineering (CE, set-I)",,,,,1,,,,,,"[""B""]",,,,0,B,final,3,4533225aec460fda,pyps/question_papers/CE/2021_CE1.pdf,pyps/answer_keys/2021/CE_2021_key.pdf
+GA_2021_S1_Q10,GA,2021,CE,S1,1,10,MCQ,2,"Q.10
+Humans have the ability to construct worlds entirely in their minds, which
+don't exist in the physical world. So far as we know, no other species
+possesses this ability. This skill is so important that we have different words
+to refer to its different flavors, such as imagination, invention and
+innovation.
+Based on the above passage, which one of the following is TRUE?
+No species possess the ability to construct worlds in their minds.
+(B)
+The tenns imagination, invention and innovation refer to unrelated skills.
+(C)
+We do not know of any species other than humans who possess the ability to
+construct mental worlds.
+(D)
+Imagination, invention and imovation are unrelated to the ability to construct
+mental worlds.",,,,,1,,,,,,"[""C""]",,,,0,C,final,3,681674db526a962f,pyps/question_papers/CE/2021_CE1.pdf,pyps/answer_keys/2021/CE_2021_key.pdf
+GA_2021_S5_Q01,GA,2021,CS,S1,5,1,MCQ,1,"- 1/3).
+answer:
+The ratio of boys to girls in a class is 7 to 3.
+Among the options below, an acceptable value for the total number of students
+in the class is:",21,37,50,"73
+Computer Science and Information Technology (CS, Set-I)",1,,,,,,"[""C""]",,,,0,C,final,5,4cdca557f8bd942b,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+GA_2021_S5_Q02,GA,2021,CS,S1,5,2,MCQ,1,"A polygon is convex if, for every pair of points, P and Q belonging to the polygon,
+Q.2
+the line segment PQ lies completely inside or on the polygon.
+Which one of the following is NOT a convex polygon?
+(B)
+(C)
+(D)
+Computer Science and Information Technology (CS, Set-I)",,,,,1,,,,,,"[""A""]",,,,0,A,final,5,aefd48d265a69cf1,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+GA_2021_S5_Q03,GA,2021,CS,S1,5,3,MCQ,1,"Q.3
+Consider the following sentences:
+(i) Everybody in the class is prepared for the exam.
+(ii) Babu invited Danish to his home because he enjoys playing chess.
+1%ich of the following is the CORRECT observation about the above two
+sentences?
+(i) is grammatically correct and (ii) is unambiguous
+(B)
+(i) is grammatically incorrect and (ii) is unambiguous
+(C)
+(i) is grammatically correct and (ii) is ambiguous
+(D)
+(i) is grammatically incorrect and (ii) is ambiguous
+Computer Science and Information Technology (CS, Set-I)",,,,,1,,,,,,"[""C""]",,,,0,C,final,5,c1a15e1a9612cb31,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+GA_2021_S5_Q04,GA,2021,CS,S1,5,4,MCQ,1,"A circular sheet of paper is folded along the lines in the directions shown. The
+paper, after being punched in the final folded state as shown and unfolded in the
+reverse order of folding, will look like
+(B)
+ZOG
+(C)
+(D)
+Computer Science and Information Technology (CS, Set-I)",,,,,1,,,,,,"[""A""]",,,,0,A,final,5,b2d0bfe5aeaf71f2,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+GA_2021_S5_Q05,GA,2021,CS,S1,5,5,MCQ,1,"Q.5
+is to surgery as writer is to
+Which one of the following options maintains a similar logical relation in the
+above sentence?","Plan, outline","Hospital, library'","Doctor, book","Medicine, grammar
+Computer Science and Information Technology (CS, Set-I)
+Q. 6 — Q. IO Multiple Choice Question (MCQ), carry TWO marks each (for each wrong
+answer: — 2/3).",1,,,,,,"[""C""]",,,,0,C,final,5,8c9df770dd8df796,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+GA_2021_S5_Q06,GA,2021,CS,S1,5,6,MCQ,2,"Q.6
+We have 2 rectangular sheets ofpaper, M and N, of dimensions 6 cm x I cm each.
+Sheet M is rolled to fonn an open cylinder by bringing the short edges of the sheet
+together. Sheet N is cut into equal square patches and assembled to form the
+largest possible closed cube. Assuming the ends of the cylinder are closed, the
+ratio of the volume of the cylinder to that of the cube is
+2
+(D) 37T
+Computer Science and Information Technology (CS, Set-I)",,,,,1,,,,,,"[""C""]",,,,0,C,final,5,18ea2ac28b215a1b,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+GA_2021_S5_Q07,GA,2021,CS,S1,5,7,MCQ,2,"Q.7
+Items
+Cost
+Profit 0/0
+Marked Price
+(O
+G)
+5,400
+5,860
+25
+10,000
+Details of prices of two items P and Q are presented in the above table. The ratio
+of cost of item P to cost of item Q is 3:4. Discount is calculated as the difference
+between the marked price and the selling price. The profit percentage is
+calculated as the ratio of the difference between selling price and cost, to the cost
+Selling price—Cost
+(Profit % =
+x 100).
+Cost
+The discount on item Q, as a percentage of its marked price, is
+25
+(B)
+12.5
+(C)
+10
+Computer Science and Information Technology (CS, Set-I)",,,,,1,,,,,,"[""C""]",,,,0,C,final,5,6d1fb9c6790ed38a,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+GA_2021_S5_Q08,GA,2021,CS,S1,5,8,MCQ,2,"Q.8
+There are five bags each containing identical sets of ten distinct chocolates. One
+chocolate is picked from each bag.
+The probability that at least two chocolates are identical is",0.3024,0.4235,0.6976,"0.8125
+Computer Science and Information Technology (CS, Set-I)",1,,,,,,"[""C""]",,,,0,C,final,5,8c55474054a62403,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+GA_2021_S5_Q09,GA,2021,CS,S1,5,9,MCQ,2,"Given below are two statements I and 2, and two conclusions I and 11.
+Q.9
+Statement 1 : All bacteria are microorganlsms.
+Statement 2: All pathogens are microorganisms.
+Conclusion I: Some pathogens are bacteria.
+Conclusion 11: All pathogens are not bacteria.
+Based on the above statements and conclusions, which one of the following
+options is logically CORRECT?
+Only conclusion I is correct
+(B)
+Only conclusion 11 is correct
+(C)
+Either conclusion I or 11 is conect.
+(D)
+Neither conclusion I nor 11 is correct.
+Computer Science and Information Technology (CS, Set-I)",,,,,1,,,,,,"[""C"", ""D""]",,,,0,C OR D,final,5,4b5bb15d15b8e8f4,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+GA_2021_S5_Q10,GA,2021,CS,S1,5,10,MCQ,2,"Some people suggest anti-obesity measures (AOM) such as displaying calorie
+Q.10
+information in restaurant menus. Such measures sidestep addressing the core
+problems that cause obesity: povelty and income inequality.
+Wllich one of the following statements summarizes the passage?",The proposed AOM addresses the core problems that cause obesity.,"If obesity reduces, povelty will naturally reduce, since obesity causes poverty.",AOM are addressing the core problems and are likely to succeed.,AOM are addressing the problem superficially.,1,,,,,,"[""D""]",,,,0,D,final,5,a11b8d27d4f7b2c3,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+GA_2021_S6_Q01,GA,2021,CS,S2,6,1,MCQ,1,"- 1/3).
+answer:
+Gauri said that she can play the keyboard
+her sister-",as well as,as better as,as nicest as,"as worse as
+Computer Science and Information Technology (CS, Set-2)",1,,,,,,"[""A""]",,,,0,A,final,3,d919c1300430812f,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+GA_2021_S6_Q02,GA,2021,CS,S2,6,2,MCQ,1,"Q.2
+A transparent square sheet shown above is folded along the dotted line. The folded
+sheet will look like
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,"[""B""]",,,,0,B,final,3,e7051c6ab5da5c47,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+GA_2021_S6_Q03,GA,2021,CS,S2,6,3,MCQ,1,"Q.3
+If 0 is the angle, in degrees, between the longest diagonal of the cube and any
+one of the edges of the cube, then, cos
+2
+2",,,,,1,,,,,,"[""B""]",,,,0,B,final,3,cf7c731aefcc7e68,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+GA_2021_S6_Q04,GA,2021,CS,S2,6,4,MCQ,1,"21)2 (x
+If x--
+= x+ 2 , then the value of x is:
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,"[""B""]",,,,0,B,final,3,9916b5a6348a8a57,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+GA_2021_S6_Q05,GA,2021,CS,S2,6,5,MCQ,1,"Q.5
+Pen : Wlite :: Knife :
+WIIich one of the following options maintains a similar logical relation in the
+above?",Vegetables,Sharp,Cut,"Blunt
+Computer Science and Information Technology (CS, Set-2)
+Q. 6 — Q. 10 Multiple Choice Question (MCQ), carry TWO marks each (for each wrong
+answer: — 2/3).",1,,,,,,"[""C""]",,,,0,C,final,3,7b18f1f00790f652,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+GA_2021_S6_Q06,GA,2021,CS,S2,6,6,MCQ,2,"Q.6
+Listening to music during exercise improves exercise performance and reduces
+discomfort. Scientists researched whether listening to music while studying can
+help students leam better and the results were inconclusive. Students who needed
+extemal stimulation for studying fared worse while students who did not need
+any extemal stimulation benefited from music.
+illiich one of the following statements is the CORRECT inference of the above
+passage?","Listening to music has no effect on leaming and a positive effect on physical
+exercise.","Listening to music has a clear positive effect both on physical exercise and on
+leaming.","Listening to music has a clear positive effect on physical exercise. Music has a
+positive effect on leaming only in some students.","Listening to music has a clear positive effect on leamingin all students. Music
+has a positive effect only in some students who exercise.
+Computer Science and Information Technology (CS, Set-2)",1,,,,,,"[""C""]",,,,0,C,final,3,29e3d16a2b0c63fa,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+GA_2021_S6_Q07,GA,2021,CS,S2,6,7,MCQ,2,"Q.7
+A jigsaw puzzle has 2 pieces. One of the pieces is shown above. wnlich one of
+the given options for the missing piece when assembled will fonn a rectangle?
+The piece can be moved, rotated or flipped to assemble with the above piece.
+(B)
+(C)
+(D)
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,"[""A""]",,,,0,A,final,3,b074adbf4b83ddfb,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+GA_2021_S6_Q08,GA,2021,CS,S2,6,8,MCQ,2,"Q.8
+The number of students in three classes is in the ratio 3:13:6. If 18 students are
+added to each class, the ratio changes to 15:35:21.
+The total number of students in all the three classes in the beginning was:
+22
+(B) 66
+(C) 88
+(D) 110
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,"[""C""]",,,,0,C,final,3,c431ebfccd917f44,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+GA_2021_S6_Q09,GA,2021,CS,S2,6,9,MCQ,2,"350
+300
+300
+250
+200
+150
+100
+50
+Year 1
+Year 2
+Year 3
+e Number of units •Net Profit C)
+The number of units of a product sold in three different years and the respective
+net profits are presented in the figure above. The cost/unit in Year 3 was l, which
+was half the cost/unit in Year 2. The cost/unit in Year 3 was one-third of the
+cost/unit in Year l. Taxes were paid on the selling price at 10%, 13% and 15%
+respectively for the three years. Net profit is calculated as the difference between
+the selling price and the sum of cost and taxes paid in that year.
+The ratio of the selling price in Year 2 to the selling price in Year 3 is
+(B)
+(C) 34
+(D)
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,"[""A""]",,,,0,A,final,3,dcb1d870772a2de8,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+GA_2021_S6_Q10,GA,2021,CS,S2,6,10,MCQ,2,"Q.10
+Six students P, Q, R, S, T and U, with distinct heights, compare their heights
+and make the following observations.
+Obselvation I: S is taller than R.
+Observation 11: Q is the sh01test of all.
+Observation Ill: U is taller than only one student.
+Observation IV: T is taller than S but is not the tallest.
+The number of students that are taller than R is the same as the number of
+students shorter than",,,,,1,,,,,,"[""C""]",,,,0,C,final,3,0b4142f3bd6b1f5d,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+GA_2021_S4_Q01,GA,2021,EC,,4,1,MCQ,1,"Q.I
+The current population of a city is 11,02,500. If it has been increasing at the
+rate of 5% per annum, what was its population 2 years ago?
+(B)
+(C)
+(D)",,,,,1,,,,,,"[""C""]",,,,0,C,final,5,1708ddc213ef0255,pyps/question_papers/EC/EC2021.pdf,pyps/answer_keys/2021/EC_2021_key.pdf
+GA_2021_S4_Q02,GA,2021,EC,,4,2,MCQ,1,"Q.2
+p and q are positive integers and — + — — 3,
+2
+p
+then, —
+q
+P
+3
+7
+(C)
+9
+(D)
+11
+Electronics and Communication Engineering (EC)",,,,,1,,,,,,"[""B""]",,,,0,B,final,5,8bf8c102d4d31edf,pyps/question_papers/EC/EC2021.pdf,pyps/answer_keys/2021/EC_2021_key.pdf
+GA_2021_S4_Q03,GA,2021,EC,,4,3,MCQ,1,"Q.3
+The least number of squares that must be added so that the line P-Q
+becomes the line of symmetry is
+4",,,,,1,,,,,,"[""C""]",,,,0,C,final,5,ceced6ea82cb9f5a,pyps/question_papers/EC/EC2021.pdf,pyps/answer_keys/2021/EC_2021_key.pdf
+GA_2021_S4_Q04,GA,2021,EC,,4,4,MCQ,1,"(B)
+3
+(C)
+6
+7
+Nostalgia is to anticipation as
+is to
+Which one of the following options maintains a similar logical relation in the
+above sentence?
+Present, past
+(B)
+Future, past
+(C)
+Past, future
+(D)
+Future, present
+Electronics and Communication Engineering (EC)",,,,,1,,,,,,"[""C""]",,,,0,C,final,5,d150ff6ec37eada1,pyps/question_papers/EC/EC2021.pdf,pyps/answer_keys/2021/EC_2021_key.pdf
+GA_2021_S4_Q05,GA,2021,EC,,4,5,MCQ,1,"Q.5
+Consider the following sentences:
+I woke up from sleep.
+(ii) I woked up from sleep.
+(iii) I was woken up from sleep.
+(iv) I was wokened up from sleep.
+Which of the above sentences are grammatically CORRECT?
+(i) and (ii)
+(B)
+(i) and (iii)
+(C)
+(ii) and (iii)
+(D)
+(i) and (iv)
+Electronics and Communication Engineering (EC)
+Q. 6 — Q. 10 Multiple Choice Question (MCQ), carry TWO marks each (for each wrong
+- 2/3).
+answer:",,,,,1,,,,,,"[""B""]",,,,0,B,final,5,6ac6d2b8ed65b49d,pyps/question_papers/EC/EC2021.pdf,pyps/answer_keys/2021/EC_2021_key.pdf
+GA_2021_S4_Q06,GA,2021,EC,,4,6,MCQ,2,"Q.6
+Given below are two statements and two conclusions.
+Statement I: All purple are green.
+Statement 2: All black are green.
+Conclusion I: Some black are purple.
+Conclusion 11: No black is purple.
+Based on the above statements and conclusions, which one of the following
+options is logically CORRECT?
+Only conclusion I is conect.",,,,,1,,,,,,"[""C""]",,,,0,C,final,5,117776234f55ebc7,pyps/question_papers/EC/EC2021.pdf,pyps/answer_keys/2021/EC_2021_key.pdf
+GA_2021_S4_Q07,GA,2021,EC,,4,7,MCQ,2,"(B)
+Only conclusion 11 is correct.
+(C)
+Either conclusion I or 11 is correct.
+(D)
+Both conclusion I and 11 are con•ect.
+Electronics and Communication Engineering (EC)
+Computers are ubiquitous. They are used to improve efficiency in almost all
+fields from agriculture to space exploration. Artificial intelligence (AI) is
+currently a hot topic. AI enables computers to learn, given enough training
+data. For humans, sitting in front of a computer for long hours can lead to
+health issues.
+Which of the following can be deduced from the above passage?
+(i) Nowadays, computers are present in almost all places.
+(ii) Computers cannot be used for solving problems in engineering.
+(iii) For humans, there are both positive and negative effects of using
+computers.
+(iv) Artificial intelligence can be done without data.
+(ii) and (iii)
+(B)
+(ii) and (iv)
+(C)
+(i), (iii) and (iv)
+(D)
+(i) and (iii)",,,,,1,,,,,,"[""D""]",,,,0,D,final,5,db1f60d23b4e9200,pyps/question_papers/EC/EC2021.pdf,pyps/answer_keys/2021/EC_2021_key.pdf
+GA_2021_S4_Q08,GA,2021,EC,,4,8,MCQ,2,"Q.8
+Consider a square sheet of side I unit. In the first step, it is cut along the
+main diagonal to get two triangles. In the next step, one of the cut triangles
+is revolved about its short edge to form a solid cone. The volume of the
+resulting cone, in cubic units, is
+3
+(B)
+27T
+3
+37T
+(C)
+(D)
+Electronics and Communication Engineering (EC)",,,,,1,,,,,,"[""A""]",,,,0,A,final,5,f9bbd5e1e5ef8448,pyps/question_papers/EC/EC2021.pdf,pyps/answer_keys/2021/EC_2021_key.pdf
+GA_2021_S4_Q09,GA,2021,EC,,4,9,MCQ,2,"Q.9
+Sunday
+Saturday
+60
+Friday
+55
+Thursday
+60
+Wednesday
+Tuesday
+Monday
+o
+10
+20
+30
+40
+50
+60
+70
+80
+The number of minutes spent by two students, X and Y, exercising every day
+in a given week are shown in the bar chart above.
+The number of days in the given week in which one of the students spent a
+minimum of 10% more than the other student, on a given day, is
+4
+(B)
+5
+(C)
+6
+7
+Electronics and Communication Engineering (EC)",,,,,1,,,,,,"[""C""]",,,,0,C,final,5,b0de0acf9ea62aad,pyps/question_papers/EC/EC2021.pdf,pyps/answer_keys/2021/EC_2021_key.pdf
+GA_2021_S4_Q10,GA,2021,EC,,4,10,MCQ,2,"Q.10
+Corners are cut from an equilateral triangle to produce a regular convex
+hexagon as shown in the figure above.
+The ratio of the area of the regular convex hexagon to the area of the original
+equilateral triangle is
+(B)
+(C)
+4:5
+(D)",,,,,1,,,,,,"[""A""]",,,,0,A,final,5,f03f4cd52d1fd32a,pyps/question_papers/EC/EC2021.pdf,pyps/answer_keys/2021/EC_2021_key.pdf
+GA_2021_S7_Q01,GA,2021,ME,S1,7,1,MCQ,1,"Q.I
+Consider the following sentences:
+(i) After his surgery, Raja hardly could walk.
+(ii) After his surgery, Raja could barely walk.
+(iii) After his surgery, Raja barely could walk.
+(iv) After his surgery, Raja could hardly walk.
+Which of the above sentences are grammatically CORRECT?",(i) and (ii),(i) and (iii),(iii) and (iv),(ii) and (iv),1,,,,,,"[""D""]",,,,0,D,final,2,8418e342b9ac897d,pyps/question_papers/ME/ME2021_1.pdf,pyps/answer_keys/2021/ME_2021_key.pdf
+GA_2021_S7_Q02,GA,2021,ME,S1,7,2,MCQ,1,"Q.2
+Ms. X came out of a building through its front door to find her shadow due
+to the morning sun falling to her right side with the building to her back.
+From this, it can be inferred that building is facing",N01th,East,West,"South
+Mechanical Engineering (ME, Set-I)",1,,,,,,"[""D""]",,,,0,D,final,2,7cfad7b277f13756,pyps/question_papers/ME/ME2021_1.pdf,pyps/answer_keys/2021/ME_2021_key.pdf
+GA_2021_S7_Q03,GA,2021,ME,S1,7,3,MCQ,1,"Q.3
+o
+In the above figure, O is the center of the circle and, M and N lie on the
+circle.
+The area of the right triangle MON is 50 cm2.
+What is the area of the circle in cm2 ?
+(A) 27t
+(B) 507t
+(C) 757t",,,,,1,,,,,,"[""D""]",,,,0,D,final,2,44147606c8e9944c,pyps/question_papers/ME/ME2021_1.pdf,pyps/answer_keys/2021/ME_2021_key.pdf
+GA_2021_S7_Q04,GA,2021,ME,S1,7,4,MCQ,1,"Q.4
+""O "" means "",
+t'@""means ""+
+If
+"" A "" means ""+
+""V "" means ""x
+then, the value of the expression
+(B) -0.5
+Mechanical Engineering (ME, Set-I)",,,,,1,,,,,,"[""D""]",,,,0,D,final,2,f724bfdce61f664c,pyps/question_papers/ME/ME2021_1.pdf,pyps/answer_keys/2021/ME_2021_key.pdf
+GA_2021_S7_Q05,GA,2021,ME,S1,7,5,MCQ,1,"""The increased consumption of leafy vegetables in the recent months is a
+clear indication that the people in the state have begun to lead a healthy
+lifestyle""
+Which of the following can be logically inferred from the information
+presented in the above statement?",The people in the state did not consume leafy vegetables earlier.,"Consumption of leafy vegetables may not be the only indicator of healthy
+lifestyle.",Leading a healthy lifestyle is related to a diet with leafy vegetables.,"The people in the state have increased awareness of health hazards causing by
+consumption of junk foods.
+Mechanical Engineering (ME, Set-I)
+Q. 6 — Q. 10 Multiple Choice Question (MCQ), carry TWO marks each (for each wrong
+answer: — 2/3).",1,,,,,,"[""C""]",,,,0,C,final,2,b7d1c5ba8510129c,pyps/question_papers/ME/ME2021_1.pdf,pyps/answer_keys/2021/ME_2021_key.pdf
+GA_2021_S7_Q06,GA,2021,ME,S1,7,6,MCQ,2,"Q.6
+Oxpeckers and rhinos manifest a symbiotic relationship in the wild. The
+oxpeckers warn the rhinos about approaching poachers, thus possibly
+saving the lives of the rhinos. Oxpeckers also feed on the parasitic ticks
+found on rhinos.
+In the symbiotic relationship described above, the primary benefits for
+oxpeckers and rhinos respectively are,","Oxpeckers get a food source, rhinos have no benefit.",Oxpeckers save their habitat from poachers while the rhinos have no benefit.,"Oxpeckers get a food source, rhinos may be saved from the poachers.","Oxpeckers save the lives of poachers, rhinos save their own lives.
+Mechanical Engineering OIE, Set-I)",1,,,,,,"[""C""]",,,,0,C,final,2,7a2dc8bf6d849bcb,pyps/question_papers/ME/ME2021_1.pdf,pyps/answer_keys/2021/ME_2021_key.pdf
+GA_2021_S7_Q07,GA,2021,ME,S1,7,7,MCQ,2,"Q.7
+A jigsaw puzzle has 2 pieces. One of the pieces is shown above. Which one of
+the given options for the missing piece when assembled will form a
+rectangle? The piece can be moved, rotated or flipped to assemble with the
+above piece.
+(B)
+(C)
+(D)
+Mechanical Engineering OIE, Set-I)",,,,,1,,,,,,"[""A""]",,,,0,A,final,2,15162d30e4a5b6cf,pyps/question_papers/ME/ME2021_1.pdf,pyps/answer_keys/2021/ME_2021_key.pdf
+GA_2021_S7_Q08,GA,2021,ME,S1,7,8,MCQ,2,"Q.8
+The number of hens, ducks and goats in farm P are 65, 91 and 169,
+respectively. The total number of hens, ducks and goats in a nearby farm Q
+is 416. The ratio of hens:ducks:goats in farm Q is 5:14:13. All the hens, ducks
+and goats are sent from farm Q to farm P.
+The new ratio of hens:ducks:goats in farm P is
+(B)
+(C)
+10:21
+(D)",,,,,1,,,,,,"[""C""]",,,,0,C,final,2,91a065b82b677099,pyps/question_papers/ME/ME2021_1.pdf,pyps/answer_keys/2021/ME_2021_key.pdf
+GA_2021_S7_Q09,GA,2021,ME,S1,7,9,MCQ,2,"Q.9
+Company
+Ratio
+15%
+20%
+8%
+CA
+32%
+The distribution of employees at the rank of executives, across different
+companies CI, C2, C6 is presented in the chart given above. The ratio of
+executives with a management degree to those without a management degree
+in each of these companies is provided in the table above. The total number
+of executives across all companies is 10,000.
+The total number of management degree holders among the executives in
+companies C2 and C5 together is
+A)
+225
+(B) 600
+(C) 1900
+(D) 2500
+Mechanical Engineering OIE, Set-I)",,,,,1,,,,,,"[""C""]",,,,0,C,final,2,fb07d74d92d6cb08,pyps/question_papers/ME/ME2021_1.pdf,pyps/answer_keys/2021/ME_2021_key.pdf
+GA_2021_S7_Q10,GA,2021,ME,S1,7,10,MCQ,2,"Q. 10
+Five persons P, Q, R, S and T are sitting in a row not necessarily in the same
+order. Q and R are separated by one person, and S should not be seated
+adjacent to Q.
+The number of distinct seating arrangements possible is:
+(C) 10
+(D) 16",,,,,1,,,,,,"[""D""]",,,,0,D,final,2,c524832e42e366fb,pyps/question_papers/ME/ME2021_1.pdf,pyps/answer_keys/2021/ME_2021_key.pdf
+GA_2021_S8_Q01,GA,2021,ME,S2,8,1,MCQ,1,"Q.I
+Five persons P, Q, R, S and T are to be seated in a row, all facing the same
+direction, but not necessarily in the same order. P and T cannot be seated at
+either end of the row. P should not be seated adjacent to S. R is to be seated
+at the second position from the left end of the row. The number of distinct
+seating arrangements possible is:",,,,,1,,,,,,"[""B""]",,,,0,B,final,2,82e15143cb1a3eb1,pyps/question_papers/ME/ME2021_2.pdf,pyps/answer_keys/2021/ME_2021_key.pdf
+GA_2021_S8_Q02,GA,2021,ME,S2,8,2,MCQ,1,"Consider the following sentences:
+(i)
+The number of candidates who appear for the GATE
+examination is staggering.
+(ii)
+A number of candidates from my class are appearing for the
+GATE examination.
+(iii)
+The number of candidates who appear for the GATE
+examination are staggering.
+(iv)
+A number of candidates from my class is appearing for the GATE
+examination.
+Which of the above sentences are grammatically CORRECT?
+(i) and (ii)
+(B)
+(i) and (iii)
+(C)
+(ii) and (iii)
+(D)
+(ii) and (iv)
+Mechanical Engineering (NIE, Set-2)",,,,,1,,,,,,"[""A""]",,,,0,A,final,2,90fb34990d7d5410,pyps/question_papers/ME/ME2021_2.pdf,pyps/answer_keys/2021/ME_2021_key.pdf
+GA_2021_S8_Q03,GA,2021,ME,S2,8,3,MCQ,1,"Q.3
+A digital watch X beeps every 30 seconds while watch Y beeps every 32
+seconds. They beeped together at IO AM.
+The immediate next time that they will beep together is
+10.08 AM
+(B)
+10.42 AM
+(C)
+11.00 AM
+(D)
+10.00 PM",,,,,1,,,,,,"[""A""]",,,,0,A,final,2,330f7b2a6f934c1e,pyps/question_papers/ME/ME2021_2.pdf,pyps/answer_keys/2021/ME_2021_key.pdf
+GA_2021_S8_Q04,GA,2021,ME,S2,8,4,MCQ,1,"Then, the value of , is:
+0
+(B)
+1
+(D)
+16",,,,,1,,,,,,"[""B""]",,,,0,B,final,2,ce9234eabea7b678,pyps/question_papers/ME/ME2021_2.pdf,pyps/answer_keys/2021/ME_2021_key.pdf
+GA_2021_S8_Q05,GA,2021,ME,S2,8,5,MCQ,1,"Q.5
+The front door of Mr. X's house faces East. Mr. X leaves the house, walking
+50 m straight from the back door that is situated directly opposite to the front
+door. He then turns to his right, walks for another 50 m and stops. The
+direction of the point Mr. X is now located at with respect to the starting point
+is
+South-East
+(B)
+North-East
+(C)
+West
+(D)
+North-West
+Mechanical Engineering (NIE, Set-2)
+Q. 6 — Q. IO Multiple Choice Question (MCQ), carry TWO marks each (for each wrong
+answer.
+• -2/3).",,,,,1,,,,,,"[""D""]",,,,0,D,final,2,b3e6c554e5ad6dac,pyps/question_papers/ME/ME2021_2.pdf,pyps/answer_keys/2021/ME_2021_key.pdf
+GA_2021_S8_Q06,GA,2021,ME,S2,8,6,MCQ,2,"Q.6
+Given below are two statements 1 and 2, and two conclusions I and 11.
+Statement I: All entrepreneurs are wealthy.
+Statement 2: All wealthy are risk seekers.
+Conclusion I: All risk seekers are wealthy.
+Conclusion 11: Only some entrepreneurs are risk seekers.
+Based on the above statements and conclusions, which one of the following
+options is CORRECT?
+Only conclusion I is correct
+(B)
+Only conclusion 11 is conect
+(C)
+Neither conclusion I nor 11 is conect
+(D)
+Both conclusions I and 11 are con•ect",,,,,1,,,,,,"[""C""]",,,,0,C,final,2,7d9eb5a2ef13c5e4,pyps/question_papers/ME/ME2021_2.pdf,pyps/answer_keys/2021/ME_2021_key.pdf
+GA_2021_S8_Q07,GA,2021,ME,S2,8,7,MCQ,2,"Q.7
+A box contains 15 blue balls and 45 black balls. If 2 balls are selected
+randomly, without replacement, the probability of an outcome in which the
+first selected is a blue ball and the second selected is a black ball, is
+3
+16
+(B)
+45
+236
+1
+(C)
+3
+(D)
+4
+Mechanical Engineering (NIE, Set-2)",,,,,1,,,,,,"[""B""]",,,,0,B,final,2,2cce81cdc69c9aba,pyps/question_papers/ME/ME2021_2.pdf,pyps/answer_keys/2021/ME_2021_key.pdf
+GA_2021_S8_Q08,GA,2021,ME,S2,8,8,MCQ,2,"Q.8
+The ratio of the area of the inscribed circle to the area of the
+circumscribed circle of an equilateral triangle is",,,,,1,,,,,,"[""C""]",,,,0,C,final,2,5ae3a88fbad579f6,pyps/question_papers/ME/ME2021_2.pdf,pyps/answer_keys/2021/ME_2021_key.pdf
+GA_2021_S8_Q09,GA,2021,ME,S2,8,9,MCQ,2,"(B)
+(C)
+(D)
+Consider a square sheet of side 1 unit. The sheet is first folded along the
+main diagonal. This is followed by a fold along its line of symmetry. The
+resulting folded shape is again folded along its line of symmetry. The area
+of each face of the final folded shape, in square units, equal to
+(B)
+(C)
+16
+(D)
+32
+Mechanical Engineering (NIE, Set-2)",,,,,1,,,,,,"[""B""]",,,,0,B,final,2,4d1fe81cf9920c99,pyps/question_papers/ME/ME2021_2.pdf,pyps/answer_keys/2021/ME_2021_key.pdf
+GA_2021_S8_Q10,GA,2021,ME,S2,8,10,MCQ,2,"Q.10
+The world is going through the worst pandemic in the past hundred years.
+The air travel industry is facing a crisis, as the resulting quarantine
+requirement for travelers led to weak demand.
+In relation to the first sentence above, what does the second sentence do?
+(A)
+Restates an idea from the first sentence.
+(B)
+Second sentence entirely contradicts the first sentence.
+(C)
+The two statements are unrelated.
+(D)
+States an effect of the first sentence.
+Mechanical Engineering (NIE, Set-2)
+Mechanical Engineering (ME, Set-2)
+Q.I — Q.19 Multiple Choice Question (MCQ), carry ONE mark each (for each wrong
+answer.
+• -1/3).
+Q.I
+Consider an n x n matrix A and a non-zero n X 1 vector p. Their product
+Ap a2p, where a e and a {—1, 0, 1). Based on the given information,
+the eigen value of A2 is:
+(B)
+(D)
+Q.2
+If the Laplace transform of a function f (t) is given by
+, then f (O)
+is
+(A)
+1
+(B)
+(C)
+1
+(D)
+3
+Mechanical Engineering (NIE, Set-2)
+Q.3
+The mean and variance, respectively, of a binomial distribution for n
+independent trials with the probability of success asp, are
+, np(l -
+(C)
+np , np
+(D)
+np, np(l — p)
+The Cast Iron which possesses all the carbon in the combined form as
+cementite is known as
+Grey Cast Iron
+(B)
+Spheroidal Cast Iron
+(C)
+Malleable Cast Iron
+(D)
+IVhite Cast Iron
+Q.5
+The size distribution of the powder particles used in Powder Metallurgy
+process can be determined by
+Laser scattering
+(B)
+Laser reflection
+(C)
+Laser absorption
+(D)
+Laser penetration
+Mechanical Engineering (NIE, Set-2)
+Q.6
+In a CNC machine tool, the function of an interpolator is to generate
+signal for the lubrication pump during machining
+(B)
+enor signal for tool radius compensation during machining
+(C)
+NC code from the part drawing during post processing
+(D)
+reference signal prescribing the shape of the part to be machined
+Q.7
+The machining process that involves ablation is
+Abrasive Jet Machining
+(B)
+Chemical Machining
+(C)
+Electrochemical Machining
+(D)
+Laser Beam Machining
+Q.8
+A PERT network has 9 activities on its critical path. The standard
+deviation of each activity on the critical path is 3. The standard deviation of
+the critical path is
+3
+(B)
+9
+(C)
+27
+(D)
+81
+Mechanical Engineering (NIE, Set-2)
+Q.9
+The allowance provided in between a hole and a shaft is calculated from the
+difference between
+lower limit of the shaft and the upper limit of the hole
+(B)
+upper limit of the shaft and the upper limit of the hole
+(C)
+upper limit of the shaft and the lower limit of the hole
+(D)
+lower limit of the shaft and the lower limit of the hole
+Q.10
+In forced convective heat transfer, Stanton number (St), Nusselt number
+(Nu), Reynolds number (Re) and Prandtl number (Pr) are related as
+St =
+Nu Pr
+(B)
+(C)
+Nu PrRe
+(D)
+Mechanical Engineering (NIE, Set-2)
+Q.II
+For a two-dimensional, incompressible flow having velocity components u
+and v in the x and y directions, respectively, the expression
+a(u2)
+a (uv)
+Ox
+can be simplified to
+Ou
+Ox
+(B)
+au
+Ox
+(C)
+au au
+(D)
+au
+au
+Ox
+Q.12
+Which of the following is responsible for eddy viscosity (or turbulent
+viscosity) in a turbulent boundary layer on a flat plate?
+Nikuradse stresses
+(B)
+Reynolds stresses
+(C)
+Boussinesq stresses
+(D)
+Prandtl stresses
+Mechanical Engineering (NIE, Set-2)
+Q.13
+A two dimensional flow has velocities in x and y directions given by u =
+2xyt and v —y2t, where t denotes time. The equation for streamline
+passing through x 1, y 1 is
+(A) x2y = 1
+(B) xy2 = I
+(C) x2y2 = 1
+(D) x/y2
+Q.14
+A plane truss PQRS (PQ = RS, and LPQR = 900) is shown in the figure.
+P
+The forces in the members PR and RS, respectively, are",(tensile) and F (tensile),FV'Z (tensile) and F (compressive),F (compressive) and Fyfi (compressive),"F (tensile) and Fyfi (tensile)
+Mechanical Engineering (NIE, Set-2)
+Q.15
+Consider the mechanism shown in the figure. There is rolling contact
+without slip between the disc and ground.
+1
+2
+3
+Select the correct statement about instantaneous centers in the mechanism.
+Only points P, Q, and S are instantaneous centers of mechanism
+(B)
+Only points P, Q, S and T are instantaneous centers of mechanism
+(C)
+Only points P, Q, R, S, and U are instantaneous centers of mechanism
+(D)
+All points P, Q, R, S, T and U are instantaneous centers of mechanism
+Mechanical Engineering (NIE, Set-2)
+Q.16
+The controlling force curves P, Q and R for a spring controlled governor are
+shown in the figure, where rl and rz are any two radii of rotation.
+rl
+Radius of rotation
+The characteristics shown by the curves are
+P — Unstable; Q — Stable; R — Isochronous
+P — Unstable; Q — Isochronous; R — Stable
+(C)
+Stable; Q — Isochronous; R — Unstable
+P—
+Stable; Q — Unstable; R — Isochronous
+Q.17
+The von Mises stress at a point in a body subjected to forces is proportional
+to the square root of the
+total strain energy per unit volume
+(B)
+plastic strain energy per unit volume
+(C)
+dilatational strain energy per tmit volume
+(D)
+distortional strain energy per unit volume",1,,,,,,"[""D""]",,,,0,D,final,2,acb7182241156879,pyps/question_papers/ME/ME2021_2.pdf,pyps/answer_keys/2021/ME_2021_key.pdf
 GA_2020_S4_526D28B8,GA,2020,AE,,4,1,MCQ,1,"The untimely loss of life is a cause of serious global concern as thousands of people get
 Q.NO. 1
 killed
@@ -13157,6 +14707,1410 @@ Using this translation scheme, the computed value of
 S
 for root of the parse tree
 for the expression 20#10%5#8%2%2 is _____________.",,,,,0,,,,,,,80.0,80.0,"[[80.0, 80.0]]",0,80 to 80,final,1,a0a693e0c2048c2bc0468a1c1dadff497ccc46a43336bd095d69634e6e45b4da,pyps/question_papers/CS/2022_CS.pdf,pyps/answer_keys/2022/CS_2022_key.pdf
+TECH_GATE2021_CS_S1_Q11,TECHNICAL,2021,CS,S1,5,11,MCQ,1,"-1/3).
+answer:
+Suppose that LI is a regular language and 142 is a context-free language. Which
+one of the following languages is NOT necessarily context-free?
+LI n 142
+(B)
+(C)
+LI - 10
+(D)
+LI U 142",,,,,1,,,,,,"[""C""]",,,,0,C,final,1,62bdf84e05057e59,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q12,TECHNICAL,2021,CS,S1,5,12,MCQ,1,"Q.2
+Let P be an array containing n integers. Let t be the lowest upper bound on the
+number of comparisons of the array elements, required to find the minimum and
+maximum values in an arbitrary array of n elements. Which one of the following
+choices is correct?
+(B)
+and t < 2n — 2
+(C)
+t > n and t < 3
+(D)
+t > and t n
+Computer Science and Information Technology (CS, Set-I)",,,,,1,,,,,,"[""C""]",,,,0,C,final,1,44a54926fb1b8f9e,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q13,TECHNICAL,2021,CS,S1,5,13,MCQ,1,"Consider the following three functions.
+fl Ion f2 = n log n
+Which one of the following options arranges the functions in the increasing order
+of asymptotic growth rate?
+(A)
+f3, L, f1
+(B)
+L, fl,f3
+(C)
+(D)
+Consider the following statements.
+The sequence of procedure calls corresponds to a preorder traversal
+of the activation tree.
+The sequence of procedure returns corresponds to a postorder
+traversal of the activation tree.
+Which one of the following options is correct?
+Sl is true and S2 is false",,,,,1,,,,,,"[""D""]",,,,0,D,final,1,8b998cfec6f208d0,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q14,TECHNICAL,2021,CS,S1,5,14,MCQ,1,"(B)
+Sl is false and is true
+(C)
+Sl is true and S2 is true
+(D)
+Sl is false and a_S2 is false
+Computer Science and Information Technology (CS, Set-I)",,,,,1,,,,,,"[""C""]",,,,0,C,final,1,c20aca1ab4fced31,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q15,TECHNICAL,2021,CS,S1,5,15,MCQ,1,"Q.5
+Consider the following statements.
+Every SLR(I) grammar is unambiguous but there are certain
+unambiguous grammars that are not SLR(I).
+S2 :
+For any context-free grammar, there is a parser that takes at
+most O(n3) time to parse a string of length n.
+Which one of the following options is correct?
+Sl is true and S2 is false
+(B)
+Sl is false and S2 is true
+(C)
+Sl is true and S2 is true
+(D)
+Sl is false and S2 is false",,,,,1,,,,,,"[""C""]",,,,0,C,final,1,023e230391c6c050,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q16,TECHNICAL,2021,CS,S1,5,16,MCQ,1,"Q.6
+Let the representation of a number in base 3 be 210.
+What is the hexadecimal
+representation of the number?
+15
+(B)
+21
+(C)
+(D) 528
+Computer Science and Information Technology (CS, Set-I)",,,,,1,,,,,,"[""A""]",,,,0,A,final,1,b389f629060f83bc,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q17,TECHNICAL,2021,CS,S1,5,17,MCQ,1,"Q.7
+Let p and q be two propositions. Consider the following two formulae in proposi-
+tional logic.
+Which one of the following choices is correct?
+Both Sl and S2 are tautologies.
+(B)
+Sl is a tautology but S2 is not a tautology.
+(C)
+Sl is not a tautology but S2 is a tautology.
+(D)
+Neither Sl nor S2 is a tautology.
+Consider the following two statements.
+Destination MAC address of an ARP reply is a broadcast address.
+Destination MAC address of an ARP request is a broadcast address.
+Which one of the following choices is correct?
+Both Sl and S2 are true.
+(B)
+Sl is true and S2 is false.",,,,,1,,,,,,"[""B""]",,,,0,B,final,1,d8452251ff18219d,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q18,TECHNICAL,2021,CS,S1,5,18,MCQ,1,"(C)
+Sl is false and is true.
+(D)
+Both Sl and S2 are false.
+Computer Science and Information Technology (CS, Set-I)",,,,,1,,,,,,"[""C""]",,,,0,C,final,1,5ccb3ce55504f161,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q19,TECHNICAL,2021,CS,S1,5,19,MCQ,1,"Q.9
+Consider the following array.
+23 32 45 69 72 73 89 97
+Which algorithm out of the following options uses the least number of comparisons
+(among the array elements) to sort the above array in ascending order?
+Selection sort
+(B)
+Mergesort
+(C)
+Insertion sort
+(D)
+Quicksort using the last element as pivot",,,,,1,,,,,,"[""C""]",,,,0,C,final,1,9a9babd075c1a5a3,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q20,TECHNICAL,2021,CS,S1,5,20,MCQ,1,"Q.IO
+A binary search tree T contains n distinct elements. What is the time complexity
+of picking an element in T that is smaller than the maximum element in T?
+(A)
+log n)
+(B)
+(C)
+9(10g n)
+(D)
+6(1)
+Computer Science and Information Technology (CS, Set-I)
+Q.II — Q. 15 Multiple Select Question (MSQ), carry ONE mark each (no negative marks).",,,,,1,,,,,,"[""D""]",,,,0,D,final,1,6f314accb24ad23b,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q21,TECHNICAL,2021,CS,S1,5,21,MSQ,1,"In the context of operating systems, which of the following statements is/are correct
+Q.II
+with respect to paging?
+Paging helps solve the issue of external fragmentation.
+(B)
+Page size has no impact on internal fragmentation.
+(C)
+Paging incurs memory overheads.
+(D)
+Multi-level paging is necessary to support pages of different sizes.",,,,,1,,,,,,"[""A"", ""C""]",,,,0,A; C,final,1,8c18f387ed513fbf,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q22,TECHNICAL,2021,CS,S1,5,22,MSQ,1,"Q.12
+Let (M) denote an encoding of an automaton M. Suppose that E —
+- {0, 1}. Which
+of the following languages is/are NOT rewursive?",L = {(M)I M is a DFA such that L(M),L = {(M)I M is a DFA such that L(M) = y•},L = {(M)I M is a PDA such that L(M) = 0},"L = {(M)I M is a PDA such that L(M) = y•}
+Computer Science and Information Technology (CS, Set-I)",1,,,,,,"[""D""]",,,,0,D,final,1,a482b821525b2300,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q23,TECHNICAL,2021,CS,S1,5,23,MSQ,1,"Q.13
+Suppose a database system crashes again while recovering from a previous crash.
+Assume checkpointing is not done by the database either during the transactions
+or during recovery.
+Which of the following statements is/are correct?",The same undo and redo list will be used while recovering again.,The system cannot recover any further.,All the transactions that are already undone and redone will not be recovered again.,The database will become inconsistent.,1,,,,,,"[""A""]",,,,0,A,final,1,ae5000244e11513f,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q24,TECHNICAL,2021,CS,S1,5,24,MSQ,1,"Which of the following standard C library functions will always invoke a system call
+Q.14
+when executed from a single-threaded process in a UNIX/Linux operating system?
+exit
+(B)
+malloc
+(C)
+sleep
+(D)
+strlen
+Computer Science and Information Technology (CS, Set-I)",,,,,1,,,,,,"[""A"", ""C""]",,,,0,A; C,final,1,fbc4e98c187b00a2,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q25,TECHNICAL,2021,CS,S1,5,25,MSQ,1,"Q.15
+Consider a linear list based directory implementation in a file system. Each direc-
+tory is a list of nodes, where each node contains the file name along with the file
+metadata, such as the list of pointers to the data blocks. Consider a given directory
+foo.
+Which of the following operations will necessarily require a full scan of foo for
+successful completion?",Creation of a new file in foo,Deletion of an existing file from foo,Renaming of an existing file in foo,"Opening of an existing file in foo
+Computer Science and Information Technology (CS, Set-I)
+Q.16 — Q.25 Numerical Answer Type (NAT), carry ONE mark each (no negative marks).",1,,,,,,"[""A"", ""C""]",,,,0,A; C,final,1,1927517429fad6f8,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q26,TECHNICAL,2021,CS,S1,5,26,NAT,1,"Q.16
+In an undirected connected planar graph G, there are eight vertices and five faces.
+The number of edges in G is",,,,,1,,,,,,,11.0,11.0,"[[11.0, 11.0]]",0,11 to 11,final,1,29c2fd3ca1c90f4a,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q27,TECHNICAL,2021,CS,S1,5,27,NAT,1,"Q.17
+Consider the following undirected graph with edge weights as shown:
+0.1
+0.1
+0.9
+0.9
+0.9
+0.1
+0.9
+0.1
+0.1
+0.1
+0.9
+0.1
+The number of minimum-weight spanning trees of the graph is",,,,,1,,,,,,,3.0,3.0,"[[3.0, 3.0]]",0,3 to 3,final,1,7e5b6b537a2d60f0,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q28,TECHNICAL,2021,CS,S1,5,28,NAT,1,"Q.18
+The lifetime of a component of a certain type is a random variable whose probability
+density function is exponentially distributed with parameter 2. For a randomly
+picked component of this type, the probability that its lifetime exceeds the expected
+lifetime (rounded to 2 decimal places) is",,,,,1,,,,,,,0.35,0.39,"[[0.35, 0.39]]",0,0.35 to 0.39,final,1,bb6ad73b6206c6f8,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q29,TECHNICAL,2021,CS,S1,5,29,NAT,1,"Q.19
+There are 6 jobs with distinct difficulty levels, and 3 computers with distinct pro-
+cessing speeds. Each job is assigned to a computer such that:
+The fastest computer gets the toughest job and the slowest computer gets the
+easiest job.
+- Every computer gets at least one job.
+The number of ways in which this can be done is
+Computer Science and Information Technology (CS, Set-I)",,,,,1,,,,,,,65.0,65.0,"[[65.0, 65.0]]",0,65 to 65,final,1,e570097799a66e83,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q30,TECHNICAL,2021,CS,S1,5,30,NAT,1,"Q.20
+Consider the following expression.
+lim
+The value of the above expression (rounded to 2 decimal places) is",,,,,1,,,,,,,0.25,0.25,"[[0.25, 0.25]]",0,0.25 to 0.25,final,1,5e3605375b5b0135,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q31,TECHNICAL,2021,CS,S1,5,31,NAT,1,"Q.21
+Consider the following sequence of operations on an empty stack.
+push(54); push(52); pop(); push(55); push(62); s pop();
+Consider the following sequence of operations on an empty queue.
+enqueue(21); enqueue(24); dequeue(); enqueue(28); enqueue(32); q dequeue();
+The value of s + q is",,,,,1,,,,,,,86.0,86.0,"[[86.0, 86.0]]",0,86 to 86,final,1,a21e2fba06d9800d,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q32,TECHNICAL,2021,CS,S1,5,32,NAT,1,"Q.22
+Consider a computer system with a byte-addressable primary memory of size
+232 bytes. Assume the computer system has a direct-mapped cache of size 32 KB
+(1 KB 210 bytes), and each cache block is of size 64 bytes.
+The size of the tag field is
+bits.",,,,,1,,,,,,,17.0,17.0,"[[17.0, 17.0]]",0,17 to 17,final,1,14d98e84ca4bad68,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q33,TECHNICAL,2021,CS,S1,5,33,NAT,1,"Q.23
+A relation r(A, B) in a relational database has 1200 tuples. The attribute A has
+integer values ranging from 6 to 20, and the attribute B has integer values ranging
+from 1 to 20. Assume that the attributes A and B are independently distributed.
+The estimated number of tuples in the output of is
+Computer Science and Information Technology (CS, Set-I)",,,,,1,,,,,,,,,"[[819.0, 820.0], [205.0, 205.0]]",0,819 to 820 OR 205 to 205,final,1,179688c91f6a84f9,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q34,TECHNICAL,2021,CS,S1,5,34,NAT,1,"Q.24
+Consider the following representation of a number in IEEE 754 single-precision
+floating point format with a bias of 127.
+E : 10000001
+Here S, E and F denote the sign, exponent and fraction components of the floating
+point representation.
+The decimal value corresponding to the above representation (rounded to 2 decimal
+places) is",,,,,1,,,,,,,-7.75,-7.75,"[[-7.75, -7.75]]",0,-7.75 to -7.75,final,1,455b1e0cf66a1b7f,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q35,TECHNICAL,2021,CS,S1,5,35,NAT,1,"Q.25
+Three processes arrive at time zero with CPU bursts of 16, 20 and 10 milliseconds.
+If the scheduler has prior knowledge about the length of the CPU bursts, the mini-
+mum achievable average waiting time for these three processes in a non-preemptive
+scheduler (rounded to nearest integer) is
+milliseconds.
+Computer Science and Information Technology (CS, Set-I)
+Q.26 — Q.39 Multiple Choice Question (MCQ), carry TWO mark each (for each wrong
+answer:
+- 2/3).",,,,,1,,,,,,,12.0,12.0,"[[12.0, 12.0]]",0,12 to 12,final,1,6ca718e0ab339f3c,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q36,TECHNICAL,2021,CS,S1,5,36,MCQ,2,"Q.26
+Consider the following grammar (that admits a series of declarations, followed by
+expressions) and the associated syntax directed translation (SDT) actions, given
+as pseudo-code:
+D -+ int ID {record that ID.Iexeme is of type int}
+D -+ bool ID {record that ID.lexeme is of type bool}
+E —+ El +E2 {check that El.type E2.type int; set E.type := int}
+E —+ {check that El. type = bool; set E.type bool}
+E —+ ID {set E.type int}
+With respect to the above grammar, which one of the following choices is correct?
+The actions can be used to correctly type-check any syntactically correct program.
+(B)
+The actions can be used to type-check syntactically correct integer variable decla-
+rations and integer expressions.
+(C)
+The actions can be used to type-cheek syntactically correct boolean variable decla-
+rations and boolean expressions.
+(D)
+The actions will lead to an infinite loop.
+Computer Science and Information Technology (CS, Set-I)",,,,,1,,,,,,"[""B""]",,,,0,B,final,1,cee7f3586b005673,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q37,TECHNICAL,2021,CS,S1,5,37,MCQ,2,"Q.27
+The following relation records the age of 500 employees of a company, where empNo
+(indicating the employee number) is the key:
+empAge(empNo, age)
+Consider the following relational algebra expression:
+11 empNo X (age>agel) PempN01. age}
+What does the above expression generate?
+Employee numbers of only those employees whose age is the maximum.
+(B)
+Employee numbers of only those employees whose age is more than the age of
+exactly one other employee.
+(C)
+Employee numbers of all employees whose age is not the minimum.
+(D)
+Employee numbers of all employees whose age is the minimum.
+Computer Science and Information Technology (CS, Set-I)",,,,,1,,,,,,"[""C""]",,,,0,C,final,1,fc17866e8c2a006f,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q38,TECHNICAL,2021,CS,S1,5,38,MCQ,2,"Q.28
+Consider a 3-bit counter, designed using T flip-flops, as shown below:
+p
+Clock
+Pulse
+Q'
+R'
+Assuming the initial state of the counter given by PQR as 000, what are the next
+three states?
+011, 101, ooo
+(B)
+001, 010, 111
+(C)
+011, 101, 111
+(D)
+001, 010, ooo",,,,,1,,,,,,"[""A""]",,,,0,A,final,1,7646435e3fd66ca4,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q39,TECHNICAL,2021,CS,S1,5,39,MCQ,2,"Q.29
+Assume that a 12-bit Hamming codeword consisting of 8-bit data and 4 check bits
+is d8d7d6dsc8d4d4d3d2c4dtc2c1, where the data bits and the check bits are given in
+the following tables:
+Data bits
+Check bits
+y 010
+mich one of the following choices gives the correct values of and y?
+is 0 and y is 0.
+(B)
+(C)
+is 1 and y is 0.
+(D)
+x island y is 1.
+Computer Science and Information Technology (CS, Set-I)",,,,,1,,,,,,"[""A""]",,,,0,A,final,1,3b99b800f5838c1c,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q40,TECHNICAL,2021,CS,S1,5,40,MCQ,2,"Q.30
+Consider the following recurrence relation.
+T(n/2) + T(2n/5) +
+if n > 0
+1
+if n = 0
+Which one of the following options is correct?
+9(n5/2)
+(B)
+= log n)
+(C)
+(D)
+n)5/2)
+Computer Science and Information Technology (CS, Set-I)",,,,,1,,,,,,"[""C""]",,,,0,C,final,1,cda16d9a273f2099,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q41,TECHNICAL,2021,CS,S1,5,41,MCQ,2,"Q.31
+Consider the following context-free grammar where the set of terminals is
+aSlbaTl€
+caTRle
+The following is a partially-filled LL(I) parsing table.
+b
+(D
+S-+daT @
+Which one of the following choices represents the correct combination for the num-
+bered cells in the parsing table (""blank"" denotes that the corresponding cell is
+empty)?",(DS* Rf @S+Rf,(j) blank Rf,"O) S * Rf @blank
+@blank","@blank Rf
+@blank
+@blank
+Computer Science and Information Technology (CS, Set-I)",1,,,,,,"[""A""]",,,,0,A,final,1,d5715f177a2e3fdd,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q42,TECHNICAL,2021,CS,S1,5,42,MCQ,2,"Q.32
+Let ri(z) and Wi(2) denote read and write operations respectively on a data item z
+by a transaction Ti. Consider the following two schedules.
+Sl : rl(.r) rl(y) r2(x) r2(y) W2(y) Wl(.r)
+S2 : ft (x) rÅx) r2(y) W2(y) rt(y) WI (x)
+Which one of the following options is correct?
+Sl is conflict serializable, and S2 is not conflict serializable.
+(B)
+Sl is not conflict serializable, and is conflict serializable.
+(C)
+Both Sl and S2 are conflict serializable.
+(D)
+Neither Sl nor is conflict serializable.",,,,,1,,,,,,"[""B""]",,,,0,B,final,1,c8fa8c40529a9cf4,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q43,TECHNICAL,2021,CS,S1,5,43,MCQ,2,"Consider the relation R(P, Q, S, T, X, Y, Z, W) with the following functional depen-
+Q.33
+dencies.
+PQ+X; Y x; Y; Y + ZW
+Consider the decomposition of the relation R into the constituent relations accord-
+ing to the following two decomposition schemes.
+102 :
+mich one of the following options is correct?
+DI is a lossless decomposition, but 102 is a lossy decomposition.
+(B)
+DI is a lossy decomposition, but 102 is a lossless decomposition.
+(C)
+Both DI and 102 are lossless decompositions.
+(D)
+Both DI and 132 are lossy decompositions.
+Computer Science and Information Technology (CS, Set-I)",,,,,1,,,,,,"[""A""]",,,,0,A,final,1,fede611723015be6,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q44,TECHNICAL,2021,CS,S1,5,44,MCQ,2,"Q.34
+Let G be a group of order 6, and H be a subgroup of G such that 1 < IHI < 6.
+Which one of the following options is correct?",Both G and H are always cyclic.,"G may not be cyclic, but H is always cyclic.","G is always cyclic, but H may not be cyclic.",Both G and H may not be cyclic.,1,,,,,,"[""B""]",,,,0,B,final,1,060013a40c8e5f14,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q45,TECHNICAL,2021,CS,S1,5,45,MCQ,2,"Q.35
+Consider the two statements.
+There exist random variables X and Y such that
+— E(X)) (Y - > var[X] var[Y1
+For all random variables X and Y,
+= E[lx - IY —
+MAIich one of the following choices is correct?
+Both SI and S2 are true.
+(B)
+Sl is true, but .52 is false.
+(C)
+Sl is false, but S2 is true.
+(D)
+Both Sl and S2 are false.
+Computer Science and Information Technology (CS, Set-I)",,,,,1,,,,,,"[""D""]",,,,0,D,final,1,1f5e04ec6775377c,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q46,TECHNICAL,2021,CS,S1,5,46,MCQ,2,"Q .36
+Let G = (V, E) be an undirected unweighted connected graph. The diameter of G
+is defined as:
+diam(G) max {the length of shortest path between u and v}
+Let M be the adjacency matrix of C.
+Define graph G2 on the same set of vertices with adjacency matrix N, where
+1 if Mi, > OorPij > O, where P
+O otherwise
+Which one of the following statements is true?",diam(G2),< diam(G2) < diam(G),diam(G2) = diam(G),"diam(G) < diam(G2) 2 diam(G)
+Computer Science and Information Technology (CS, Set-I)",1,,,,,,"[""A""]",,,,0,A,final,1,cd8973994bdc1ece,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q47,TECHNICAL,2021,CS,S1,5,47,MCQ,2,"Q.37
+Consider the following ANSI C program.
+#include <stdio
+int main()
+int i,
+j , count;
+count = O
+for (j
+if
+count —
+— count + j;
+count
+= count + i;
+count);
+return O;
+Which one of the following options is correct?
+The program will not compile successfully.
+(B)
+The program will compile successfully and output IO when executed.
+(C)
+The program will compile successfully and output 8 when executed.
+(D)
+The program will compile successfully and output 13 when executed.
+Computer Science and Information Technology (CS, Set-I)",,,,,1,,,,,,"[""B""]",,,,0,B,final,1,3006d8d2ffc2632b,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q48,TECHNICAL,2021,CS,S1,5,48,MCQ,2,"Q.38
+Consider the following language.
+L = {w {0, 1} • I u,' ends with the substring 011)
+Which one of the following deterministic finite automata accepts L?
+start —
+(B)
+Start
+(C)
+(D)
+Computer Science and Information Technology (CS, Set-I)",,,,,1,,,,,,"[""D""]",,,,0,D,final,1,e273a44afb43c6f9,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q49,TECHNICAL,2021,CS,S1,5,49,MCQ,2,"Q.39
+For a Turing machine M, (M) denotes an encoding of M. Consider the following
+two languages.
+{ (M) I M takes more than 2021 steps on all inputs}
+10
+I M takes more than 2021 steps on some input}
+Which one of the following options is correct?",Both LI and 142 are decidable.,LI is decidable and 142 is undecidable.,LI is undecidable and 142 is decidable.,"Both LI and 142 are undecidable.
+Computer Science and Information Technology (CS, Set-I)
+Q.40 — Q.47 Multiple Select Question (MSQ), carry TWO mark each (no negative marks).",1,,,,,,"[""A""]",,,,0,A,final,1,697b4e191ee959d2,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q50,TECHNICAL,2021,CS,S1,5,50,MSQ,2,"Define Rn to be the maximum amount earned by cutting a rod of length n meters
+Q.40
+into one or more pieces of integer length and selling them. For i > O, let p[iJ
+denote the selling price of a rod whose length is i meters. Consider the array of
+prices:
+p[ll —
+— = = = = = 18
+Which of the following statements is/are correct about R7?",R? 18,R? 19,R? is achieved by three different solutions.,R? cannot be achieved by a solution consisting of three pieces.,1,,,,,,"[""A"", ""C""]",,,,0,A; C,final,1,7be4961f3b64b60e,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q51,TECHNICAL,2021,CS,S1,5,51,MSQ,2,"Q.41
+An articulation point in a connected graph is a vertex such that removing the
+vertex and its incident edges disconnects the graph into two or more connected
+components.
+Let T be a DFS tree obtained by doing DFS in a connected undirected graph G.
+Which of the following options is/are correct?
+Root of T can never be an articulation point in G.
+(B)
+Root of T is an articulation point in G if and only if it has 2 or more children.
+(C)
+A leaf of T can be an articulation point in G.
+(D)
+If u is an articulation point in G such that is an ancestor of u in T and y is a
+descendent of u in T, then all paths from r to y in G must pass through u.
+Computer Science and Information Technology (CS, Set-I)",,,,,1,,,,,,"[""B""]",,,,0,B,final,1,a3071ec2a17223ea,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q52,TECHNICAL,2021,CS,S1,5,52,MSQ,2,"Q.42
+Consider the following Boolean expression.
+Which of the following Boolean expressions is/are equivalent to (complement of
+F)?
+(A)
+(B)
+(C)
+(D)",,,,,1,,,,,,"[""B"", ""C"", ""D""]",,,,0,B; C; D,final,1,def7fb82354f0e33,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q53,TECHNICAL,2021,CS,S1,5,53,MSQ,2,"Q.43
+A relation R is said to be circular if aRb and bRc together imply cRa.
+Which of the following options is/are correct?
+If a relation S is reflexive and symmetric, then S is an equivalence relation.
+(B)
+If a relation S is circular and symmetric, then S is an equivalence relation.
+(C)
+If a relation S is reflexive and circular, then S is an equivalence relation.
+(D)
+If a relation S is transitive and circular, then S is an equivalence relation.
+Computer Science and Information Technology (CS, Set-I)",,,,,1,,,,,,"[""C""]",,,,0,C,final,1,c72a8b988108f611,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q54,TECHNICAL,2021,CS,S1,5,54,MSQ,2,"Q.44
+A TCP server application is programmed to listen on port number P on host S. A
+TCP client is connected to the TCP server over the network.
+Consider that while the TCP connection was active, the server machine S crashed
+and rebooted. Assume that the client does not use the TCP keepalive timer.
+Which of the following behaviors is/are possible?","If the client was waiting to receive a packet, it may wait indefinitely.",The TCP server application on S can listen on P after reboot.,"If the client sends a packet after the server reboot, it will receive a RST segment.","If the client sends a packet after the server reboot, it will receive a FIN segment.",1,,,,,,"[""A"", ""B"", ""C""]",,,,0,A; B; C,final,1,2e2aabbc1f370fc6,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q55,TECHNICAL,2021,CS,S1,5,55,MSQ,2,"Q.45
+Consider two hosts P and Q connected through a router R. The maximum transfer
+unit (MTU) value of the link between P and R is 1500 bytes, and between R and
+Q is 820 bytes.
+A TCP segment of size 1400 bytes was transferred from P to Q through R, with IP
+identification value as 011234. Assume that the IP header size is 20 bytes. Further,
+the packet is allowed to be fragmented, i.e., Don't Fragment (DF) flag in the IP
+header is not set by P.
+mich of the following statements is/are correct?
+Two fragments are created at R and the IP datagram size carrying the second
+fragment is 620 bytes.
+(B)
+If the second fragment is lost, R will resend the fragment with the IP identification
+value 011234.
+(C)
+If the second fragment is lost, P is required to resend the whole TCP segment.
+(D)
+TCP destination port can be determined by analysing only the second fragment.
+Computer Science and Information Technology (CS, Set-I)",,,,,1,,,,,,"[""A"", ""C""]",,,,0,A; C,final,1,223494a4334ce7ab,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q56,TECHNICAL,2021,CS,S1,5,56,MSQ,2,"Q.46
+Consider the following pseudocode, where S is a semaphore initialized to 5 in line#2
+and counter is a shared variable initialized to 0 in line#l. Assume that the incre-
+ment operation in line#7 is not atomic.
+1.
+int counter = O;
+2.
+Semaphore S = init (5) ;
+3.
+void parop(void)
+4.
+5.
+wait (S) ;
+wait (S) ;
+6.
+7.
+signal (S) ;
+8.
+9.
+signal (S) ;
+10.}
+If five threads execute the function parop concurrently, which of the following
+program behavior(s) is/are possible?","The value of counter is 5 after all the threads successfully complete the execution
+of parop.","The value of counter is I after all the threads successfully complete the execution
+of parop.","The value of counter is 0 after all the threads successfully complete the execution
+of parop.","There is a deadlock involving all the threads.
+Computer Science and Information Technology (CS, Set-I)",1,,,,,,"[""A"", ""B"", ""D""]",,,,0,A; B; D,final,1,fbf34c0ccaabd999,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q57,TECHNICAL,2021,CS,S1,5,57,MSQ,2,"Q.47
+Consider a dynamic hashing approach for 4-bit integer keys:
+I.
+There is a main hash table of size 4.
+2.
+The 2 least significant bits of a key is used to index into the main hash table.
+3.
+Initially, the main hash table entries are empty.
+4.
+Thereafter, when more keys are hashed into it, to resolve collisions, the set of
+all keys corresponding to a main hash table entry is organized as a binary tree
+that grows on demand-
+First, the 3rd least significant bit is used to divide the keys into left and right
+5.
+subtrees.
+6.
+To resolve more collisions, each node of the binary is further sub-divided
+into left and right subtrees based on the 4th least significant bit.
+A split is done only if it is needed, i.e., only when there is a collision.
+7.
+Consider the following state of the hash table.
+oo
+01
+10
+11
+empty
+o
+1
+0
+1
+o
+1
+Which of the following sequences of key insertions can cause the above state of the
+hash table (assume the keys are in decimal notation)?","5, 9, 4, 13, 10, 7","9, 5, 10, 6, 7, 1","10, 9, 6, 7, 5, 13","9, 5, 13, 6, 10, 14
+Computer Science and Information Technology (CS, Set-I)
+Q.48 — Q.55 Numerical Answer Type (NAT), carry TWO mark each (no negative marks).",1,,,,,,"[""C""]",,,,0,C,final,1,533bb4f3f1999e29,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q58,TECHNICAL,2021,CS,S1,5,58,NAT,2,"Q.48
+Consider the following ANSI C function:
+int SimpleFunction(int Y [J , int n, int x)
+int total = Y [O] , looplndex;
+for (looplndex = 1; looplndex <= n — 1; looplndex++)
+total = x * total + Y [looplndex] ;
+return total;
+Let Z be an array of IO elements with Z for all i such that O S i 9. The
+value returned by SimpleFunction(Z, 10, 2) is",,,,,1,,,,,,,1023.0,1023.0,"[[1023.0, 1023.0]]",0,1023 to 1023,final,1,c512aa7d2108e12e,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q59,TECHNICAL,2021,CS,S1,5,59,NAT,2,"Q.49
+Consider the sliding window flow-control protocol operating between a sender and
+a receiver over a full-duplex error-free link. Assume the following:
+The time taken for processing the data frame by the receiver is negligible.
+The time taken for processing the acknowledgement frame by the sender is neg-
+ligible.
+The sender has infinite number of frames available for transmission.
+The size of the data frame is 2,000 bits and the size of the acknowledgement
+frame is 10 bits.
+The link data rate in each direction is 1 Mbps 106 bits per second).
+One way propagation delay of the link is 100 milliseconds.
+The minimum value of the sender's window size in terms of the number of frames,
+(rounded to the nearest integer) needed to achieve a link utilization of 50% is",,,,,1,,,,,,,50.0,52.0,"[[50.0, 52.0]]",0,50 to 52,final,1,c129b5695b640833,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q60,TECHNICAL,2021,CS,S1,5,60,NAT,2,"Q.50
+Consider the following C code segment:
+c;
+1;
+c;
+1;
+f;
+In a compiler, this code segment is represented internally as a directed acyclic graph
+(DAG). The number of nodes in the DAG is
+Computer Science and Information Technology (CS, Set-I)",,,,,1,,,,,,,6.0,6.0,"[[6.0, 6.0]]",0,6 to 6,final,1,8868acebf69d3feb,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q61,TECHNICAL,2021,CS,S1,5,61,NAT,2,"Q.51
+In a pushdown automaton P = (Q, E, I', 6, qo, F), a transition of the form,
+where p, q e Q, a € E LJ and X, Y € r LJ represents
+Consider the following pushdown automaton over the input alphabet E
+and stack alphabet I' = A}.
+start qo
+(12
+The number of strings of length 100 accepted by the above pushdown automaton
+is",,,,,1,,,,,,,50.0,50.0,"[[50.0, 50.0]]",0,50 to 50,final,1,d120e53d45b89126,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q62,TECHNICAL,2021,CS,S1,5,62,NAT,2,"Q.52
+Consider the following matrix.
+o
+1
+1
+1
+I
+o
+1
+1
+1
+1
+o
+1
+1
+1
+1
+0
+The largest eigenvalue of the above matrix is",,,,,1,,,,,,,3.0,3.0,"[[3.0, 3.0]]",0,3 to 3,final,1,8d1b89573510d745,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q63,TECHNICAL,2021,CS,S1,5,63,NAT,2,"Q.53
+A five-stage pipeline has stage delays of 150, 120, 150, 160 and 140 nanoseconds.
+The registers that are used between the pipeline stages have a delay of 5 nancxseconds
+each.
+The total time to execute 100 independent instructions on this pipeline, asuming
+there are no pipeline stalls, is
+nanoseconds.
+Computer Science and Information Technology (CS, Set-I)",,,,,1,,,,,,,17160.0,17160.0,"[[17160.0, 17160.0]]",0,17160 to 17160,final,1,5884c8b72fa9ea69,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q64,TECHNICAL,2021,CS,S1,5,64,NAT,2,"Q•54
+A sender (S) transmits a signal, which can be one of the two kinds: H and L with
+probabilities 0.1 and 0.9 respectively, to a receiver (R).
+In the graph below, the weight of edge (u, v) is the probability of receiving v when u
+is transmitted, where u, v {H, L}. For example, the probability that the received
+signal is L given the transmitted signal was H, is 0.7.
+0.3
+0.8
+S
+0.7
+0.2
+If the received signal is H, the probability that the transmitted signal was H
+(rounded to 2 decimal places) is",,,,,1,,,,,,,0.04,0.04,"[[0.04, 0.04]]",0,0.04 to 0.04,final,1,ba02e3992bad0cda,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S1_Q65,TECHNICAL,2021,CS,S1,5,65,NAT,2,"Q.55
+Consider the following instruction sequence where registers RI, R2 and R3 are
+general purpose and MEMORY [X] denotes the content at the memory location X.
+Instruction
+Semantics
+Instruction Size (bytes)
+MOV RI, (5000)
+RI MEMORY[5000]
+4
+MOV R2, (R3)
+R2 4- MEMORY[R3]
+4
+ADD R2, RI
+R2 Rl+R2
+2
+MOV (R3), R2
+MEMORY[R31 4- R2
+4
+INC
+2
+DEC RI
+RI 4- RI-I
+2
+BNZ 1004
+Branch if not zero to
+the
+2
+given absolute address
+HALT
+Stop
+1
+Assume that the content of the memory location 5000 is IO, and the content of
+the register R3 is 3000. The content of each of the memory locations from 3000 to
+3010 is 50. The instruction sequence starts from the memory location 1000. All
+the numbers are in decimal format. Assume that the memory is byte addressable.
+After the execution of the program, the content of memory location 3010 is
+END OF QUESTION PAPER",,,,,1,,,,,,,50.0,50.0,"[[50.0, 50.0]]",0,50 to 50,final,1,0f870783e85f701b,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q11,TECHNICAL,2021,CS,S2,6,11,MCQ,1,"Q.I
+Let G be a connected undirected weighted graph. Consider the following two state-
+ments.
+Sl : There exists a minimum weight edge in G which is present in every
+minimum spanning tree of G.
+: If every edge in G has distinct weight, then G has a unique minimum
+spanning tree.
+Which one of the following options is correct?
+Both Sl and S2 are true.
+(B)
+Sl is true and S2 is false.
+(C)
+Sl is false and is true.
+(D)
+Both Sl and S2 arc false.",,,,,1,,,,,,"[""C""]",,,,0,C,final,1,446f17be233b5cea,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q12,TECHNICAL,2021,CS,S2,6,12,MCQ,1,"Q.2
+Let H be a binary min-heap consisting of n elements implemented as an array. What
+is the worst case time complexity of an optimal algorithm to find the maximum
+element in H?
+(B)
+O(log n)
+(C)
+(D)
+log n)
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,"[""C""]",,,,0,C,final,1,81b2e86d5d6b7b2e,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q13,TECHNICAL,2021,CS,S2,6,13,MCQ,1,"Consider the following ANSI C program:
+int main() {
+Integer x;
+return O;
+Which one of the following phases in a seven-phase C compiler will throw an error?
+Lexical analyzer
+(B)
+Syntax analyzer
+(C)
+Semantic analyzer
+(D)
+Machine dependent optimizer",,,,,1,,,,,,"[""C""]",,,,0,C,final,1,8335644eb4ff636b,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q14,TECHNICAL,2021,CS,S2,6,14,MCQ,1,"(2.4
+The format of the single-precision floating-point representation of a real number as
+per the IEEE 754 standard is as follows:
+sign exponent mantissa
+Which one of the following choices is correct with respect to the smallest normalized
+positiw number represented using the standard?
+exponent 00000000 and mantissa =
+00000000000000000000000
+(B)
+exponent
+00000000 and mantissa —
+- 00000000000000000000001
+(C)
+cxponcnt =
+00000001 and mantissa =
+ooooooooooooooooooooooo
+(D)
+exponent — 00000001 and mantissa
+00000000000000000000001
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,"[""C""]",,,,0,C,final,1,61f983bbb01aef78,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q15,TECHNICAL,2021,CS,S2,6,15,MCQ,1,"Q.5
+Which one of the following circuits implements the Boolean function given below?
+f (r, y, z) = mo + ml + mg + + + mo, where mi is the minterm.
+1 411
+2 Mux
+1 4x1
+(B)
+x'
+2 Mux
+1 4x1
+(C)
+x'
+2 Mux
+(D)
+2 Mux
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,"[""A""]",,,,0,A,final,1,fdc41c96da87aff5,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q16,TECHNICAL,2021,CS,S2,6,16,MCQ,1,"Q.6
+Consider the following statements Sl and S2 about the relational data model:
+SI: A relation scheme can have at most one foreign key.
+S2: A foreign key in a relation scheme R cannot be used to refer to tuples of R.
+Which one of the following choices is correct?
+Both Sl and S2 are true.
+(B)
+Sl is true and S2 is false.
+(C)
+SI is false and S2 is true.
+(D)
+Both Sl and S2 are false.",,,,,1,,,,,,"[""D""]",,,,0,D,final,1,591feabc1c6f1612,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q17,TECHNICAL,2021,CS,S2,6,17,MCQ,1,"Q.7
+Consider the three-way handshake mechanism followed during TCP connection es-
+tablishment between hosts P and Q. Let X and Y be two random 32-bit starting
+sequence numbers chosen by P and Q respectively. Suppose P sends a TCP connec-
+tion request message to Q with a TCP segment having SYN bit = 1, SEQ number
+= X, and ACK bit = O. Suppose Q accepts the connection request. Which one of
+the following choices represents the information present in the TCP segment header
+that is sent by Q to P?
+SYN bit
+= 1, SEQ number
+= X+l, ACK bit = O, ACK number = Y, FIN bit = O
+(B)
+SYN bit
+• 0, SEQ number
+= X+l, ACK bit O, ACK number = Y, FIN bit = 1
+(C)
+SYN bit
+• = I, SEQ number
+= Y, ACK brt
+• = 1, ACK number —
+- X+l, FIN bit = O
+(D)
+SYN bit
+SEQ number
+= Y, ACK bit
+= I, ACK number
+= X, FIN bit = O",,,,,1,,,,,,"[""C""]",,,,0,C,final,1,5cc85a56c17eea05,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q18,TECHNICAL,2021,CS,S2,6,18,MCQ,1,"Computer Science and Information Technology (CS, Set-2)
+What is the worst-case number of arithmetic operations performed by recursive
+binary search on a sorted array of size n?
+(B)
+(C)
+6(n2)
+(D)",,,,,1,,,,,,"[""B""]",,,,0,B,final,1,a67692e2812f8ea0,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q19,TECHNICAL,2021,CS,S2,6,19,MCQ,1,"Q.9
+Let L C {0, 1} * be an arbitrary regular language accepted by a minimal DFA with
+k states. Which one of the following languages must necessarily be accepted by a
+minimal DFA with k states?
+L - {01}
+(B)
+L u {01}
+(C)
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,"[""C""]",,,,0,C,final,1,af665d0d7af2155b,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q20,TECHNICAL,2021,CS,S2,6,20,MCQ,1,"Q. 10
+Consider the following ANSI C program.
+#include <stdio.h>
+int main(){
+int arr[4] [5] ;
+int i, j;
+for (i—O; i<4; i++){
+for (j—O; j
+— IO*i + j;
+return 0;
+What is the output of the above program?",14,20,24,"30
+Computer Science and Information Technology (CS, Set-2)
+Q.II — Q. 15 Multiple Select Question (MSQ), carry ONE mark each (no negative marks).",1,,,,,,"[""C""]",,,,0,C,final,1,8b41c81b58ba8360,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q21,TECHNICAL,2021,CS,S2,6,21,MSQ,1,"Q.II
+Consider the following sets, where n 2 2:
+S: Set of all n x n matrices with entries from the set {a, b, c}
+S2: Set of all functions from the set {0, I, 2, ...,n2 — 1} to the set {0, 1, 2}
+Which of the following choice(s) is/are correct?
+There does not exist a bijection from Sl to S2.
+(B)
+There exists a surjection from Sl to S'2.
+(C)
+There exists a bijection from Sl to S2.
+(D)
+There does not exist an injection from Sl to S2.",,,,,1,,,,,,"[""B"", ""C""]",,,,0,B; C,final,1,9cb8f13c4fb599fb,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q22,TECHNICAL,2021,CS,S2,6,22,MSQ,1,"Q.12
+Let LI be a regular language and be a context-free language.
+Which of the
+following languages is/are context-free?
+(B)
+(C)
+LI U (142 IJT2)
+(D)
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,"[""B"", ""C"", ""D""]",,,,0,B; C; D,final,1,e00e2c59a0bf89d9,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q23,TECHNICAL,2021,CS,S2,6,23,MSQ,1,"Q. 13
+In the context of compilers, which of the following is/are NOT an intermediate
+representation of the source program?
+Three address code
+(B)
+Abstract Syntax Tree (AST)
+(C)
+Control Flow Graph (CFG)
+(D)
+Symbol table",,,,,1,,,,,,"[""D""]",,,,0,D,final,1,ec0a03a6ffffa655,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q24,TECHNICAL,2021,CS,S2,6,24,MSQ,1,"Q.14
+Which of the following statement(s) is/are correct in the context of CPU scheduling?
+Turnaround time includes waiting time.
+(B)
+The goal is to only maximize CPU utilization and minimize throughput.
+(C)
+Round-robin policy can be used even when the CPU time required by each of the
+processes is not known apriori.
+(D)
+Implementing preemptive scheduling needs hardware support.
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,"[""A"", ""C"", ""D""]",,,,0,A; C; D,final,1,bd3ff7d1287d8ec7,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q25,TECHNICAL,2021,CS,S2,6,25,MSQ,1,"Q.15
+Choose the correct choice(s) regarding the following propositional logic assertion
+s:
+S is neither a taut010kY nor a contradiction.
+(B)
+S is a tautology.
+(C)
+S is a contradiction.
+(D)
+The antecedent of S is logically equivalent to the consequent of S.
+Computer Science and Information Technology (CS, Set-2)
+Q.16 — Q.25 Numerical Answer Type (NAT), carry ONE mark each (no negative marks).",,,,,1,,,,,,"[""B"", ""D""]",,,,0,B; D,final,1,0dfd337c254e0698,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q26,TECHNICAL,2021,CS,S2,6,26,NAT,1,"Q.16
+Consider a complete binary tree with 7 nodes. Let A denote the set of first 3
+elements obtained by performing Breadth-First Search (BFS) starting from the
+root. Let 13 denote the set of first 3 elements obtained by performing Depth-First
+Search (DFS) starting from the root.
+The value of IA — 131 is",,,,,1,,,,,,,1.0,1.0,"[[1.0, 1.0]]",0,1 to 1,final,1,76fe17b4f2736bdd,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q27,TECHNICAL,2021,CS,S2,6,27,NAT,1,"Q.17
+Consider the following deterministic finite automaton (DFA).
+o
+1
+start
+0
+1
+1
+The number of strings of length 8 accepted by the above automaton is",,,,,1,,,,,,,256.0,256.0,"[[256.0, 256.0]]",0,256 to 256,final,1,2ad0212ef19dbd63,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q28,TECHNICAL,2021,CS,S2,6,28,NAT,1,"If and y are two decimal digits and (0.1101)2 = (0.8xy5)10, the decimal value of
+Q. 18
++ y is",,,,,1,,,,,,,3.0,3.0,"[[3.0, 3.0]]",0,3 to 3,final,1,72cea34fbd70a904,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q29,TECHNICAL,2021,CS,S2,6,29,NAT,1,"Consider a set-associative cache of size 2KB (1 KB = 210 bytes) with cache block
+Q.19
+size of 64 bytes. Assume that the cache is byte-addressable and a 32-bit address is
+used for accessing the cache. If the width of the tag field is 22 bits, the associativity
+of the cache is
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,,2.0,2.0,"[[2.0, 2.0]]",0,2 to 2,final,1,da9f3d7a36e8436b,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q30,TECHNICAL,2021,CS,S2,6,30,NAT,1,"Q. 20
+Consider a computer system with DMA support. The DMA module is transferring
+one 8-bit character in one CPU cycle from a device to memory through cycle stealing
+at regular intervals. Consider a 2 MHz processor. If 0.5% processor cycles are used
+for DNIA, the data transfer rate of the device is
+bits per second.",,,,,1,,,,,,,80000.0,80000.0,"[[80000.0, 80000.0]]",0,80000 to 80000,final,1,06c8e076bfd560d3,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q31,TECHNICAL,2021,CS,S2,6,31,NAT,1,"Q.21
+A data file consisting of 1,50,000 student-records is stored on a hard disk with block
+size of 4096 bytes. The data file is sorted on the primary key RollNo. The size of
+a record pointer for this disk is 7 bytes. Each student-record has a candidate key
+attribute called ANum of size 12 bytes. Suppose an index file with records consisting
+of two fields, ANum value and the record pointer to the corresponding student record,
+is built and stored on the same disk. Assume that the records of data file and index
+file are not split across disk blocks. The number of blocks in the index file is",,,,,1,,,,,,,698.0,698.0,"[[698.0, 698.0]]",0,698 to 698,final,1,cddea8088a01c914,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q32,TECHNICAL,2021,CS,S2,6,32,NAT,1,"Q.22
+For a given biased coin, the probability that the outcome of a toss is a head is 0.4.
+This coin is tossed 1 000 times. Let X denote the random variable whose value
+is the number of times that head appeared in these 1,000 tosses. The standard
+deviation of X (rounded to 2 decimal places) is",,,,,1,,,,,,,15.0,16.0,"[[15.0, 16.0]]",0,15.00 to 16.00,final,1,d15c82f7e40492c9,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q33,TECHNICAL,2021,CS,S2,6,33,NAT,1,"Q.23
+Consider the following ANSI C function:
+int SomeFunction(int x, int y)
+if ( (x
+1) 11 (y
+I)) return 1;
+if (x
+y) return x;
+if (x > y) return SomeFunction(x — y, y) ;
+if (y > x) return SomeFunction(x, y — x) ;
+The value returned by SomeFunction(15, 255) is
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,,15.0,15.0,"[[15.0, 15.0]]",0,15 to 15,final,1,001835e14ecd55f2,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q34,TECHNICAL,2021,CS,S2,6,34,NAT,1,"Q.24
+Suppose that P is a 4 x 5 matrix such that every solution of the equation Px = 0
+is a scalar multiple of [2 5 4 3 1]T. The rank of P is",,,,,1,,,,,,,4.0,4.0,"[[4.0, 4.0]]",0,4 to 4,final,1,6f5e0beff4e046be,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q35,TECHNICAL,2021,CS,S2,6,35,NAT,1,"Suppose that f: R -+ R is a continuous function on the interval [-3, 31 and
+Q.25
+a differentiable function in the interval (-3, 3) such that for every x in the
+interval, f '(x) 2. If f (-3) = 7, then f (3) is at most
+Computer Science and Information Technology (CS, Set-2)
+Q.26 — Q.39 Multiple Choice Question (MCQ), carry TWO mark each (for each wrong
+answer:
+- 2/3).",,,,,1,,,,,,,19.0,19.0,"[[19.0, 19.0]]",0,19 to 19,final,1,e7ee36e3ff9498ae,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q36,TECHNICAL,2021,CS,S2,6,36,MCQ,2,"Q. 26
+Consider the string abbccddeee. Each letter in the string must be assigned
+a
+binary code satisfying the following properties:
+1. For any two letters, the code assigned to one letter must not be a prefix of the
+code assigned to the other letter.
+2. For any two letters of the same frequency, the letter which occurs earlier in the
+dictionary order is assigned a code whose length is at most the length of the
+code assigned to the other letter.
+A mong the set of all binary code assignments which satisfy the above two properties,
+what is the minimum length of the encoded string?
+(A ) 21
+(B)
+23
+(C)
+25
+(D) 30
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,"[""B""]",,,,0,B,final,1,7df315701b85ded4,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q37,TECHNICAL,2021,CS,S2,6,37,MCQ,2,"Q.27
+Assume a two-level inclusive cache hierarchy, LI and L2, where L2 is the larger of
+the two. Consider the following statements.
+Read misses in a write through LI cache do not result in writebacks
+of dirty lines to the 12.
+Write allocate policy must be used in conjunction with write
+through caches and no-write allocate policy is used with writeback
+caches.
+Which of the following statements is correct?
+Sl is true and is false
+(B)
+Sl is false and S2 is true
+(C)
+Sl is true and S2 is true
+(D)
+Sl is false and is false
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,"[""A""]",,,,0,A,final,1,e97915765787e367,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q38,TECHNICAL,2021,CS,S2,6,38,MCQ,2,"Q.28
+Suppose we want to design a synchronous circuit that processes a string of 0's
+and I's. Given a string, it produces another string by replacing the first I in any
+subsequence of consecutive I's by a 0. Consider the following example.
+Input sequence: 00100011000011100
+Output sequence: 00000001000001100
+A Mealy Machine is a state machine where both the next state and the output are
+functions of the present state and the current input.
+The above mentioned circuit can be designed as a two-state Mealy machine. The
+states in the Mealy machine can be represented using Boolean values 0 and 1. We
+denote the current state, the next state, the next incoming bit, and the output bit
+of the Mealy machine by the variables s, t, b and y respectively.
+Assume the initial state of the Mealy machine is O.
+What are the Boolean expressions corresponding to t and y in terms of s and b?
+y = sb
+(B)
+y —sb
+(C)
+y = sb
+(D)
+y = sb
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,"[""B""]",,,,0,B,final,1,7ed32b92c178ce43,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q39,TECHNICAL,2021,CS,S2,6,39,MCQ,2,"Q.29
+In an examination, a student can choose the order in which two questions (QuesA
+and QuesB) must be attempted.
+- If the first question is answered wrong, the student gets zero marks.
+- If the first question is answered correctly and the second question is not answered
+correctly, the student gets the marks only for the first question.
+- If both the questions are answered correctly, the student gets the sum of the
+marks of the two questions.
+The following table shows the probability of correctly answering a question and the
+marks of the question respectively.
+question probability of answering correctly marks
+QuesA
+0.8
+10
+0.5
+20
+QuesB
+Assuming that the student always wants to maximize her expected marks in the
+examination, in which order should she attempt the questions and what is the
+expected marks for that order (assume that the questions are independent)?
+First QuesA and then QuesB. Expected marks 14.
+(B)
+First QuesB and then QuesA. Expected marks 14.
+(C)
+First QuesB and then QuesA. Expected marks 22.
+(D)
+First QuesA and then QuesB. Expected marks 16.
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,"[""D""]",,,,0,D,final,1,7ec3c104cfe324d7,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q40,TECHNICAL,2021,CS,S2,6,40,MCQ,2,"(2.30
+Consider the following ANSI C code segment:
+z x + 3 + y->fl + y->f2;
+for (i — O; i < 200; i — i + 2){
+if (z > i) {
+q — q + y—>fl;
+else {
+Assume that the variable y points to a struct (allocated on the heap) containing
+two fields fl and f2, and the local variables 1, y, z, p, q, and i are allotted
+registers. Common sub-expression elimination (CSE) optimization is applied on
+the code. The number of addition and dereference operations (of the form
+or y—>f2 ) in the optimized code, respectively, are:
+403 and 102
+(B)
+203 and 2
+(C)
+303 and 102
+(D)
+303 and 2
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,"[""D""]",,,,0,D,final,1,1de248c4b0949b95,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q41,TECHNICAL,2021,CS,S2,6,41,MCQ,2,"(2.31
+The relation scheme given below is used to store information about the employees of
+a company, where empld is the key and deptld indicates the department to which
+the employee is assigned. Each employee is assigned to exactly one department.
+emp(empld, name, gender, salary, deptld)
+Consider the following SQL query:
+select deptld, count
+from emp
+where gender —
+""female"" and salary > (select avg(salary) from emp)
+group by deptld;
+The above query gives, for each department in the company, the number of
+female employees whose salary is greater than the average salary of
+employees in the department.
+(B)
+employees in the company.
+(C)
+female employees in the department.
+(D)
+female employees in the company.
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,"[""B""]",,,,0,B,final,1,ea8f289c6ef43e87,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q42,TECHNICAL,2021,CS,S2,6,42,MCQ,2,"Q.32
+Let S be the following schedule of operations of three transactions Tl, T2 and Tg
+in a relational database system:
+R2(Y), RI (X), Rg(Z), RI VVI(X), R2(Z), 11'2(Y), Rg(X), vvg(Z)
+Consider the statements P and Q below:
+P: S is conflict-serializable.
+Q: If Tg commits before Tl finishes, then S is recoverable.
+Which one of the following choices is correct?
+Both P and Q are true.
+(B)
+P is true and Q is false.
+(C)
+P is false and Q is true.
+(D)
+Both P and Q are false.",,,,,1,,,,,,"[""B""]",,,,0,B,final,1,bd5ff6363e37a51c,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q43,TECHNICAL,2021,CS,S2,6,43,MCQ,2,"Q.33
+A bag has r red balls and b black balls. All balls are identical except for their
+colours. In a trial, a ball is randomly drawn from the bag, its colour is noted and
+the ball is placed back into the bag along with another ball of the same colour.
+Note that the number of balls in the bag will increase by one, after the trial. A
+sequence of four such trials is conducted. Which one of the following choices gives
+the probability of drawing a red ball in the fourth trial?
+(A)
+(B)
+r+b+3
+(C)
+3)
+(D)
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,"[""A""]",,,,0,A,final,1,7e8119e1a6807d1c,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q44,TECHNICAL,2021,CS,S2,6,44,MCQ,2,"(2.34
+Consider the cyclic redundancy check (CRC) based error detecting scheme having
+the generator polynomial X a -FX + I. Suppose the message numgmyumo = 11000
+is to be transmitted. Check bits C2CICo are appended at the end of the message by
+the transmitter using the above CRC scheme. The transmitted bit string is denoted
+by numgm.ynrrnocylco. The value of the checkbit sequence cyrco is",101,110,100,"111
+Computer Science and Information Technology (CS, Set-2)",1,,,,,,"[""C""]",,,,0,C,final,1,0169f4994a6e0eac,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q45,TECHNICAL,2021,CS,S2,6,45,MCQ,2,"(2.35
+Consider the following ANSI C program:
+#include <stdio.h>
+# include <stdlib
+struct Node{
+int value ;
+struct Node *next;} ;
+int main(){
+struct Node *boxE, *head, *boxN; int index = O;
+boxE = head = (struct Node malloc(sizeof (struct Node)) ;
+head—>value — index;
+for (index — I; index 3; index++){
+boxN — (struct Node malloc(sizeof (struct Node)) ;
+= boxN ;
+boxN—>vaIue = index ;
+boxE — boxN;
+for (index — O; index 3; index++) {
+at index %d is %d\n"", index, ;
+head — ;
+at index %d is index+l, ;
+Which one of the statements below is correct about the program?
+Upon execution, the program creates a linked-list of five nodes.
+(B)
+Upon execution, the program goes into an infinite loop.
+(C)
+It has a missing return which will be reported as an error by the compiler.
+(D)
+It dereferences an uninitialized pointer that may result in a run-time error.
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,"[""D""]",,,,0,D,final,1,430feb8f9408bc0b,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q46,TECHNICAL,2021,CS,S2,6,46,MCQ,2,"(2.36
+Consider the following two statements about regular languages:
+St: Every infinite regular language contains an undecidable language as a subset.
+S2: Every finite language is regular.
+Which one of the following choices is correct?
+Only Sl is true.
+(B)
+Only S'2 is true.
+(C)
+Both Sl and are true.
+(D)
+Neither Sl nor is true.",,,,,1,,,,,,"[""C""]",,,,0,C,final,1,8222d141603f5b49,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q47,TECHNICAL,2021,CS,S2,6,47,MCQ,2,"Q.37
+For two n-dimensional real vectors P and Q, the operation s(P, Q) is defined as
+follows:
+Let C be a set of IO-dimensional non-zero real vectors such that for every pair of
+distinct vectors P, Q e C, s(P, Q) = 0. What is the maximum cardinality possible
+for the set C?
+(B)
+10
+(C)
+11
+(D)
+100
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,"[""B""]",,,,0,B,final,1,0463a73fe97bd9df,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q48,TECHNICAL,2021,CS,S2,6,48,MCQ,2,"Q.38
+For a statement S in a program, in the context of liveness analysis, the following
+sets are defined:
+USE(S)
+the set of variables used in S
+IN(S)
+the set of variables that are live at the entry of S
+OUT(S)
+the set of variables that are live at the exit of S
+Consider a basic block that consists of two statements, Sl followed by .52.
+Which one of the following statements is correct?
+OUT(SI) = IN(S2)
+(B)
+OUT(SI) = IN(SI) U USE(SI)
+(C)
+OUT(SI)
+= IN(S2) U OUT(S2)
+(D)
+OUT(SI) USE(SI) U IN(S2)",,,,,1,,,,,,"[""A""]",,,,0,A,final,1,c860b1a7691d076e,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q49,TECHNICAL,2021,CS,S2,6,49,MCQ,2,"For constants a 1 and b > 1, consider the following recurrence defined on the
+Q.39
+non-negative integers:
+Which one of the following options is correct about the recurrence T (n)?
+If f(n) is n Iog2(n), then T (n) is Iog2(n)).
+n
+(B)
+If f(n) is
+then T (n) is
+log2(n)
+(C)
+If f(n) is for some e > 0, then T (n) is
+(D)
+If f (n) is then T (n) is
+Computer Science and Information Technology (CS, Set-2)
+Q.40 — Q.47 Multiple Select Question (MSQ), carry TWO mark each (no negative marks).",,,,,1,,,,,,"[""C""]",,,,0,C,final,1,45cfd81bfbb39110,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q50,TECHNICAL,2021,CS,S2,6,50,MSQ,2,"Q.40
+Suppose the following functional dependencies hold on a relation U with attributes
+P, Q, R, S, and T:
+Which of the following functional dependencies can be inferred from the above
+functional dependencies?
+(B) RAT
+(D)
+PS Q",,,,,1,,,,,,"[""A"", ""C"", ""D""]",,,,0,A; C; D,final,1,3132d2a1834c80e3,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q51,TECHNICAL,2021,CS,S2,6,51,MSQ,2,"Q.41
+For a string w, we define WR to be the reverse of w. For example, if w —
+— 01101
+then WR = 10110.
+Which of the following languages is/are context-free?
+{wxwRxR I w, x € {0,
+{wwRxxR I € {0,
+(B)
+{w.rwR I w, r {O, l) • }
+(C)
+{w:rxRwR I w, x e {0,
+(D)
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,"[""B"", ""C"", ""D""]",,,,0,B; C; D,final,1,8832c2f52164054a,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q52,TECHNICAL,2021,CS,S2,6,52,MSQ,2,"Q.42
+Consider the following multi-threaded code segment (in a mix of C and pseudo-
+code), invoked by two processes PI and P2, and each of the processes spawns two
+threads Tl and T2:
+int x O;
+// global
+// global
+Lock LI;
+main() {
+create a thread to execute foo() ;
+// Thread TI
+create a thread to execute foo() ;
+// Thread T2
+wait for the two threads to finish execution;
+print (x) ; }
+foo() {
+int y — O;
+Acquire LI;
+Release LI ;
+print (y) ; }
+Which of the following statement(s) is/are correct?
+Both Pl and P2 will print the value of x as 2.
+(B)
+At least one of Pl and P2 will print the value of x as 4.
+(C)
+At least one of the threads will print the value of y as 2.
+(D)
+Both Tl and T2, in both the processes, will print the value of y as 1.
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,"[""A"", ""D""]",,,,0,A; D,final,1,3fb8429b54f6d3b9,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q53,TECHNICAL,2021,CS,S2,6,53,MSQ,2,"Q.43
+Consider a computer system with multiple shared resource types, with one instance
+per resource type. Each instance can be owned by only one process at a time.
+Owning and freeing of resources are done by holding a global lock (L). The following
+scheme is used to own a resource instance :
+function OWNRESOURCE(Resource R)
+Acquire lock L // a global lock
+if R is available then
+Acquire R
+Release lock L
+else
+if R is owned by another process P then
+Terminate P, after releasing all resources owned by P
+Acquire R
+Restart P
+Release lock L
+end if
+end if
+end function
+Which of the following choice(s) about the above scheme is/are correct?
+The scheme ensures that deadlocks will not occur.
+(B)
+The scheme may lead to live-lock.
+(C)
+The scheme may lead to starvation.
+(D)
+The scheme violates the mutual exclusion property.
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,"[""A"", ""B"", ""C""]",,,,0,A; B; C,final,1,e983e8666d55a952,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q54,TECHNICAL,2021,CS,S2,6,54,MSQ,2,"Q.44
+If the numerical value of a 2-byte unsigned integer on a little endian computer
+is 255 more than that on a big endian computer, which of the following choices
+represent(s) the unsigned integer on a little endian computer?",0x6665,ox0001,ox4243,"ox0100
+Computer Science and Information Technology (CS, Set-2)",1,,,,,,"[""A"", ""D""]",,,,0,A; D,final,1,f4541d18804a585b,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q55,TECHNICAL,2021,CS,S2,6,55,MSQ,2,"Q.45
+Consider a computer network using the distance vector routing algorithm in its
+network layer. The partial topology of the network is as shown below.
+x
+The objective is to find the shortest-cost path from the router R to routers P and Q.
+Assume that R does not initially know the shortest routes to P and Q. Assume that
+R has three neighbouring routers denoted as X, Y, and Z. During one iteration,
+R measures its distance to its neighbours X, Y, and Z as 3, 2, and 5, respectively.
+Router R gets routing vectors from its neighbours that indicate that the distance
+to router P from routers X, Y, and Z are 7, 6, and 5, respectively. The routing
+vector also indicates that the distance to router Q from routers X, Y, and Z are
+4, 6, and 8, respectively. Which of the following statement(s) is/are correct with
+respect to the new routing table of R, after updation during this iteration?
+The distance from R to P will be stored as IO.
+(B)
+The distance from R to Q will be stored as 7.
+(C)
+The next hop router for a packet from R to P is Y.
+(D)
+The next hop router for a packet from R to Q is Z.
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,"[""B"", ""C""]",,,,0,B; C,final,1,92b6b1aac05eaf8d,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q56,TECHNICAL,2021,CS,S2,6,56,MSQ,2,"Q.46
+Consider the following directed graph:
+s
+Which of the following is/are correct about the graph?",The graph does not have a topological order.,"A depth-first traversal starting at vertex S classifies three directed edges as back
+edges.",The graph does not have a strongly connected component.,"For each pair of vertices u and v, there is a directed path from u to v.
+Computer Science and Information Technology (CS, Set-2)",1,,,,,,"[""A"", ""B""]",,,,0,A; B,final,1,1b29a65177a76f18,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q57,TECHNICAL,2021,CS,S2,6,57,MSQ,2,"Q.47
+Which of the following regular expressions represent(s) the set of all binary numbers
+that are divisible by three? Assume that the string is divisible by three.
+(B)
+(0 + 11 + 10(1 +
+(C)
+(D)
+(0 + 11 + 11(1 +
+Computer Science and Information Technology (CS, Set-2)
+Q.48 — Q.55 Numerical Answer Type (NAT), carry TWO mark each (no negative marks).",,,,,1,,,,,,"[""A"", ""B"", ""C""]",,,,0,A; B; C,final,1,c8782c600c926187,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q58,TECHNICAL,2021,CS,S2,6,58,NAT,2,"Q.48
+Consider a three-level page table to translate a 39-bit virtual address to a physical
+address as shown below.
+39—bit virtual address — >
+Level I
+Level 2
+I Level 3
+Page
+offset
+offset
+I offset
+offset
+9 bits
+9 bits
+9 bits
+12 bits
+The page size is 4KB (IKB = 210 bytes) and page table entry size at every level
+is 8 bytes. A process P is currently using 2GB (IGB = 230 bytes) virtual memory
+which is mapped to 2GB of physical memory. The minimum amount of memory
+required for the page table of P across all levels is",,,,,1,,,,,,,4108.0,4108.0,"[[4108.0, 4108.0]]",0,4108 to 4108,final,1,a5eebddffe9eab8c,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q59,TECHNICAL,2021,CS,S2,6,59,NAT,2,"(2.49
+Consider the following ANSI C program.
+#include <stdio.h>
+int foo(int x, int y, int q)
+if ((1 O) && (y O))
+return q;
+if (x O)
+return foo(x, y—q, q) ;
+if (y O)
+return foo(x—q, y, q) ;
+return foo (x, y—q, q) + foo (x—q,
+int main()
+int r —
+return O;
+The output of the program upon execution is
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,,60.0,60.0,"[[60.0, 60.0]]",0,60 to 60,final,1,4925d041698667d7,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q60,TECHNICAL,2021,CS,S2,6,60,NAT,2,"(2.50
+Let S be a set consisting of 10 elements. The number of tuples of the form (A, B)
+such that A and B are subsets of S, and A C B is
+Consider the following augmented grammar with O, < , > , a, b, c} as the set
+of terminals.",,,,,1,,,,,,,59049.0,59049.0,"[[59049.0, 59049.0]]",0,59049 to 59049,final,1,f25a66cc5a8a5b5e,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q61,TECHNICAL,2021,CS,S2,6,61,NAT,2,"Let Io =
+The number of items in the set
+is",,,,,1,,,,,,,8.0,8.0,"[[8.0, 8.0]]",0,8 to 8,final,1,d964df6a4813ac22,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q62,TECHNICAL,2021,CS,S2,6,62,NAT,2,"Q.52
+Consider a Boolean function f (w, x, y, z) such that
+The number of literals in the minimal sum-of-products expression of f is
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,,6.0,6.0,"[[6.0, 6.0]]",0,6 to 6,final,1,08dc3d884c0e7576,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q63,TECHNICAL,2021,CS,S2,6,63,NAT,2,"Q.53
+Consider a pipelined processor with 5 stages, Instruction Fetch (IF), Instruction
+Decode (ID), Execute (EX), Memory Access (HEM), and Write Back (WB). Each stage
+of the pipeline, except the El stage, takes one cycle. Assume that the ID stage
+merely decodes the instruction and the register read is performed in the EX stage.
+The EX stage takes one cycle for ADD instruction and two cycles for MUL instruction.
+Ignore pipeline register latencies.
+Consider the following sequence Of 8 instructions:
+ADD, MUL, ADD, u, ADD, YUL, ADD, MUL
+Assume that every MUL instruction is data-dependent on the ADD instruction just
+before it and every ADD instruction (except the first ADD) is data-dependent on the
+MUL instruction just before it. The Speedup is defined as follows:
+Execution time without operand forwarding
+Speedup =
+Execution time with operand forwarding
+The Speedup achieved in executing the given instruction sequence on the pipelined
+processor (rounded to 2 decimal places) is",,,,,1,,,,,,,1.87,1.88,"[[1.87, 1.88]]",0,1.87 to 1.88,final,1,366de5905d1f5f5a,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q64,TECHNICAL,2021,CS,S2,6,64,NAT,2,"Consider a network using the pure ALOHA medium access control protocol, where
+Q.54
+each frame is of length 1,000 bits. The channel transmission rate is I Mbps 106
+bits per second). The aggregate number of transmissions across all the nodes (in-
+eluding new frame transmissions and retransmitted frames due to collisions) is
+modelled as a Poisson process with a rate of 1,000 frames per second. Throughput
+is defined as the average number of frames successfully transmitted per second. The
+throughput of the network (rounded to the nearest integer) is
+Computer Science and Information Technology (CS, Set-2)",,,,,1,,,,,,,130.0,140.0,"[[130.0, 140.0]]",0,130 to 140,final,1,4d23f2b7d7c6bf36,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
+TECH_GATE2021_CS_S2_Q65,TECHNICAL,2021,CS,S2,6,65,NAT,2,"Q.55
+In a directed acyclic graph with a source vertex s, the quality-score of a directed
+path is defined to be the product of the weights of the edges on the path. Further,
+for a vertex v other than s, the quality-score of v is defined to be the maximum
+among the quality-scores of all the paths from s to v. The quality-score of s is
+assumed to be I.
+f
+g
+1
+9
+9
+9
+d
+1
+9
+1
+1
+1
+s
+9
+a
+1
+The sum of the quality-scores of all
+the vertices in the graph shown above is
+END OF QUESTION PAPER",,,,,1,,,,,,,929.0,929.0,"[[929.0, 929.0]]",0,929 to 929,final,1,175639aafeba94c9,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf
 TECH_GATE2020_CS_Q11,TECHNICAL,2020,CS,,6,11,MCQ,1,"Consider the functions
 Q.NO. 1
 1.

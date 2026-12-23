@@ -1,0 +1,28 @@
+{
+  "year_extracted": 2021,
+  "elapsed_seconds": 137.13,
+  "papers_inserted": 30,
+  "technical_cs": 110,
+  "ga_unique": 80,
+  "appearances_added": 410,
+  "keys_verified_visually": 190,
+  "db_totals_after_merge": {
+    "papers": 430,
+    "questions_total": 2589,
+    "questions_technical": 1485,
+    "questions_ga": 1104,
+    "appearances": 5696,
+    "keys_final": 1203,
+    "keys_integrated": 1199,
+    "keys_missing": 187
+  },
+  "csv_row_counts": {
+    "papers.csv": 430,
+    "questions_technical.csv": 1485,
+    "questions_ga.csv": 1104,
+    "questions_all.csv": 2589,
+    "answer_keys.csv": 2589,
+    "question_appearances.csv": 5696,
+    "master_with_answers.csv": 2589
+  }
+}

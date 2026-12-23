@@ -186,6 +186,36 @@ GATE2022_XH-C4,2022,XH-C4,,4,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/questio
 GATE2022_XH-C5,2022,XH-C5,,4,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/XH-C5/XH_C5-2022.pdf,pyps/answer_keys/2022/XH_2022_key.pdf,OK,
 GATE2022_XH-C6,2022,XH-C6,,4,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/XH-C6/XH_C6-2022.pdf,pyps/answer_keys/2022/XH_2022_key.pdf,OK,
 GATE2022_XL,2022,XL,,6,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/XL/XL2022.pdf,pyps/answer_keys/2022/XL_2022_key.pdf,OK,
+GATE2021_AE,2021,AE,,2,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/AE/AE2021.pdf,pyps/answer_keys/2021/AE_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_AG,2021,AG,,3,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/AG/AG2021.pdf,pyps/answer_keys/2021/AG_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_AR,2021,AR,,2,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/AR/AR2021.pdf,pyps/answer_keys/2021/AR_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_BM,2021,BM,,2,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/BM/BM2021.pdf,pyps/answer_keys/2021/BM_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_BT,2021,BT,,5,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/BT/BT2021.pdf,pyps/answer_keys/2021/BT_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_CE_S1,2021,CE,S1,1,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/CE/2021_CE1.pdf,pyps/answer_keys/2021/CE_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_CE_S2,2021,CE,S2,2,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/CE/2021_CE2.pdf,pyps/answer_keys/2021/CE_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_CH,2021,CH,,5,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/CH/CH2021.pdf,pyps/answer_keys/2021/CH_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_CS_S1,2021,CS,S1,5,4,65,100,BEGINNING,BEGINNING,1,65,10,55,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_CS_S2,2021,CS,S2,6,4,65,100,BEGINNING,BEGINNING,1,65,10,55,pyps/question_papers/CS/2021_CS.pdf,pyps/answer_keys/2021/CS_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_CY,2021,CY,,1,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/CY/CY2021.pdf,pyps/answer_keys/2021/CY_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_EC,2021,EC,,4,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/EC/EC2021.pdf,pyps/answer_keys/2021/EC_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_EE,2021,EE,,3,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/EE/EE2021.pdf,pyps/answer_keys/2021/EE_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_ES,2021,ES,,4,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/ES/ES2021.pdf,pyps/answer_keys/2021/ES_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_EY,2021,EY,,3,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/EY/EY2021.pdf,pyps/answer_keys/2021/EY_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_GG,2021,GG,,3,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/GG/2021_GG.pdf,pyps/answer_keys/2021/GG_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_IN,2021,IN,,1,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/IN/IN2021.pdf,pyps/answer_keys/2021/IN_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_MA,2021,MA,,5,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/MA/MA2021.pdf,pyps/answer_keys/2021/MA_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_ME_S1,2021,ME,S1,7,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/ME/ME2021_1.pdf,pyps/answer_keys/2021/ME_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_ME_S2,2021,ME,S2,8,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/ME/ME2021_2.pdf,pyps/answer_keys/2021/ME_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_MN,2021,MN,,2,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/MN/MN2021.pdf,pyps/answer_keys/2021/MN_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_MT,2021,MT,,8,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/MT/MT2021.pdf,pyps/answer_keys/2021/MT_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_PE,2021,PE,,4,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/PE/PE2021.pdf,pyps/answer_keys/2021/PE_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_PH,2021,PH,,2,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/PH/PH2021.pdf,pyps/answer_keys/2021/PH_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_PI,2021,PI,,4,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/PI/PI2021.pdf,pyps/answer_keys/2021/PI_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_ST,2021,ST,,4,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/ST/ST2021.pdf,pyps/answer_keys/2021/ST_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_TF,2021,TF,,5,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/TF/TF2021.pdf,pyps/answer_keys/2021/TF_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_XE,2021,XE,,6,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/XE/XE2021.pdf,pyps/answer_keys/2021/XE_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_XH-C1,2021,XH-C1,,7,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/XH-C1/XH-C1-2021.pdf,pyps/answer_keys/2021/XH-C1_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
+GATE2021_XL,2021,XL,,6,4,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/XL/XL2021.pdf,pyps/answer_keys/2021/XL_2021_key.pdf,ok,2021 scanned OCR + visually-verified official keys
 GATE2020_AE,2020,AE,,4,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/AE/AE2020.pdf,pyps/question_papers/AE/AE2020.pdf,ok,2020 hybrid
 GATE2020_AG,2020,AG,,4,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/AG/AG2020.pdf,pyps/question_papers/AG/AG2020.pdf,ok,2020 hybrid
 GATE2020_AR,2020,AR,,3,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/AR/AR2020.pdf,pyps/question_papers/AR/AR2020.pdf,ok,2020 hybrid

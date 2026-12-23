@@ -1,0 +1,45 @@
+{
+  "verified_visually": true,
+  "sessions": {
+    "1": {
+      "papers": ["CE_S1", "CY", "IN"],
+      "ga_source_pdf": "pyps/question_papers/CE/2021_CE1.pdf",
+      "ga_keys": [[1,"MCQ","D",1],[2,"MCQ","B",1],[3,"MCQ","C",1],[4,"MCQ","B",1],[5,"MCQ","C",1],[6,"MCQ","B",2],[7,"MCQ","A",2],[8,"MCQ","A",2],[9,"MCQ","B",2],[10,"MCQ","C",2]]
+    },
+    "2": {
+      "papers": ["AE", "AR", "BM", "CE_S2", "MN", "PH"],
+      "ga_source_pdf": "pyps/question_papers/AE/AE2021.pdf",
+      "ga_keys": [[1,"MCQ","B",1],[2,"MCQ","B",1],[3,"MCQ","D",1],[4,"MCQ","D",1],[5,"MCQ","C",1],[6,"MCQ","C",2],[7,"MCQ","A",2],[8,"MCQ","B",2],[9,"MCQ","C",2],[10,"MCQ","D",2]]
+    },
+    "3": {
+      "papers": ["AG", "EE", "EY", "GG"],
+      "ga_source_pdf": "pyps/question_papers/AG/AG2021.pdf",
+      "ga_keys": [[1,"MCQ","C",1],[2,"MCQ","C",1],[3,"MCQ","D",1],[4,"MCQ","D",1],[5,"MCQ","C",1],[6,"MCQ","D",2],[7,"MCQ","C",2],[8,"MCQ","D",2],[9,"MCQ","D",2],[10,"MCQ","A",2]]
+    },
+    "4": {
+      "papers": ["EC", "ES", "PE", "PI", "ST"],
+      "ga_source_pdf": "pyps/question_papers/EC/EC2021.pdf",
+      "ga_keys": [[1,"MCQ","C",1],[2,"MCQ","B",1],[3,"MCQ","C",1],[4,"MCQ","C",1],[5,"MCQ","B",1],[6,"MCQ","C",2],[7,"MCQ","D",2],[8,"MCQ","A",2],[9,"MCQ","C",2],[10,"MCQ","A",2]]
+    },
+    "5": {
+      "papers": ["BT", "CH", "CS_S1", "MA", "TF"],
+      "ga_source_pdf": "pyps/question_papers/CS/2021_CS.pdf",
+      "ga_keys": [[1,"MCQ","C",1],[2,"MCQ","A",1],[3,"MCQ","C",1],[4,"MCQ","A",1],[5,"MCQ","C",1],[6,"MCQ","C",2],[7,"MCQ","C",2],[8,"MCQ","C",2],[9,"MCQ","C OR D",2],[10,"MCQ","D",2]]
+    },
+    "6": {
+      "papers": ["CS_S2", "XE", "XL"],
+      "ga_source_pdf": "pyps/question_papers/CS/2021_CS.pdf",
+      "ga_keys": [[1,"MCQ","A",1],[2,"MCQ","B",1],[3,"MCQ","B",1],[4,"MCQ","B",1],[5,"MCQ","C",1],[6,"MCQ","C",2],[7,"MCQ","A",2],[8,"MCQ","C",2],[9,"MCQ","A",2],[10,"MCQ","C",2]]
+    },
+    "7": {
+      "papers": ["ME_S1", "XH-C1"],
+      "ga_source_pdf": "pyps/question_papers/ME/ME2021_1.pdf",
+      "ga_keys": [[1,"MCQ","D",1],[2,"MCQ","D",1],[3,"MCQ","D",1],[4,"MCQ","D",1],[5,"MCQ","C",1],[6,"MCQ","C",2],[7,"MCQ","A",2],[8,"MCQ","C",2],[9,"MCQ","C",2],[10,"MCQ","D",2]]
+    },
+    "8": {
+      "papers": ["ME_S2", "MT"],
+      "ga_source_pdf": "pyps/question_papers/ME/ME2021_2.pdf",
+      "ga_keys": [[1,"MCQ","B",1],[2,"MCQ","A",1],[3,"MCQ","A",1],[4,"MCQ","B",1],[5,"MCQ","D",1],[6,"MCQ","C",2],[7,"MCQ","B",2],[8,"MCQ","C",2],[9,"MCQ","B",2],[10,"MCQ","D",2]]
+    }
+  }
+}
