@@ -46,6 +46,26 @@ Build a master PYQ bank (`question-bank/`) for GATE preparation + placement read
 
 ---
 
+## Batching Criteria (How Years Were Grouped)
+
+Batches were grouped by **PDF format, answer-key layout, and extraction difficulty** (cleanest & highest-value first → oldest & trickiest last), *not* chronologically:
+
+| Batch | Years | Basis / Grouping Criteria |
+| :--- | :--- | :--- |
+| **Phase 1** | `2022–2026` | **Newest & cleanest:** true native-text PDFs + separate modern official answer key PDFs (Pattern 4, `0%` OCR). |
+| **Batch A** | `2012, 2013, 2014, 2016, 2018` | **True native-text PDFs** with integrated key tables (our audit found all 112 PDFs had embedded text — zero OCR needed). |
+| **Batch B** | `2020, 2017, 2015` | **Hybrid / image-wrapped PDFs:** question anchors & keys were embedded text, while question bodies were crisp pasted images (needed snapshots + batched OCR; `2015` also embedded green-checkmark icons for MCQs). |
+| **Batch C** | `2021` | **Fully scanned Pattern 4** with separate answer key PDFs — isolated to finish all of Pattern 4 (`2021–2026`) cleanly. |
+| **Batch D** | `2019, 2011, 2010` | **Fully scanned Pattern 3** (`65` Qs, `100` marks, **with GA** — `2019` at beginning with keys; `2010–2011` at **END** without keys). |
+| **Batch E** | `2009, 2008, 2007` | **Fully scanned legacy Patterns 1 & 2** (**no GA**, different counts: `60` Qs in `2009`, `85` Qs in `2007–2008`) — only the `3` CS PDFs processed; `57` non-CS PDFs skipped. |
+
+Rationale:
+1. Lock in the **newest, highest-value, cleanest years first** (`2021–2026`).
+2. Avoid wasting OCR time on years that actually contained embedded text (`2012–2018`).
+3. Build and test each layer incrementally (native parser → integrated keys → snapshots/OCR) and reuse it on harder scans.
+
+---
+
 ## Remaining Work Checklist
 
 - [x] **Phase 0:** Download & organize `2007–2026` QPs (533 PDFs) + `2021–2026` separate keys (201 PDFs) (`723fe30`)
