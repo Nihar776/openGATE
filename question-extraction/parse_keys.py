@@ -34,12 +34,51 @@ class KeyEntry:
     is_mta: bool
     marks: Optional[int]
     source_key_pdf: str
+    nat_ranges: Optional[List[List[float]]] = None
 
     @property
     def correct_options_json(self) -> Optional[str]:
         if not self.correct_options:
             return None
         return json.dumps(self.correct_options)
+
+    @property
+    def nat_ranges_json(self) -> Optional[str]:
+        if self.nat_ranges:
+            return json.dumps(self.nat_ranges)
+        if self.nat_min is not None and self.nat_max is not None:
+            return json.dumps([[self.nat_min, self.nat_max]])
+        return None
+
+
+def parse_nat_ranges(raw: str) -> Optional[List[List[float]]]:
+    """Parse single or disjoint OR NAT ranges like '2 to 2 OR 4 to 4' into [[2.0,2.0],[4.0,4.0]]."""
+    s = re.sub(r"\s+", " ", (raw or "").strip())
+    if not s or "MTA" in s.upper():
+        return None
+    parts = re.split(r"\s+OR\s+", s, flags=re.IGNORECASE)
+    ranges: List[List[float]] = []
+    for part in parts:
+        part = part.strip()
+        m = re.match(r"^([-+]?\d+(?:\.\d+)?)\s*(?:to|TO|–|—)\s*([-+]?\d+(?:\.\d+)?)$", part)
+        if m:
+            lo, hi = float(m.group(1)), float(m.group(2))
+            if lo > hi:
+                lo, hi = hi, lo
+            ranges.append([lo, hi])
+            continue
+        m2 = re.match(r"^([-+]?\d+(?:\.\d+)?)\s+-\s+([-+]?\d+(?:\.\d+)?)$", part)
+        if m2:
+            lo, hi = float(m2.group(1)), float(m2.group(2))
+            if lo > hi:
+                lo, hi = hi, lo
+            ranges.append([lo, hi])
+            continue
+        nums = _NUM_RE.findall(part)
+        if len(nums) == 1:
+            v = float(nums[0])
+            ranges.append([v, v])
+    return ranges or None
 
 
 _LINE_RE = re.compile(
@@ -139,6 +178,7 @@ def _parse_rows_from_tables(pdf_path: Path) -> List[KeyEntry]:
                         marks = int(cells[4]) if cells[4].isdigit() else None
 
                     opts, nmin, nmax, mta = parse_answer_value(q_type, raw_ans)
+                    nranges = parse_nat_ranges(raw_ans) if q_type == "NAT" and not mta else None
                     entries.append(
                         KeyEntry(
                             q_no=q_no,
@@ -152,6 +192,7 @@ def _parse_rows_from_tables(pdf_path: Path) -> List[KeyEntry]:
                             is_mta=mta,
                             marks=marks,
                             source_key_pdf=rel,
+                            nat_ranges=nranges,
                         )
                     )
     return entries
@@ -178,6 +219,7 @@ def _parse_rows_from_text(pdf_path: Path) -> List[KeyEntry]:
                     raw_ans = m.group(5).strip()
                     marks = int(m.group(6))
                     opts, nmin, nmax, mta = parse_answer_value(q_type, raw_ans)
+                    nranges = parse_nat_ranges(raw_ans) if q_type == "NAT" and not mta else None
                     entries.append(
                         KeyEntry(
                             q_no=q_no,
@@ -191,6 +233,7 @@ def _parse_rows_from_text(pdf_path: Path) -> List[KeyEntry]:
                             is_mta=mta,
                             marks=marks,
                             source_key_pdf=rel,
+                            nat_ranges=nranges,
                         )
                     )
                     i += 1
@@ -212,6 +255,7 @@ def _parse_rows_from_text(pdf_path: Path) -> List[KeyEntry]:
                     raw_ans = lines[i + 4].strip()
                     marks = int(lines[i + 5])
                     opts, nmin, nmax, mta = parse_answer_value(q_type, raw_ans)
+                    nranges = parse_nat_ranges(raw_ans) if q_type == "NAT" and not mta else None
                     entries.append(
                         KeyEntry(
                             q_no=q_no,
@@ -225,6 +269,7 @@ def _parse_rows_from_text(pdf_path: Path) -> List[KeyEntry]:
                             is_mta=mta,
                             marks=marks,
                             source_key_pdf=rel,
+                            nat_ranges=nranges,
                         )
                     )
                     i += 6

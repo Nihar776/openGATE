@@ -250,7 +250,7 @@ Note: All the variables are integers.","B4: { 𝑏+ 𝑖 }
 B5: { 𝑐+ 𝑚 }","B4: { 𝑔∗𝑘 }
 B5: { 𝑐+ 𝑚 }","B4: { 𝑔∗𝑘, 𝑏+ 𝑖 }
 B5: { }","B4: { 𝑔∗𝑘 }
-B5: { }",1,diagrams/technical/2026/CS_S1/2026_CS_S1_TECHNICAL_Q42.png,,,,,d5720e84ffe9e2b07c450dbba24675b40afbdafddde611a9bd5b59e6493aa431,pyps/question_papers/CS/2026_CS1.pdf,31,32,1
+B5: { }",0,,,,,,9fe61ffa6b635a45c272dcc7f94023e36ac62e5145a4b52031f6c49eec714baa,pyps/question_papers/CS/2026_CS1.pdf,31,32,1
 TECH_GATE2026_CS_S1_Q43,TECHNICAL,2026,CS,S1,3,43,MCQ,2,"Consider a relational database schema with two relations 𝑅(𝑃, 𝑄) and 𝑆(𝑋, 𝑌).
 Let  𝐸 = {⟨𝑢⟩∣∃𝑣 ∃𝑤  ⟨𝑢, 𝑣⟩∈𝑅 ∧ ⟨𝑣, 𝑤⟩ ∈𝑆}  be a tuple relational calculus
 expression.
@@ -1521,7 +1521,7 @@ TECH_GATE2025_CS_S1_Q27,TECHNICAL,2025,CS,S1,1,27,MSQ,1,"A partial data path of 
 32-bit registers. Which option(s) is/are CORRECT related to arithmetic operations
 using the data path as shown?",The data path can implement arithmetic operations involving two registers.,"The data path can implement arithmetic operations involving one register and one
 immediate value.",The data path can implement arithmetic operations involving two immediate values.,"The data path can only implement arithmetic operations involving one register and
-one immediate value.",1,diagrams/technical/2025/CS_S1/2025_CS_S1_TECHNICAL_Q27.png,,,,,4beb9050e7821f088c08665e8254625ecb9c344c7e0f267cc8130fccf0f6f973,pyps/question_papers/CS/2025_CS1.pdf,27,28,1
+one immediate value.",0,,,,,,433586eb894963b266c31eb2ba4cfe21f7b239b42cee58a82c8b486223b72232,pyps/question_papers/CS/2025_CS1.pdf,27,28,1
 TECH_GATE2025_CS_S1_Q28,TECHNICAL,2025,CS,S1,1,28,MSQ,1,"A regular language 𝐿 is accepted by a non-deterministic finite automaton (NFA)
 with 𝑛 states. Which of the following statement(s) is/are FALSE?",𝐿 may have an accepting NFA with < 𝑛 states.,𝐿 may have an accepting DFA with < 𝑛 states.,There exists a DFA with ≤2𝑛 states that accepts 𝐿.,Every DFA that accepts 𝐿 has > 2𝑛 states.,0,,,,,,c33e51bf65708171389aced5b732235e254812acc3a6845fcf034e34e043b76a,pyps/question_papers/CS/2025_CS1.pdf,28,29,1
 TECH_GATE2025_CS_S1_Q29,TECHNICAL,2025,CS,S1,1,29,NAT,1,"Suppose in a multiprogramming environment, the following C program segment is
@@ -1692,7 +1692,7 @@ into L1 cache. If the data is not found in L1 cache, it goes to L2 cache. If it 
 get the data from L2 cache, it goes to main memory, where the data is definitely
 available. Hit rates and access times of various memory units are shown in the
 figure. The average memory access time in nanoseconds (ns) is ________. (rounded
-off to two decimal places)",,,,,1,diagrams/technical/2025/CS_S1/2025_CS_S1_TECHNICAL_Q53.png,,,,,93d49d044f6e1abb5fd7b2e19d40a8c42da476179858533adfefa6e31ca76f41,pyps/question_papers/CS/2025_CS1.pdf,53,54,1
+off to two decimal places)",,,,,0,,,,,,d4309a6a2ab5d62c501e91383bab051c7eb0a21d044db4dcfcb7194078577cb9,pyps/question_papers/CS/2025_CS1.pdf,53,54,1
 TECH_GATE2025_CS_S1_Q54,TECHNICAL,2025,CS,S1,1,54,NAT,2,"In optimal page replacement algorithm, information about all future page references
 is available to the operating system (OS). A modification of the optimal page
 replacement algorithm is as follows:
@@ -1787,7 +1787,7 @@ A
 TECH_GATE2025_CS_S1_Q60,TECHNICAL,2025,CS,S1,1,60,NAT,2,"Consider the given sequential circuit designed using D-Flip-flops. The circuit is
 initialized with some value (initial state). The number of distinct states the circuit
 will go through before returning back to the initial state is _________ .  (Answer
-in integer)",,,,,1,diagrams/technical/2025/CS_S1/2025_CS_S1_TECHNICAL_Q60.png,,,,,79886f89792755885c425003efb7769d9200f22c3203f4c0a81706a76368199f,pyps/question_papers/CS/2025_CS1.pdf,60,61,1
+in integer)",,,,,0,,,,,,8c702fba96145c7b291c673609c65b97f4a1876058c553e0f6bc619cbee29f5b,pyps/question_papers/CS/2025_CS1.pdf,60,61,1
 TECH_GATE2025_CS_S1_Q61,TECHNICAL,2025,CS,S1,1,61,NAT,2,"#include <stdio.h>
 int foo(int S[],int size){
 if(size == 0) return 0;
@@ -2206,13 +2206,12 @@ Whereas, for the second level (L2) cache, the “hit rate” is 80% and the “m
 penalty” for transferring data from L2 cache to L1 cache is 10 ns. The “miss
 penalty” for the data to be transferred from main memory to L2 cache is 100 ns.
 Then the average memory access time in this system in nanoseconds is
-___________ . (rounded off to one decimal place)
-A 5-stage instruction pipeline has stage delays of 180, 250, 150, 170, and 250,
+___________ . (rounded off to one decimal place)",,,,,0,,,,,,96f91b65ca9af7f21991825398b6f34ea5b1dfa93a6646bb5ebf3c48a0caa72d,pyps/question_papers/CS/2025_CS2.pdf,43,43,1
+TECH_GATE2025_CS_S2_Q56,TECHNICAL,2025,CS,S2,2,56,NAT,2,"A 5-stage instruction pipeline has stage delays of 180, 250, 150, 170, and 250,
 respectively, in nanoseconds. The delay of an inter-stage latch is 10 nanoseconds.
 Assume that there are no pipeline stalls due to branches and other hazards. The time
 taken to process 1000 instructions in microseconds is __________ . (rounded off to
-two decimal places)",,,,,0,,,,,,66ef2aacd5f6aa5b5651bd7aa9ceb12eaa44cef546867bc0d9e480fa472fa56b,pyps/question_papers/CS/2025_CS2.pdf,43,43,1
-TECH_GATE2025_CS_S2_Q56,TECHNICAL,2025,CS,S2,2,56,NAT,2,,,,,,0,,,,,,47c2d626fa3179a3cea11612ed4a79bed4ed1a55c72f7b139625346714cb963b,pyps/question_papers/CS/2025_CS2.pdf,43,43,1
+two decimal places)",,,,,0,,,,,,851536e3397ebd6cb1c2a2c44508decdeaed981d089c56408215202fc7d85722,pyps/question_papers/CS/2025_CS2.pdf,43,43,1
 TECH_GATE2025_CS_S2_Q57,TECHNICAL,2025,CS,S2,2,57,NAT,2,"In a B+- tree where each node can hold at most four key values, a root to leaf path
 consists of the following nodes:
 A = (49, 77, 83, -), B = (7, 19, 33, 44), C = (20*, 22*, 25*, 26*)
@@ -2309,7 +2308,7 @@ The expected length of the subinterval that contains 0.4 is ___________. (rounde
 off to two decimal places)",,,,,0,,,,,,bd1ef652e50684a47749236ddcfef20b30182c06b8f942c884dc3be5b79eb1e4,pyps/question_papers/CS/2025_CS2.pdf,48,48,1
 TECH_GATE2025_DA_Q11,TECHNICAL,2025,DA,,5,11,MCQ,1,"Suppose X and Y are random variables. The conditional expectation of X given Y is
 denoted by E[X|Y ]. Then E[E[X|Y ]] equals",E[X|Y ],"E[X]
-E[Y ]",E[X],E[Y ],1,,,,,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q11_optD.png,0277ff5acf1fff9526b210ea84598a27ab2721682a5c1834da6f88ef21e218c9,pyps/question_papers/DA/DA2025.pdf,10,10,1
+E[Y ]",E[X],E[Y ],0,,,,,,a391825d6a4884b81d58d74f79ed733db8eb147a95a62719532d6e4376de2cdd,pyps/question_papers/DA/DA2025.pdf,10,10,1
 TECH_GATE2025_DA_Q12,TECHNICAL,2025,DA,,5,12,MCQ,1,"The number of additions and multiplications involved in performing Gaussian elimina-
 tion on any n × n upper triangular matrix is of the order",O(n),O(n2),O(n3),O(n4),0,,,,,,784c3950a4b59e46163c313954022c477b1afb7bb6096bfdf62a9651ab4e86ca,pyps/question_papers/DA/DA2025.pdf,10,10,1
 TECH_GATE2025_DA_Q13,TECHNICAL,2025,DA,,5,13,MCQ,1,"The sum of the elements in each row of A ∈Rn×n is 1. If B = A3 −2A2 + A, which
@@ -2319,7 +2318,7 @@ TECH_GATE2025_DA_Q14,TECHNICAL,2025,DA,,5,14,MCQ,1,"Let f(x) = ex −e−x
 , x ∈R. Let f (k)(a) denote the kth derivative of f evaluated at a.
 What is the value of f (10)(0)? (Note: ! denotes factorial)",0,1,"1
 10!","2
-10!",1,,,,,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q14_optD.png,269d02d2d74fe865c0804e2fa71abf4d58c5fd11f51282dcc7b263801976d191,pyps/question_papers/DA/DA2025.pdf,11,11,1
+10!",0,,,,,,1bcdf15f9396171dad3fe668bac3312d4c9c39e0c9b11e37b04da77a6206fce4,pyps/question_papers/DA/DA2025.pdf,11,11,1
 TECH_GATE2025_DA_Q15,TECHNICAL,2025,DA,,5,15,MCQ,1,"Let p and q be any two propositions. Consider the following propositional statements.
 S1 : p →q,
 S2 : ¬p ∧q,
@@ -2341,7 +2340,7 @@ makes cars of a certain model. A tuple in Own speciﬁes that an owner owns the 
 with a given serial number. Keys are underlined; (owner, serial) together
 form key for Own. (▷◁denotes natural join)
 πowner(Own ▷◁(σcolor=“red”(Car ▷◁(σmaker=“ABC”Make))))
-Which one of the following options describes what the above expression computes?","All owners of a red car, a car made by ABC, or a red car made by ABC","All owners of more than one car, where at least one car is red and made by ABC",All owners of a red car made by ABC,All red cars made by ABC,1,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q17.png,,,,,5d4ec60ede7fd5428ed20f876d9441e9c35a3b8798072a75b12e0ae016bfdfff,pyps/question_papers/DA/DA2025.pdf,12,12,1
+Which one of the following options describes what the above expression computes?","All owners of a red car, a car made by ABC, or a red car made by ABC","All owners of more than one car, where at least one car is red and made by ABC",All owners of a red car made by ABC,All red cars made by ABC,0,,,,,,70cceed3b3e82bdc529a6f15fab0a2ccdf216a79c1f38557775a031b4d3c5660,pyps/question_papers/DA/DA2025.pdf,12,12,1
 TECH_GATE2025_DA_Q18,TECHNICAL,2025,DA,,5,18,MCQ,1,"Consider a hash table of size 10 with indices {0, 1, . . . , 9}, with the hash function
 h(x) = 3x (mod 10),
 where linear probing is used to handle collisions. The hash table is initially empty and
@@ -2366,7 +2365,7 @@ FX(x) =
 
 1
 x ≥4
-If the median of X is 3, then what is the value of t?",2,1,−1,0,1,,,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q19_optB.png,,,97afb7b922ac90ed1f365c3086ab8aab55210b8e93e5337e352ec6e0f62ab13c,pyps/question_papers/DA/DA2025.pdf,13,13,1
+If the median of X is 3, then what is the value of t?",2,1,−1,0,0,,,,,,f995a4594bd410c1a05f959e27adc79a3c5cad1d1b0cfc4550123793f75a4483,pyps/question_papers/DA/DA2025.pdf,13,13,1
 TECH_GATE2025_DA_Q20,TECHNICAL,2025,DA,,5,20,MCQ,1,"Let X = aZ + b, where Z is a standard normal random variable, and a, b are two
 unknown constants. It is given that
 E[X] = 1,
@@ -2376,7 +2375,7 @@ where E[X] denotes the expectation of random variable X. The values of a, b are:
 TECH_GATE2025_DA_Q21,TECHNICAL,2025,DA,,5,21,MCQ,1,"It is given that P(X ≥2) = 0.25 for an exponentially distributed random variable X
 with E[X] = 1
 λ, where E[X] denotes the expectation of X. What is the value of λ?
-(ln denotes natural logarithm)",ln 2,ln 4,ln 3,ln 0.25,1,,,,,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q21_optD.png,f587c451c6656a1c3450ae44ed519a6cf97b92bda9d4fbc19d9c5f124e14588b,pyps/question_papers/DA/DA2025.pdf,14,14,1
+(ln denotes natural logarithm)",ln 2,ln 4,ln 3,ln 0.25,0,,,,,,fb5f1e27834777ae3996270d88bfc1a4cef709867435e903082951d70c7c339a,pyps/question_papers/DA/DA2025.pdf,14,14,1
 TECH_GATE2025_DA_Q22,TECHNICAL,2025,DA,,5,22,MCQ,1,"Consider designing a linear classiﬁer
 y = sign(f(x; w, b)),
 f(x; w, b) = w⊤x + b
@@ -2392,7 +2391,7 @@ gets updated to bnew. Consider the case (xn, +1), f(xn; wold, bold) < 0. Then","
 TECH_GATE2025_DA_Q23,TECHNICAL,2025,DA,,5,23,MCQ,1,"Consider the following Python declarations of two lists.
 A=[1,2,3]
 B=[4,5,6]
-Which one of the following statements results in A= [1, 2, 3, 4, 5, 6]?",A.extend(B),A.append(B),A.update(B),A.insert(B),1,,,,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q23_optC.png,,500aae2c671bce01379aa5a8715b99d37c25f8dc51b3181f1c31a492d72630b7,pyps/question_papers/DA/DA2025.pdf,15,15,1
+Which one of the following statements results in A= [1, 2, 3, 4, 5, 6]?",A.extend(B),A.append(B),A.update(B),A.insert(B),0,,,,,,3903a08010523259401603857bc056e11d8931993edff4f5fcac134e4d70ad9b,pyps/question_papers/DA/DA2025.pdf,15,15,1
 TECH_GATE2025_DA_Q24,TECHNICAL,2025,DA,,5,24,MSQ,1,"Consider two functions f : R →R and g : R →(1, ∞). Both functions are differen-
 tiable at a point c. Which of the following functions is/are ALWAYS differentiable at
 c? The symbol · denotes product and the symbol ◦denotes composition of functions.",f ± g,f · g,"f
@@ -2400,7 +2399,7 @@ g",f ◦g + g ◦f,0,,,,,,97b63aac1da80ea1642cc98167ed6c438e968e53d32d344ef411a7
 TECH_GATE2025_DA_Q25,TECHNICAL,2025,DA,,5,25,MSQ,1,Which of the following statements is/are correct?,Rn has a unique set of orthonormal basis vectors,Rn does not have a unique set of orthonormal basis vectors,Linearly independent vectors in Rn are orthonormal,Orthonormal vectors Rn are linearly independent,0,,,,,,c2db7ac7a5a7b6dfeac4a559e7daeb8e263fe76918b46303841e60fe7b71332c,pyps/question_papers/DA/DA2025.pdf,15,16,1
 TECH_GATE2025_DA_Q26,TECHNICAL,2025,DA,,5,26,MSQ,1,Which of the following statements is/are correct in a Bayesian network?,Variable elimination is an approximate inference algorithm,Gibbs sampling is an exact inference algorithm,Variable elimination is used to determine conditional probabilities,Rejection sampling is an approximate inference algorithm,0,,,,,,04b815e5ca3936aeaf20c3a3c3061585f5b10314802bf845831b3f298b716d10,pyps/question_papers/DA/DA2025.pdf,16,16,1
 TECH_GATE2025_DA_Q27,TECHNICAL,2025,DA,,5,27,MSQ,1,"For which of the following inputs does binary search take time O(log n) in the worst
-case?",An array of n integers in any order,A linked list of n integers in any order,An array of n integers in increasing order,A linked list of n integers in increasing order,1,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q27.png,,,,,a38cdd759d5e83dc48d1394fe37cfa99b4a4626282b289d86be232e59e6f8b2a,pyps/question_papers/DA/DA2025.pdf,16,16,1
+case?",An array of n integers in any order,A linked list of n integers in any order,An array of n integers in increasing order,A linked list of n integers in increasing order,0,,,,,,0a5fc28887f8549ed19c89daf42945ac6acf03ee127c982f1ce297937cafb2d2,pyps/question_papers/DA/DA2025.pdf,16,16,1
 TECH_GATE2025_DA_Q28,TECHNICAL,2025,DA,,5,28,MSQ,1,"Let A = In + xx⊤, where In is the n × n identity matrix and x ∈Rn, x⊤x = 1. Which
 of the following options is/are correct?",Rank of A is n,A is invertible,0 is an eigenvalue of A,A−1 has a negative eigenvalue,0,,,,,,96ec221cb6efbc7b9442b48dd5bf3c45ee392e0810bfff5e9ce8a4f29f32c5b9,pyps/question_papers/DA/DA2025.pdf,16,16,1
 TECH_GATE2025_DA_Q29,TECHNICAL,2025,DA,,5,29,MSQ,1,"Suppose that insertion sort is applied to the array [1, 3, 5, 7, 9, 11, x, 15, 13] and it takes
@@ -2416,7 +2415,7 @@ DIS-2(C1, C2) =
 min
 x∈C1, y∈C2
 D(x, y)
-Which of the following statements is/are correct?",Single Linkage Clustering uses DIS-1,Single Linkage Clustering uses DIS-2,Complete Linkage Clustering uses DIS-2,Complete Linkage Clustering uses DIS-1,1,,,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q30_optB.png,,,306f4c9a27263518b70a1487730b30c8a1607d169b0c15c87ce38d4f3a2eede3,pyps/question_papers/DA/DA2025.pdf,17,17,1
+Which of the following statements is/are correct?",Single Linkage Clustering uses DIS-1,Single Linkage Clustering uses DIS-2,Complete Linkage Clustering uses DIS-2,Complete Linkage Clustering uses DIS-1,0,,,,,,d1e65158014e33ba64be8d2682686f3410a1fd838d3e411df0902b9b2bf4bc79,pyps/question_papers/DA/DA2025.pdf,17,17,1
 TECH_GATE2025_DA_Q31,TECHNICAL,2025,DA,,5,31,NAT,1,"There are three boxes containing white balls and black balls.
 Box-1 contains 2 black and 1 white balls.
 Box-2 contains 1 black and 2 white balls.
@@ -2466,7 +2465,7 @@ WHERE L1.amount > (SELECT MAX (L2.amount)
 FROM Loan L2
 WHERE L2.branch name = ’SR Nagar’);
 The number of rows returned by the query is
-(Answer in integer)",,,,,1,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q33.png,,,,,fe10d7150b64bf4acac7347ee8d2668be23bfa91ff54c32faa2c097b3dcfd693,pyps/question_papers/DA/DA2025.pdf,18,18,1
+(Answer in integer)",,,,,0,,,,,,f31aae3eb516b23fd189c5aee8056264e2e8cd1be9b462f692b2d14f9a8227d8,pyps/question_papers/DA/DA2025.pdf,18,18,1
 TECH_GATE2025_DA_Q34,TECHNICAL,2025,DA,,5,34,NAT,1,"Given data {(−1, 1), (2, −5), (3, 5)} of the form (x, y), we ﬁt a model y = wx using
 linear least-squares regression. The optimal value of w is
 (Round off to three decimal places)",,,,,0,,,,,,b6e9c940e14d8a5a89f1abaf92271f66130bd6db07751717e05d6d1309e92dd8,pyps/question_papers/DA/DA2025.pdf,18,18,1
@@ -2485,7 +2484,7 @@ for a speciﬁc feature vector x. The probability of misclassifying x is
 TECH_GATE2025_DA_Q36,TECHNICAL,2025,DA,,5,36,MCQ,2,"Let Y = Z2, Z = X −µ
 σ
 , where X is a normal random variable with mean µ and
-variance σ2. The variance of Y is",1,2,3,4,1,,,,,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q36_optD.png,c974e0bcb1745e02d57f878a6aa7f14262a5467e19aaab9283c213d450c4f658,pyps/question_papers/DA/DA2025.pdf,19,19,1
+variance σ2. The variance of Y is",1,2,3,4,0,,,,,,9ad614521ee6e17d214d03d55dde95441ff3b67ce69e3df00be468d023b0ebd5,pyps/question_papers/DA/DA2025.pdf,19,19,1
 TECH_GATE2025_DA_Q37,TECHNICAL,2025,DA,,5,37,MCQ,2,"Let A ∈Rn×n be such that A3 = A. Which one of the following statements is ALWAYS
 correct?",A is invertible,Determinant of A is 0,The sum of the diagonal elements of A is 1,A and A2 have the same rank,0,,,,,,2d7747d561687503b0adde2640147c588537577c26b7aa3616ecb14e10656ac9,pyps/question_papers/DA/DA2025.pdf,19,19,1
 TECH_GATE2025_DA_Q38,TECHNICAL,2025,DA,,5,38,MCQ,2,"Let {x1, x2, . . . , xn} be a set of linearly independent vectors in Rn. Let the (i, j)-th
@@ -2514,7 +2513,7 @@ FX(x) =
 
 1
 x ≥1
-The value of P(X2 ≤0.25) is",0.625,0.25,0.5,0.5625,1,,,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q39_optB.png,,,09b9f60b80d6bb6bcedfdaafff875c7d3ea2291c410f9dce86402d5c2f9bc072,pyps/question_papers/DA/DA2025.pdf,20,20,1
+The value of P(X2 ≤0.25) is",0.625,0.25,0.5,0.5625,0,,,,,,86e494a379d659e3d797085779823d8e9f92c379ae0e842ab3aeaffc2a0db2cf,pyps/question_papers/DA/DA2025.pdf,20,20,1
 TECH_GATE2025_DA_Q40,TECHNICAL,2025,DA,,5,40,MCQ,2,"A random variable X is said to be distributed as Bernoulli(θ), denoted by X ∼
 Bernoulli(θ), if
 P(X = 1) = θ,
@@ -2544,7 +2543,7 @@ variable with mean
 ln 10, where ln denotes natural logarithm. For any positive integer
 ℓ, one can write the probability of the event Y = ℓas follows
 P(Y = ℓ) = qℓ(1 −q)
-The value of q is",0.1,0.01,0.5,0.434,1,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q41.png,,,,,3dfc3e65eeaa172f434e3d32498b68dc3c2c2237c2450c63f3cc26cf66069ca3,pyps/question_papers/DA/DA2025.pdf,21,22,1
+The value of q is",0.1,0.01,0.5,0.434,0,,,,,,975b77f9ad8d3bbc8fbb8bbcebc19b4e065aa31d7d136be7d1167845c04b9d7b,pyps/question_papers/DA/DA2025.pdf,21,22,1
 TECH_GATE2025_DA_Q42,TECHNICAL,2025,DA,,5,42,MCQ,2,"Consider the neural network shown in the ﬁgure with
 inputs: u, v
 weights: a, b, c, d, e, f
@@ -2572,7 +2571,7 @@ which one of the following is correct?","∂y
 ∂a = 1, ∂y
 ∂f = −1","∂y
 ∂a = 2, ∂y
-∂f = −1",1,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q42.png,,,,,3e6725af71e0779344f01dade157efc14e182e82b6f589cf3f665b7c4d1e696e,pyps/question_papers/DA/DA2025.pdf,22,23,1
+∂f = −1",1,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q42.png,,,,,237d596fd427c02bd8ff2dedb592591cd4c97ad5daa22601f5c5f3faac9efee8,pyps/question_papers/DA/DA2025.pdf,22,23,1
 TECH_GATE2025_DA_Q43,TECHNICAL,2025,DA,,5,43,MCQ,2,"Consider game trees Tree-1 and Tree-2 as shown. The ﬁrst level is a MAX agent and
 the second level is a MIN agent. The value in the square node is the output of the utility
 function.
@@ -2592,7 +2591,7 @@ x
 Tree-1
 Tree-2
 For what ranges of x and y, the right child of node B and the right child of node E will
-be pruned by alpha-beta pruning algorithm?","x ∈[1, ∞) and y ∈(−∞, 2]","x ∈(−∞, 2] and y ∈(−∞, 5]","x ∈(−∞, 2] and y ∈[2, ∞)","x ∈[1, ∞) and y ∈(−∞, 5]",1,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q43.png,,,,,7ac70434444dfbab22e8b13a89bfd71a421d2f6c88eed6d97c1fe2ba82c7d40f,pyps/question_papers/DA/DA2025.pdf,23,24,1
+be pruned by alpha-beta pruning algorithm?","x ∈[1, ∞) and y ∈(−∞, 2]","x ∈(−∞, 2] and y ∈(−∞, 5]","x ∈(−∞, 2] and y ∈[2, ∞)","x ∈[1, ∞) and y ∈(−∞, 5]",1,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q43.png,,,,,cfe5ef44506992571565168dd47ac4d9b428eee39db33b7157f8caf8d3d291f9,pyps/question_papers/DA/DA2025.pdf,23,24,1
 TECH_GATE2025_DA_Q44,TECHNICAL,2025,DA,,5,44,MCQ,2,"The state graph shows the action cost along the edges and the heuristic function h asso-
 ciated with each state.
 h=2
@@ -2616,7 +2615,7 @@ G
 1
 h=6
 Suppose A∗algorithm is applied on this state graph using priority queue to store the
-frontier. In what sequence are the nodes expanded?","S,A,E,C,B,D,G","S,E,A,C,B,D,G","S,A,E,B,C,D,G","S,A,B,E,C,D,G",1,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q44.png,,,,,ef34ba38ecabb07dbf96e8cc0e9d7f4cf347fcbdbb235c9e6039d988ce9646ca,pyps/question_papers/DA/DA2025.pdf,24,24,1
+frontier. In what sequence are the nodes expanded?","S,A,E,C,B,D,G","S,E,A,C,B,D,G","S,A,E,B,C,D,G","S,A,B,E,C,D,G",1,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q44.png,,,,,a1617419912406d61d42826a856b7f6013143ed16507da2856b08057c6bb6668,pyps/question_papers/DA/DA2025.pdf,24,24,1
 TECH_GATE2025_DA_Q45,TECHNICAL,2025,DA,,5,45,MCQ,2,"A random experiment consists of throwing 100 fair dice, each die having six faces
 numbered 1 to 6. An event A represents the set of all outcomes where at least one of
 the dice shows a 1. Then, P(A) =",0,"1
@@ -2631,7 +2630,7 @@ D1 takes 3 values and D2 takes 2 values, and all combinations of these values ar
 in the table Facts. How many tuples are there in the result of the following query?
 SELECT D1, D2, sum(val)
 FROM Facts
-GROUP BY CUBE (D1, D2);",1,6,9,12,1,,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q46_optA.png,,,,d1a7b9d3881d189e7268ef4a42874a4916369ac045736ee93dd254d49850c81c,pyps/question_papers/DA/DA2025.pdf,25,26,1
+GROUP BY CUBE (D1, D2);",1,6,9,12,0,,,,,,941123911ebb05e700af436cc9088cc0aa9c1f1e7c046d1ef5c986bf3b704d47,pyps/question_papers/DA/DA2025.pdf,25,26,1
 TECH_GATE2025_DA_Q47,TECHNICAL,2025,DA,,5,47,MCQ,2,"Consider the following Python code snippet.
 A={""this"",""that""}
 B={""that"",""other""}
@@ -2642,7 +2641,7 @@ A,B,C=A-B,B-C,C-A
 if ""that"" in B:
 A,B,C=C|A,A|B,B|C
 When the above program is executed, at the end, which of the following sets contains
-""this""?",Only A,Only B,Only C,"A, C",1,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q47.png,,,,,7a2a5433bcc656c2d24c649a89e6656eb1d09d9a027f9d8ebec312b3c53714d0,pyps/question_papers/DA/DA2025.pdf,26,26,1
+""this""?",Only A,Only B,Only C,"A, C",0,,,,,,7326b8756ebece1517b8f3c6674bda1666cf18739ad8940a86ad069a9e9f89e0,pyps/question_papers/DA/DA2025.pdf,26,26,1
 TECH_GATE2025_DA_Q48,TECHNICAL,2025,DA,,5,48,MSQ,2,"Which of the following statements is/are correct about the rectiﬁed linear unit (ReLU)
 activation function deﬁned as ReLU(x) = max(x, 0), where x ∈R?",ReLU is continuous everywhere,ReLU is differentiable everywhere,ReLU is not differentiable at x = 0,"ReLU(x) = ReLU(ax), for all a ∈R",0,,,,,,a5629f58722e989bc7db5b20c6b083dbda0f5ffdb82dbbe4b81c048a9f44206d,pyps/question_papers/DA/DA2025.pdf,26,27,1
 TECH_GATE2025_DA_Q49,TECHNICAL,2025,DA,,5,49,MSQ,2,"Consider the function f(x) = x3
@@ -2651,7 +2650,7 @@ TECH_GATE2025_DA_Q49,TECHNICAL,2025,DA,,5,49,MSQ,2,"Consider the function f(x) =
 2 , x ∈[−8, 0]. Which of the
 following statements is/are correct?",The maximum value of f is attained at x = −5,The minimum value of f is attained at x = −2,"The maximum value of f is 133
 2","The minimum value of the derivative of f is attained at x = −7
-2",1,,,,,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q49_optD.png,a9dee8626faef1cf3f850b8bea15f13cd6db3823a1d2963bd284721c09aa39b9,pyps/question_papers/DA/DA2025.pdf,27,27,1
+2",0,,,,,,227a77278abf974b1e393a91a2e6c477d946dfe3dd0c0466ebb7e2aeb5a20208,pyps/question_papers/DA/DA2025.pdf,27,27,1
 TECH_GATE2025_DA_Q50,TECHNICAL,2025,DA,,5,50,MSQ,2,"Let x1, x2, x3, x4, x5 be a system of orthonormal vectors in R10. Consider the matrix
 A = x1x⊤
 1 + . . . + x5x⊤
@@ -2661,7 +2660,7 @@ satisﬁes f ′′(x) > 0 for all x ∈R. Which of the following statements is/
 correct?",f has a local minima,"There does not exist x and y, x̸ = y, such that f ′(x) = f ′(y) = 0",f has at most one global minimum,f has at most one local minimum,0,,,,,,57423418c34c5f44582b61481c9882ae01a33c44e5ffaaaef0b9fccc52969e23,pyps/question_papers/DA/DA2025.pdf,27,28,1
 TECH_GATE2025_DA_Q52,TECHNICAL,2025,DA,,5,52,MSQ,2,"An n × n matrix A with real entries satisﬁes the property: ∥Ax∥2 = ∥x∥2, for all
 x ∈Rn, where ∥· ∥denotes the Euclidean norm. Which of the following statements
-is/are ALWAYS correct?",A must be orthogonal,"A = I, where I denotes the identity matrix, is the only solution",The eigenvalues of A are either +1 or −1,A has full rank,1,,,,,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q52_optD.png,92bdb9937db0db4bcb7e31aa003af977e622dd0e13f1e5a0a234f5db4cf25fbe,pyps/question_papers/DA/DA2025.pdf,28,28,1
+is/are ALWAYS correct?",A must be orthogonal,"A = I, where I denotes the identity matrix, is the only solution",The eigenvalues of A are either +1 or −1,A has full rank,0,,,,,,357e9093031f716f343b94ef118a7be2ef103581bbea19ecd32977a5081af151,pyps/question_papers/DA/DA2025.pdf,28,28,1
 TECH_GATE2025_DA_Q53,TECHNICAL,2025,DA,,5,53,MSQ,2,"Consider designing a linear binary classiﬁer f(x) = sign(w⊤x + b), x ∈R2 on the
 following training data:
 
@@ -2716,7 +2715,7 @@ n
 i=1
 where n is the total number of independent coin tosses.
 Which of the following statements is/are correct?",E[ bp ] = p,"E[ bp ] = p
-n","As n increases, variance of bp decreases",Variance of bp does not depend on n,1,,,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q54_optB.png,,,4899a70a211423f11abcf2a3a4da7807ee43d614ab02c123896c59b4795c6d34,pyps/question_papers/DA/DA2025.pdf,29,29,1
+n","As n increases, variance of bp decreases",Variance of bp does not depend on n,0,,,,,,9cf672e465a96e52d5bcd41f643a814db7c9b073ca81856410ef9d9fcbfb1e00,pyps/question_papers/DA/DA2025.pdf,29,29,1
 TECH_GATE2025_DA_Q55,TECHNICAL,2025,DA,,5,55,MSQ,2,"Consider a two-class problem in Rd with class labels red and green. Let µred and
 µgreen be the means of the two classes. Given test sample x ∈Rd, a classiﬁer calculates
 the squared Euclidean distance (denoted by ∥· ∥2) between x and the means of the two
@@ -2735,13 +2734,13 @@ email VARCHAR(32) PRIMARY KEY,
 phone CHAR(10),
 aadhaar CHAR(12),
 FOREIGN KEY (aadhaar) REFERENCES Person(aadhaar));
-Which of the following statements is/are correct?",aadhaar is a candidate key in the Customer relation,phone can be NULL in the Customer relation,aadhaar is a candidate key in the Person relation,aadhaar can be NULL in the Person relation,1,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q56.png,,,,,8311da95caa7abf690a994333c40acb04fc49ba348a64cf7536f5e564c3a03cd,pyps/question_papers/DA/DA2025.pdf,30,31,1
+Which of the following statements is/are correct?",aadhaar is a candidate key in the Customer relation,phone can be NULL in the Customer relation,aadhaar is a candidate key in the Person relation,aadhaar can be NULL in the Person relation,0,,,,,,81367a1c567002a8985b95edcaf1e09d6dadfac4f869c5bea6d2cf39eb53eb35,pyps/question_papers/DA/DA2025.pdf,30,31,1
 TECH_GATE2025_DA_Q57,TECHNICAL,2025,DA,,5,57,MSQ,2,"Consider a database relation R with attributes ABCDEFG, and having the following
 functional dependencies:
 A →BCEF
 E →DG
 BC →A
-Which of the following statements is/are correct?",A is the only candidate key of R,"A, BC are the candidate keys of R","A, BC, E are the candidate keys of R",Relation R is not in Boyce-Codd Normal Form (BCNF),1,,,,,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q57_optD.png,54bb5429dad7601cd1a1acfd33a8e421dfd290c9e960f1081acbc35ab1e8eaf2,pyps/question_papers/DA/DA2025.pdf,31,31,1
+Which of the following statements is/are correct?",A is the only candidate key of R,"A, BC are the candidate keys of R","A, BC, E are the candidate keys of R",Relation R is not in Boyce-Codd Normal Form (BCNF),0,,,,,,adc775d95b543753ea3d1a43691d40889dc4f04b01d8a8338be95aee9d62b262,pyps/question_papers/DA/DA2025.pdf,31,31,1
 TECH_GATE2025_DA_Q58,TECHNICAL,2025,DA,,5,58,MSQ,2,"Let G be a simple, unweighted, and undirected graph. A subset of the vertices and
 edges of G are shown below.
 a
@@ -2754,7 +2753,7 @@ g
 h
 It is given that a −b −c −d is a shortest path between a and d; e −f −g −h is a
 shortest path between e and h; a −f −c −h is a shortest path between a and h. Which
-of the following is/are NOT the edges of G?","(b, d)","(b, g)","(b, h)","(e, g)",1,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q58.png,,,,,0ff5036ad36704b7392d794eed76be027da586d55598e8ffa609c3fec72e43bc,pyps/question_papers/DA/DA2025.pdf,31,31,1
+of the following is/are NOT the edges of G?","(b, d)","(b, g)","(b, h)","(e, g)",1,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q58.png,,,,,f34c4613df474b316bd9e3fcd63f9e9d87be57956a4376358198a72bec8961ba,pyps/question_papers/DA/DA2025.pdf,31,31,1
 TECH_GATE2025_DA_Q59,TECHNICAL,2025,DA,,5,59,NAT,2,"Let f : R →R be such that |f(x) −f(y)| ≤(x −y)2 for all x, y ∈R. Then
 f(1) −f(0) =
 (Answer in integer)",,,,,0,,,,,,bcb2933391a9e90063eb5533e92bc1513c22f6b771931c6d523bb6e3f4704b07,pyps/question_papers/DA/DA2025.pdf,31,32,1
@@ -2775,7 +2774,7 @@ u⊤x(i)2
  
 =
 i=1
-(Answer in integer)",,,,,1,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q60.png,,,,,79f3bfc3166fbab7f994f60ff1f9e9d41833876fb28c03319376f0bf8690ab03,pyps/question_papers/DA/DA2025.pdf,32,32,1
+(Answer in integer)",,,,,0,,,,,,4c9918ace320823a6710f98b22a2d920a0f21c779d596d12e6f2e4162a5e11d7,pyps/question_papers/DA/DA2025.pdf,32,32,1
 TECH_GATE2025_DA_Q61,TECHNICAL,2025,DA,,5,61,NAT,2,"A bag contains 5 white balls and 10 black balls. In a random experiment, n balls are
 drawn from the bag one at a time with replacement. Let Sn denote the total number of
 black balls drawn in the experiment.
@@ -2841,7 +2840,7 @@ return 2*f((a-1)/2,b)
 return b+f(a-1,b)
 print(f(15,10))
 The value printed by the code snippet is
-(Answer in integer)",,,,,1,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q63.png,,,,,9d70ff586c50ab0730ba1b9989e680880e7ca17b173e87af31beb67b926a3ff3,pyps/question_papers/DA/DA2025.pdf,33,34,1
+(Answer in integer)",,,,,0,,,,,,527dfabd884214ba65480b4183b0f9f2a98ddae3107fec7318467430691e52cf,pyps/question_papers/DA/DA2025.pdf,33,34,1
 TECH_GATE2025_DA_Q64,TECHNICAL,2025,DA,,5,64,NAT,2,"Consider the following pseudocode.
 Create empty stack S
 Set x=0, flag=0, sum=0
@@ -2862,7 +2861,7 @@ Output sum
 The value of
 sum
 output by a program executing the above pseudocode is
-(Answer in integer)",,,,,1,diagrams/technical/2025/DA/2025_DA_TECHNICAL_Q64.png,,,,,fd8918d142a129b64de35b8e10e09ef25bb6b1d80737220e8df3639a7241675a,pyps/question_papers/DA/DA2025.pdf,34,34,1
+(Answer in integer)",,,,,0,,,,,,b1c112b9ae2b9745ee7f6141fae56eb48d667e8bb3f1c274cb1c4adbfab38a50,pyps/question_papers/DA/DA2025.pdf,34,34,1
 TECH_GATE2025_DA_Q65,TECHNICAL,2025,DA,,5,65,NAT,2,"Consider a directed graph G = (V, E), where V = {0, 1, 2, . . . , 100} and
 E = {(i, j) : 0 < j −i ≤2, for all i, j ∈V }. Suppose the adjacency list of each
 vertex is in decreasing order of vertex number, and depth-ﬁrst search (DFS) is per-
@@ -2953,7 +2952,7 @@ Assume that the input to the program from the command line is 1234 followed by
 a newline character. Which one of the following statements is CORRECT?",The program will not terminate,The program will terminate with no output,The program will terminate with 4321 as output,The program will terminate with 1234 as output,0,,,,,,7e58c195d83be5a7cb04ed24f009b1e3954e1f51d6673b7f22f8c654ed7ace7a,pyps/question_papers/CS/2024_CS1.pdf,13,14,1
 TECH_GATE2024_CS_S1_Q20,TECHNICAL,2024,CS,S1,5,20,MCQ,1,"Let S be the specification: ""Instructors teach courses. Students register for courses.
 Courses are allocated classrooms. Instructors guide students."" Which one of the
-following ER diagrams CORRECTLY represents S?",(i),(ii),(iii),(iv),1,diagrams/technical/2024/CS_S1/2024_CS_S1_TECHNICAL_Q20.png,,,,,7226ee0de70095a545b86068be074a40cfab5a2f0d19a19112366149beb1efe5,pyps/question_papers/CS/2024_CS1.pdf,14,15,1
+following ER diagrams CORRECTLY represents S?",(i),(ii),(iii),(iv),0,,,,,,120b36b72c186da576b57374475147afccfc1da6482714c3191af902f93fe8a6,pyps/question_papers/CS/2024_CS1.pdf,14,15,1
 TECH_GATE2024_CS_S1_Q21,TECHNICAL,2024,CS,S1,5,21,MCQ,1,"In a B+ tree, the requirement of at least half-full (50%) node occupancy is relaxed
 for which one of the following cases?",Only the root node,All leaf nodes,All internal nodes,Only the leftmost leaf node,0,,,,,,7198bbf9a1ea9fc42907e0293cea18a3d3e025048f04c1864b3ea8777ce6683a,pyps/question_papers/CS/2024_CS1.pdf,15,15,1
 TECH_GATE2024_CS_S1_Q22,TECHNICAL,2024,CS,S1,5,22,MSQ,1,"Which of the following statements about a relation R in first normal form (1NF)
@@ -5278,7 +5277,7 @@ return 0;
 }","1, 10, 11","1, 10, 14","10, 14, 11","10, 10, 14",0,,,,,,dd1e5c14d659051b578e4e86dc2c906e9b5ad274282ae1a486b4686b0f3dc188,pyps/question_papers/CS/2022_CS.pdf,17,18,1
 TECH_GATE2022_CS_Q22,TECHNICAL,2022,CS,,1,22,MCQ,1,"Consider an enterprise network with two Ethernet segments, a web server and a
 firewall, connected via three routers as shown below.
-What is the number of subnets inside the enterprise network?",3,12,6,8,1,diagrams/technical/2022/CS/2022_CS_TECHNICAL_Q22.png,,,,,1710f7b68a574d6f0f3b666cd21c4467c145d9d0f44dfa701fc7ba24a1e40f5f,pyps/question_papers/CS/2022_CS.pdf,18,19,1
+What is the number of subnets inside the enterprise network?",3,12,6,8,0,,,,,,722db2f2ba297588eda5dc04b6d37a0707d50d9dc6407a1315be2db08cca396d,pyps/question_papers/CS/2022_CS.pdf,18,19,1
 TECH_GATE2022_CS_Q23,TECHNICAL,2022,CS,,1,23,MSQ,1,Which of the following statements is/are TRUE?,Every subset of a recursively enumerable language is recursive.,"If a language L and its complement L are both recursively enumerable, then L
 must be recursive.",Complement of a context-free language must be recursive.,"If
 1L and

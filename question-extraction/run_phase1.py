@@ -454,14 +454,15 @@ def main() -> int:
                 conn.execute(
                     """
                     INSERT OR REPLACE INTO answer_keys
-                        (question_id, correct_options, nat_min, nat_max, is_mta, key_source, is_active, raw_answer_text, source_key_pdf)
-                    VALUES (?, ?, ?, ?, ?, 'final', 1, ?, ?)
+                        (question_id, correct_options, nat_min, nat_max, nat_ranges_json, is_mta, key_source, is_active, raw_answer_text, source_key_pdf)
+                    VALUES (?, ?, ?, ?, ?, ?, 'final', 1, ?, ?)
                     """,
                     (
                         qid,
                         ke.correct_options_json,
                         ke.nat_min,
                         ke.nat_max,
+                        ke.nat_ranges_json,
                         1 if ke.is_mta else 0,
                         ke.raw_answer,
                         rel_key,
@@ -472,8 +473,8 @@ def main() -> int:
                 conn.execute(
                     """
                     INSERT OR REPLACE INTO answer_keys
-                        (question_id, correct_options, nat_min, nat_max, is_mta, key_source, is_active, raw_answer_text, source_key_pdf)
-                    VALUES (?, NULL, NULL, NULL, 0, 'missing', 1, NULL, ?)
+                        (question_id, correct_options, nat_min, nat_max, nat_ranges_json, is_mta, key_source, is_active, raw_answer_text, source_key_pdf)
+                    VALUES (?, NULL, NULL, NULL, NULL, 0, 'missing', 1, NULL, ?)
                     """,
                     (qid, rel_key),
                 )

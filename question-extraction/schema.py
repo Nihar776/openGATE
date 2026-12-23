@@ -78,6 +78,7 @@ CREATE TABLE IF NOT EXISTS answer_keys (
     correct_options     TEXT,         -- JSON array e.g. ["B"] or ["A","C"]; NULL for NAT/MTA
     nat_min             REAL,
     nat_max             REAL,
+    nat_ranges_json     TEXT,         -- JSON list of [min,max] pairs for disjoint OR ranges
     is_mta              INTEGER NOT NULL DEFAULT 0,
     key_source          TEXT NOT NULL CHECK (key_source IN ('final', 'integrated', 'provisional', 'missing')),
     is_active           INTEGER NOT NULL DEFAULT 1,
@@ -132,6 +133,7 @@ SELECT
     a.correct_options,
     a.nat_min,
     a.nat_max,
+    a.nat_ranges_json,
     a.is_mta,
     a.raw_answer_text,
     a.key_source,

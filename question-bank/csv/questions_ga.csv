@@ -20,9 +20,6 @@ them. The minimum number of steps needed to go from the Starting Arrangement
 to the Final Arrangement, as shown in the figure, is ________.",3,6,9,12,1,diagrams/ga/2026/AG/2026_AG_GA_Q05.png,,,,,a58d01a2f78b88b07bf9240af5caa0041a0de341e743f75859c2b842dde1bc98,pyps/question_papers/AG/AG2026.pdf,5,6,10
 GA_2026_S1_433391F6,GA,2026,AG,,1,6,MCQ,2,"Exacerbate : Mitigate :: ___________
 Choose the option with the correct pair of words to fill the blank.",Aggravate : Alleviate,Alleviate : Precipitate,Aggravate : Precipitate,Emancipate : Exonerate,0,,,,,,433391f6706e33d8fbd78b2066072cf5313217c2712db6eb2e6ebe075a7984bc,pyps/question_papers/AG/AG2026.pdf,6,7,10
-GA_2026_S1_0630E343,GA,2026,AG,,1,7,MCQ,2,"A paper shown in Panel I is folded along the dashed lines (- - -) to construct a
-cube. The shaded regions shown in Panel I appear on the outer surface of the cube.
-Referring to cubes shown in Panel II, which one of the options is correct?",Only (i) can correspond to the unfolded cube in Panel I.,Only (ii) can correspond to the unfolded cube in Panel I.,Both (i) and (ii) can correspond to the unfolded cube in Panel I.,Neither (i) nor (ii) can correspond to the unfolded cube in Panel I.,1,diagrams/ga/2026/AG/2026_AG_GA_Q07.png,,,,,0630e3430188d04dcf05b9bfaff61d35056d8739d5d95ee0c8ae0f11e4d4f555,pyps/question_papers/AG/AG2026.pdf,7,8,10
 GA_2026_S1_70A7F8C3,GA,2026,AG,,1,8,MCQ,2,"In a population, patients who have high cholesterol also have high blood-pressure
 (BP). Some patients with high BP also have diabetes. There are no patients who
 have both high cholesterol and diabetes. Furthermore,
@@ -36,13 +33,13 @@ P – I am younger than S.
 Q – I am neither the youngest nor the oldest.
 R – P is older than me.
 Based on these observations, the youngest person is ______.",P,Q,R,S,0,,,,,,0d7be201b36b59f05b4c5c156f6c9874c97be21aa5c3b4f604da873a10be166a,pyps/question_papers/AG/AG2026.pdf,9,10,10
-GA_2026_S1_A0605191,GA,2026,AG,,1,10,MCQ,2,"Circles 𝐶1, 𝐶2, and 𝐶3, with centers 𝑂1, 𝑂2, and 𝑂3 , and radii  𝑟1 , 𝑟2, and  𝑟3,
+GA_2026_S1_69F90D78,GA,2026,AG,,1,10,MCQ,2,"Circles 𝐶1, 𝐶2, and 𝐶3, with centers 𝑂1, 𝑂2, and 𝑂3 , and radii  𝑟1 , 𝑟2, and  𝑟3,
 respectively, touch each other as shown in the following figure. Given 𝑟1 = 2 cm,
 𝑟2 = 1 cm and the angle ∠𝑂1𝑂3𝑂2 is 90°, 𝑟3 = _____ cm.","1
 2 (−3 + √17 )","1
 2 (3 + √17 )","1
 2 (−2 + √17 )","1
-2 (−3 + 2√17 )",1,diagrams/ga/2026/AG/2026_AG_GA_Q10.png,,,,,a0605191190b90c7b714162f205632602115b5f02afadb106199e55fe512bb02,pyps/question_papers/AG/AG2026.pdf,10,11,10
+2 (−3 + 2√17 )",0,,,,,,69f90d78124f533cba085c49176ced75b48abd6aebf86224ea5e4757e40a3b54,pyps/question_papers/AG/AG2026.pdf,10,11,10
 GA_2026_S2_E45E03A0,GA,2026,AE,,2,1,MCQ,1,"“He often _____ the numbers. False claims are not going to help. Honesty _____
 trust”, said the manager.
 Choose the option with the correct order of words to fill the blanks.",exaggerates; engenders,excels; encourages,aggravates; alleviates,diminishes; eliminates,0,,,,,,e45e03a01c348c49f667007ee426e1831f60d9a4595e997626a09206f4050464,pyps/question_papers/AE/AE2026.pdf,1,2,12
@@ -57,9 +54,9 @@ GA_2026_S2_7143EAAD,GA,2026,AE,,2,5,MCQ,1,"In a group of students, 10 students l
 Mathematics nor English. The number of students in the group is ____",18,20,24,32,0,,,,,,7143eaad385b2f44c82f1f5cdf5aa4aec13424518f3fc8495308ab5fa8166df3,pyps/question_papers/AE/AE2026.pdf,4,5,12
 GA_2026_S2_ADAF9E28,GA,2026,AE,,2,6,MCQ,2,"Charity : P :: Retaliation : Q
 Choose the appropriate pair of words P and Q that fit the analogy.",P = Parsimonious; Q = Vengeful,P = Altruistic; Q = Amicable,P = Resentful; Q = Spiteful,P = Magnanimous; Q = Vindictive,0,,,,,,adaf9e28aa4f43c0e1b683b26760febb43f855db0203992268bf2a0c7ef472eb,pyps/question_papers/AE/AE2026.pdf,5,6,12
-GA_2026_S2_9FBF9912,GA,2026,AE,,2,7,MCQ,2,"A paper shown in Panel I is folded along the dashed lines (- - -) to construct a
+GA_2026_S2_CFDD0861,GA,2026,AE,,2,7,MCQ,2,"A paper shown in Panel I is folded along the dashed lines (- - -) to construct a
 cube. The shaded regions shown in Panel I appear on the outer surface of the cube.
-Referring to cubes shown in Panel II, which one of the options is correct?",Only (i) can correspond to the unfolded cube in Panel I.,Only (ii) can correspond to the unfolded cube in Panel I.,Both (i) and (ii) can correspond to the unfolded cube in Panel I.,Neither (i) nor (ii) can correspond to the unfolded cube in Panel I.,1,diagrams/ga/2026/AE/2026_AE_GA_Q07.png,,,,,9fbf9912e85c47c6745bcb0e9ec2827f1b99c7e8dc60cc9b61b714a51b1afa4c,pyps/question_papers/AE/AE2026.pdf,6,7,12
+Referring to cubes shown in Panel II, which one of the options is correct?",Only (i) can correspond to the unfolded cube in Panel I.,Only (ii) can correspond to the unfolded cube in Panel I.,Both (i) and (ii) can correspond to the unfolded cube in Panel I.,Neither (i) nor (ii) can correspond to the unfolded cube in Panel I.,0,,,,,,cfdd086165c91bfccba93c12f925ceb705f76e17d1fb83065be13e04fc2ed3e0,pyps/question_papers/AE/AE2026.pdf,6,7,22
 GA_2026_S2_897FF062,GA,2026,AE,,2,8,MCQ,2,"Consider the cube shown below with its 8 corners labelled a, b, c, d, e, f, g,
 and h. The figure is representative. All corners are to be colored such that any two
 corners that are connected by an edge must be of different colors. The minimum
@@ -116,9 +113,9 @@ Q: Modeling some physical phenomena involves assigning probabilities to
 combinatorial possibilities in order to compute average values of physical
 quantities.
 Based on the passage above, what can be inferred about statements P and Q?",P is False and Q is False,P is False and Q is True,P is True and Q is False,P is True and Q is True,0,,,,,,3dd34949d54d386f6855109faa3d1c61436908e52a3d166a0533ebb436c6a68b,pyps/question_papers/CS/2026_CS1.pdf,5,6,2
-GA_2026_S3_9300B493,GA,2026,CS,S1,3,7,MCQ,2,"In Panel I of the figure below, the front view and top view of a structure are
+GA_2026_S3_5C3EE024,GA,2026,CS,S1,3,7,MCQ,2,"In Panel I of the figure below, the front view and top view of a structure are
 shown. Which one of the 3D structures shown in Panel II possesses the views
-shown in Panel I?",(i),(ii),(iii),(iv),1,diagrams/technical/2026/CS_S1/2026_CS_S1_GA_Q07.png,,,,,9300b493ced7a635630664b654773d98ebbb98827fa3ce71ea79ebbeb01a9e39,pyps/question_papers/CS/2026_CS1.pdf,6,7,2
+shown in Panel I?",(i),(ii),(iii),(iv),0,,,,,,5c3ee024201c68e885bd7c14cf9cfa8087616f1bb8f2aab33c136ba5ee9debd2,pyps/question_papers/CS/2026_CS1.pdf,6,7,2
 GA_2026_S3_14076F22,GA,2026,CS,S1,3,8,MCQ,2,"For positive real numbers 𝑆 and 𝐾, the function 𝐻𝐾(𝑆)  is defined as:
 𝐻𝐾(𝑆) = max(𝑆−𝐾, 0).  The max function is defined as:
 max(𝑎, 𝑏) = {𝑎,
@@ -158,8 +155,8 @@ integer multiple of the number appearing in the first roll is __________","1
 GA_2026_S4_6F96DFEA,GA,2026,CS,S2,4,1,MCQ,1,"Expedite, Hasten, Hurry, __________
 Fill the blank by choosing a word with a meaning similar to that of the words
 given above.",Accelerate,Retard,Provide,Disable,0,,,,,,6f96dfeaf1ff56a2a37c0168cbe9782ee8dca304313a2f83d6ad0a9367c5361f,pyps/question_papers/CS/2026_CS2.pdf,1,2,4
-GA_2026_S4_83906FD6,GA,2026,CS,S2,4,2,MCQ,1,"A black square PQRS has been cut into two parts. One part of it is shown in
-Panel I. Which one of the shapes in Panel II is the other part?",(i),(ii),(iii),(iv),1,diagrams/technical/2026/CS_S2/2026_CS_S2_GA_Q02.png,,,,,83906fd61062e5c1323676f6a89a8fcc1b4d9c163bb27a4619bfb57f99869320,pyps/question_papers/CS/2026_CS2.pdf,2,3,4
+GA_2026_S4_E72BEB32,GA,2026,CS,S2,4,2,MCQ,1,"A black square PQRS has been cut into two parts. One part of it is shown in
+Panel I. Which one of the shapes in Panel II is the other part?",(i),(ii),(iii),(iv),0,,,,,,e72beb323ebc8c2576c3e707f126bae8e50725115aa5c1c40c3a460263a842cf,pyps/question_papers/CS/2026_CS2.pdf,2,3,4
 GA_2026_S4_2EF72B99,GA,2026,CS,S2,4,3,MCQ,1,"A day can only be cloudy or sunny. The probability of a day being cloudy is 0.5,
 independent of the condition on other days. What is the probability that in any
 given four days, there will be three cloudy days and one sunny day?",1/4,3/4,2/3,3/8,0,,,,,,2ef72b99f80ddb7fe5c139eaa88a8ca46a005a5cef0d24d5700e74fea6aeec9a,pyps/question_papers/CS/2026_CS2.pdf,3,4,4
@@ -173,8 +170,8 @@ true?",Peacocks dance only when it is raining.,"When peacocks dance, it is raini
 GA_2026_S4_76064FCB,GA,2026,CS,S2,4,6,MCQ,2,"Water : P :: Food : Q
 Choose the P and Q combination from the options below to form a meaningful
 analogy.",P = Thirst; Q = Hunger,P = Drink; Q = Hunger,P = Thirst; Q = Satiated,P = Wet; Q = Critic,0,,,,,,76064fcb049150b7d88b25b2c770733404d06f838fd7fe2d9baa1c4895658455,pyps/question_papers/CS/2026_CS2.pdf,5,6,4
-GA_2026_S4_F26929B6,GA,2026,CS,S2,4,7,MCQ,2,"Two tiles are missing in Panel I. Which one of the options in Panel II is the
-appropriate choice for the missing tiles?",(i),(ii),(iii),(iv),1,diagrams/technical/2026/CS_S2/2026_CS_S2_GA_Q07.png,,,,,f26929b686e02042d7f58fadfc858d0fb9b16862ab9f76117c2e5c1e6ad142e7,pyps/question_papers/CS/2026_CS2.pdf,6,7,4
+GA_2026_S4_7207A961,GA,2026,CS,S2,4,7,MCQ,2,"Two tiles are missing in Panel I. Which one of the options in Panel II is the
+appropriate choice for the missing tiles?",(i),(ii),(iii),(iv),0,,,,,,7207a9610b5aff66cad42f50e42a0cbb33573f1900328df71f3be4db96dd026a,pyps/question_papers/CS/2026_CS2.pdf,6,7,4
 GA_2026_S4_3E993711,GA,2026,CS,S2,4,8,MCQ,2,"Figures (i) and (ii) represent intercity highway systems. The black dots represent
 cities and the line segments between them represent intercity highways.
 A salesperson needs to make a trip. She needs to start from a city, visit each of the
@@ -318,25 +315,25 @@ P
 Q
 R
 S",P,Q,R,S,1,diagrams/ga/2026/BM/2026_BM_GA_Q10.png,,,,,297748c079db6ba0d80e5bc35b2a0f2206820aa2388197a9f08c2c7c99c9598c,pyps/question_papers/BM/BM2026.pdf,10,11,4
-GA_2026_S7_4CE78B66,GA,2026,EC,,7,1,MCQ,1,"Among the following options, the antonym of the word ‘nocturnal’ is _________.",normal,diurnal,abnormal,exceptional,1,diagrams/ga/2026/EC/2026_EC_GA_Q01.png,,,,,4ce78b66257fea935908b22cef5fd5a7d3507f977cd557dd4ad11eda04f34136,pyps/question_papers/EC/EC2026.pdf,1,2,1
-GA_2026_S7_7D8DECB5,GA,2026,EC,,7,2,MCQ,1,"The statements (S1), (S2), and (S3) pertain to the scores obtained by students in
+GA_2026_S7_903775C5,GA,2026,EC,,7,1,MCQ,1,"Among the following options, the antonym of the word ‘nocturnal’ is _________.",normal,diurnal,abnormal,exceptional,0,,,,,,903775c540b8dcaa056b01a65a653eaf4300de2f1a1f85e63b6e479fc5cf30d5,pyps/question_papers/EC/EC2026.pdf,1,2,1
+GA_2026_S7_8CC7A775,GA,2026,EC,,7,2,MCQ,1,"The statements (S1), (S2), and (S3) pertain to the scores obtained by students in
 an exam. The maximum possible marks in the exam is 150.
 (S1) The highest score is 100.
 (S2) The fourth highest score is 76.
 (S3) There are at least four students whose scores are within 25 of each other.
-Which one of the following options is necessarily correct?",(S1) and (S2) together imply (S3),(S1) and (S3) together imply (S2),(S2) and (S3) together imply (S1),(S1) implies (S3),1,diagrams/ga/2026/EC/2026_EC_GA_Q02.png,,,,,7d8decb53d5244ff75f05f4f2c010b1c60365c400e525cfdefdc150610aa861a,pyps/question_papers/EC/EC2026.pdf,2,3,1
-GA_2026_S7_349E7657,GA,2026,EC,,7,3,MCQ,1,"The figure below has exactly three intersecting line segments with a rectangular
+Which one of the following options is necessarily correct?",(S1) and (S2) together imply (S3),(S1) and (S3) together imply (S2),(S2) and (S3) together imply (S1),(S1) implies (S3),0,,,,,,8cc7a7755551886c865f93daaa4651b0512fc9d116143e912c586197fed10623,pyps/question_papers/EC/EC2026.pdf,2,3,1
+GA_2026_S7_14938B90,GA,2026,EC,,7,3,MCQ,1,"The figure below has exactly three intersecting line segments with a rectangular
 portion WXYZ missing. Which one of the following options P, Q, R, and S is the
 missing portion WXYZ?
 P
 Q
 R
-S",P,Q,R,S,1,diagrams/ga/2026/EC/2026_EC_GA_Q03.png,,,,,349e7657a9a13cef1d3519fc8c77d10a1fe135b18cf3a43f4849730bf7f5b215,pyps/question_papers/EC/EC2026.pdf,3,4,1
-GA_2026_S7_443B1E5F,GA,2026,EC,,7,4,MCQ,1,"Real numbers 𝑦, 𝑝, and 𝑛 (all greater than 1) satisfy
+S",P,Q,R,S,1,diagrams/ga/2026/EC/2026_EC_GA_Q03.png,,,,,14938b90c56cc932a2536c93d2745ca1815c4c0874de56191cb3cdf26cc1e017,pyps/question_papers/EC/EC2026.pdf,3,4,1
+GA_2026_S7_45C6B8A6,GA,2026,EC,,7,4,MCQ,1,"Real numbers 𝑦, 𝑝, and 𝑛 (all greater than 1) satisfy
 (log𝑝1/𝑛𝑦)(log𝑦1/𝑛𝑝) = 16,
 where the logarithms are taken to the bases 𝑝1/𝑛 and 𝑦1/𝑛.
-The value of 𝑛 is ________",2,4,8,16,1,diagrams/ga/2026/EC/2026_EC_GA_Q04.png,,,,,443b1e5f3dc0804d01c52055ba65695774e6c7bfb9e65bc0a345b91b3dc91590,pyps/question_papers/EC/EC2026.pdf,4,5,1
-GA_2026_S7_56A5CD74,GA,2026,EC,,7,5,MCQ,1,"The following observation is made about the scores obtained by 100 students in an
+The value of 𝑛 is ________",2,4,8,16,0,,,,,,45c6b8a6f515f1e6bee09eabf5eb36362d455fa0ac23cbf2b9eaa98d195a0df8,pyps/question_papers/EC/EC2026.pdf,4,5,1
+GA_2026_S7_6AA42CE5,GA,2026,EC,,7,5,MCQ,1,"The following observation is made about the scores obtained by 100 students in an
 exam:
 ‘For each student, there exists another student in the class such that their scores are
 at most ten marks away.’
@@ -344,15 +341,15 @@ If the above statement is false, which one of the following statements is necess
 true?","For each student, the scores of all the other students are more than 10 marks away.","There exists at least one student in the class for whom the scores of all the other
 students are more than 10 marks away.","There is exactly one student in the class for whom the scores of some students are
 more than 10 marks away.","For each student, the score of exactly one other student is more than 10 marks
-away.",1,diagrams/ga/2026/EC/2026_EC_GA_Q05.png,,,,,56a5cd7474785991fba9e819b8ff5287a881effe9f3d8064ef5a2f28cddce192,pyps/question_papers/EC/EC2026.pdf,5,6,1
-GA_2026_S7_EB6443BF,GA,2026,EC,,7,6,MCQ,2,"Each one of the following clues contains a keyword that is partially filled.
+away.",0,,,,,,6aa42ce5c4f8f21e430654a7d399c7049631e4bfadb759fd635adde4165cc8b8,pyps/question_papers/EC/EC2026.pdf,5,6,1
+GA_2026_S7_C728CFAD,GA,2026,EC,,7,6,MCQ,2,"Each one of the following clues contains a keyword that is partially filled.
 Clue 1: Synonym of recognize (8 letters): _ D _ NT_ FY
 Clue 2: A story long enough to fill a book (5 letters): _ _ _ EL
 Clue 3: Two of something (6 letters): _ _ _ PLE
 Clue 4: A fraction of something, split equally into two parts (4 letters): _ _ _ F
 The first letter of each of the keywords can be rearranged to form a four-letter
 word.
-Which one of the options below is a possible choice for the four-letter word?",CHIN,COIN,ITCH,NOSE,1,diagrams/ga/2026/EC/2026_EC_GA_Q06.png,,,,diagrams/ga/2026/EC/2026_EC_GA_Q06_optD.png,eb6443bfd690a16865ce8695e0ed9e3c6e52c75343140d6ec2fabf48135839d8,pyps/question_papers/EC/EC2026.pdf,6,7,1
+Which one of the options below is a possible choice for the four-letter word?",CHIN,COIN,ITCH,NOSE,0,,,,,,c728cfad78cd9648bc378678ceee272e1a4052e5be3f928e41254afcbe38d629,pyps/question_papers/EC/EC2026.pdf,6,7,1
 GA_2026_S7_E34AF136,GA,2026,EC,,7,7,MCQ,2,"Three children P, Q, R and two grown-ups X, Y play a badminton doubles
 tournament. X and Y are parents to two of the children playing. The child of X is
 not the same as the child of Y. Exactly one of the children does not have a parent
@@ -375,9 +372,9 @@ MATCH 3
 R and X
 Q and Y
 Which one of the following options is correct?",P does not have any parent playing,Q does not have any parent playing,R does not have any parent playing,X does not have a child playing,0,,,,,,e34af1369ba9dcfbd84a95902e72b74ae11c9ee20d4481af152da2b559ea429f,pyps/question_papers/EC/EC2026.pdf,7,8,1
-GA_2026_S7_0E3A713A,GA,2026,EC,,7,8,MCQ,2,"Let 𝑃𝑘 represent the perimeter of a square with sides of length 𝑘. The value of the
-expression 𝑃1 + 𝑃2 + 𝑃3 + ⋯+ 𝑃10 is __________",55,110,220,440,1,diagrams/ga/2026/EC/2026_EC_GA_Q08.png,,,,,0e3a713a1ff54bdc2f627b91dd20b77e56ce874f6c1d2e1014baa08bcc7835bf,pyps/question_papers/EC/EC2026.pdf,8,9,1
-GA_2026_S7_4AB159D7,GA,2026,EC,,7,9,MCQ,2,"The city of Atlantis was crafted by the God of the seas, Poseidon. It was made
+GA_2026_S7_2535E9E3,GA,2026,EC,,7,8,MCQ,2,"Let 𝑃𝑘 represent the perimeter of a square with sides of length 𝑘. The value of the
+expression 𝑃1 + 𝑃2 + 𝑃3 + ⋯+ 𝑃10 is __________",55,110,220,440,0,,,,,,2535e9e34bb08c1f7294d378bc128030a8b44b15169640d9e624d41bba0c0768,pyps/question_papers/EC/EC2026.pdf,8,9,1
+GA_2026_S7_D2824A66,GA,2026,EC,,7,9,MCQ,2,"The city of Atlantis was crafted by the God of the seas, Poseidon. It was made
 of alternating concentric circular rings of land (shaded) and water (not shaded)
 as represented in the figure (not to scale). The radius of Inner Island was
 2.5 stades (a unit of length used in ancient Greece). The water surrounding
@@ -386,13 +383,13 @@ of alternating rings of land and water. The first pair of land and water was two
 stades wide each (lengths BC and CD), and the outer pair is three stades wide
 each (lengths DE and EF).
 The ratio of the surface area of the land to that of the water in the city of Atlantis
-is _________ (round off to two decimal places).",0.45,0.60,0.75,0.90,1,diagrams/ga/2026/EC/2026_EC_GA_Q09.png,,,,,4ab159d781465f16c5ace2865898666db90de78fd3d960d6e18311d633c171bc,pyps/question_papers/EC/EC2026.pdf,9,10,1
-GA_2026_S7_3DE15D1D,GA,2026,EC,,7,10,MCQ,2,"If
+is _________ (round off to two decimal places).",0.45,0.60,0.75,0.90,0,,,,,,d2824a66581b42ac43424062f495bb46240c834c49dcc584d3f41008cb0e931b,pyps/question_papers/EC/EC2026.pdf,9,10,1
+GA_2026_S7_797A4105,GA,2026,EC,,7,10,MCQ,2,"If
 Then
 P
 Q
 R
-S",P,Q,R,S,1,diagrams/ga/2026/EC/2026_EC_GA_Q10.png,,,,,3de15d1dc2d26217ac7586c84121a1ae67f39c7e6bae65dfa24dd63e7da237de,pyps/question_papers/EC/EC2026.pdf,10,11,1
+S",P,Q,R,S,1,diagrams/ga/2026/EC/2026_EC_GA_Q10.png,,,,,797a4105f6527173aa906eee7b013fa14bfa065920f7fb424498ae44bf755681,pyps/question_papers/EC/EC2026.pdf,10,11,1
 GA_2026_S8_E5F72BAB,GA,2026,DA,,8,1,MCQ,1,"Verbosity : Brevity :: Insolence :___________
 Choose the word that best fills the blank.",Innocence,Respect,Solace,Wealth,0,,,,,,e5f72bab94a4ea1d714817344f7f7d46ae553411bae2680ca638dc47dbb5f0bd,pyps/question_papers/DA/DA2026.pdf,1,1,2
 GA_2026_S8_761CF133,GA,2026,DA,,8,2,MCQ,1,"The product of the digits of a three-digit number is 70. The sum of the digits of
@@ -738,13 +735,13 @@ Note: The figure shown is representative.","The shaded area is
 9 times the area of the semicircle with the diameter PS.","The shaded area is
 14
 25 times the area of the semicircle with the diameter PQ.",1,diagrams/ga/2025/EE/2025_EE_GA_Q10.png,,,,,a18a962bc10c0a2afd07182d75d707c1ffb4fa47200390a6cef8592690bbdc10,pyps/question_papers/EE/EE2025.pdf,10,11,1
-GA_2025_S5_4F5205F6,GA,2025,DA,,5,1,MCQ,1,"Courage : Bravery :: Yearning : __________
-Select the most appropriate option to complete the analogy.",Longing,Yelling,Yawning,Glaring,1,,,,diagrams/technical/2025/DA/2025_DA_GA_Q01_optC.png,,4f5205f61e7be4d7aa052ceec4a6062c798760dea5dce2f602b887c19f675242,pyps/question_papers/DA/DA2025.pdf,1,1,5
+GA_2025_S5_A4F24A32,GA,2025,DA,,5,1,MCQ,1,"Courage : Bravery :: Yearning : __________
+Select the most appropriate option to complete the analogy.",Longing,Yelling,Yawning,Glaring,0,,,,,,a4f24a32eaa52233f4bc5ab3dc0cd6f38ab1bf52ed724db2d646695b63f19792,pyps/question_papers/DA/DA2025.pdf,1,1,5
 GA_2025_S5_11B34BA7,GA,2025,DA,,5,2,MCQ,1,"We __________ tennis in the lawn when it suddenly started to rain.
 Select the most appropriate option to complete the above sentence.",have been playing,had been playing,would have been playing,could be playing,0,,,,,,11b34ba74e604461ba369aff9709166eef1d97ed27f730bc8334cad5f61b2cda,pyps/question_papers/DA/DA2025.pdf,1,2,5
-GA_2025_S5_C14E2E00,GA,2025,DA,,5,3,MCQ,1,"A 4 × 4 digital image has pixel intensities (𝑈) as shown in the figure. The number of
-pixels with 𝑈≤4 is:",3,8,11,9,1,diagrams/technical/2025/DA/2025_DA_GA_Q03.png,diagrams/technical/2025/DA/2025_DA_GA_Q03_optA.png,,,,c14e2e00c128ef6662db707966c7c573995f5544c9f9ff97cc2a7db73adb8ba3,pyps/question_papers/DA/DA2025.pdf,2,3,5
-GA_2025_S5_3C5253F6,GA,2025,DA,,5,4,MCQ,1,"In the given figure, the numbers associated with the rectangle, triangle, and ellipse
+GA_2025_S5_A038773E,GA,2025,DA,,5,3,MCQ,1,"A 4 × 4 digital image has pixel intensities (𝑈) as shown in the figure. The number of
+pixels with 𝑈≤4 is:",3,8,11,9,1,diagrams/technical/2025/DA/2025_DA_GA_Q03.png,,,,,a038773e443f5fabf62e866b1b368c0e1f5829518fdaff2d040f018a6efc33b3,pyps/question_papers/DA/DA2025.pdf,2,3,5
+GA_2025_S5_50D72A28,GA,2025,DA,,5,4,MCQ,1,"In the given figure, the numbers associated with the rectangle, triangle, and ellipse
 are 1, 2, and 3, respectively. Which one among the given options is the most
 appropriate combination of P, Q, and R ?
 2
@@ -753,10 +750,10 @@ R
 Q
 1
 P
-3",P = 6; Q = 5; R = 3,P = 5; Q = 6; R = 3,P = 3; Q = 6; R = 6,P = 5; Q = 3; R = 6,1,diagrams/technical/2025/DA/2025_DA_GA_Q04.png,,,,,3c5253f613e6ebda1d7ee44bc5c326f31886cd4e8d5c36253844cea93f4f1a23,pyps/question_papers/DA/DA2025.pdf,3,4,5
-GA_2025_S5_09E6B924,GA,2025,DA,,5,5,MCQ,1,"A rectangle has a length L and a width W, where L > W. If the width, W, is increased
-by 10%, which one of the following statements is correct for all values of L and W?",Perimeter increases by 10%.,Length of the diagonals increases by 10%.,Area increases by 10%.,The rectangle becomes a square.,1,,,,,diagrams/technical/2025/DA/2025_DA_GA_Q05_optD.png,09e6b924abe4b043db229c5a4449c581840578b9f0c03cf5d112f11d6ab4c8ec,pyps/question_papers/DA/DA2025.pdf,4,5,5
-GA_2025_S5_37692DF7,GA,2025,DA,,5,6,MCQ,2,"Column-I has statements made by Shanthala; and, Column-II has responses given
+3",P = 6; Q = 5; R = 3,P = 5; Q = 6; R = 3,P = 3; Q = 6; R = 6,P = 5; Q = 3; R = 6,0,,,,,,50d72a285c2eca2c38ca2b339fa9cd08e2fc1ab57c1c7eefe9dee2e67d8fecde,pyps/question_papers/DA/DA2025.pdf,3,4,5
+GA_2025_S5_DA5FD074,GA,2025,DA,,5,5,MCQ,1,"A rectangle has a length L and a width W, where L > W. If the width, W, is increased
+by 10%, which one of the following statements is correct for all values of L and W?",Perimeter increases by 10%.,Length of the diagonals increases by 10%.,Area increases by 10%.,The rectangle becomes a square.,0,,,,,,da5fd07441ce93dc540b33f0713ad80c32340c59c068be541ebd61db5858c8ab,pyps/question_papers/DA/DA2025.pdf,4,5,5
+GA_2025_S5_B54F59F4,GA,2025,DA,,5,6,MCQ,2,"Column-I has statements made by Shanthala; and, Column-II has responses given
 by Kanishk.
 Column-I
 Column-II
@@ -775,25 +772,25 @@ I don’t know what this word
 means.
 4.  Don’t worry, I will take it up with
 your teacher.
-Identify the option that has the correct match between Column-I and Column-II.",P – 2; Q – 3; R – 1; S – 4,P – 3; Q – 4; R – 1; S – 2,P – 4; Q – 1; R – 2; S – 3,P – 1; Q – 2; R – 4; S – 3,1,diagrams/technical/2025/DA/2025_DA_GA_Q06.png,,,,,37692df7f03c25ed3ac58301143c4f112916b8455ca36dcf8e6b82e449b24c02,pyps/question_papers/DA/DA2025.pdf,5,6,5
-GA_2025_S5_05C0B0ED,GA,2025,DA,,5,7,MCQ,2,"Weight of a person can be expressed as a function of their age. The function usually
+Identify the option that has the correct match between Column-I and Column-II.",P – 2; Q – 3; R – 1; S – 4,P – 3; Q – 4; R – 1; S – 2,P – 4; Q – 1; R – 2; S – 3,P – 1; Q – 2; R – 4; S – 3,0,,,,,,b54f59f4d5f1acf6b6808ed4b6c04959b3ca79ebd50072510f6394e26b5a9ecc,pyps/question_papers/DA/DA2025.pdf,5,6,5
+GA_2025_S5_2602D0F8,GA,2025,DA,,5,7,MCQ,2,"Weight of a person can be expressed as a function of their age. The function usually
 varies from person to person. Suppose this function is identical for two brothers,
 and it monotonically increases till the age of 50 years and then it monotonically
 decreases. Let 𝑎1 and 𝑎2 (in years) denote the ages of the brothers and 𝑎1 < 𝑎2.
 Which one of the following statements is correct about their age on the day when
-they attain the same weight?",𝑎1 < 𝑎2 < 50,𝑎1 < 50 < 𝑎2,50 < 𝑎1 < 𝑎2,Either 𝑎1 = 50 or 𝑎2 = 50,1,,,,diagrams/technical/2025/DA/2025_DA_GA_Q07_optC.png,,05c0b0edb9a74f11462e0e8e4bb868a8521b9587688b4c2ebb80c6a6b765f214,pyps/question_papers/DA/DA2025.pdf,6,7,5
-GA_2025_S5_CA4CD6CF,GA,2025,DA,,5,8,MCQ,2,"A regular dodecagon (12-sided regular polygon) is inscribed in a circle of radius r
+they attain the same weight?",𝑎1 < 𝑎2 < 50,𝑎1 < 50 < 𝑎2,50 < 𝑎1 < 𝑎2,Either 𝑎1 = 50 or 𝑎2 = 50,0,,,,,,2602d0f8b02defa1e595b731110a41460c44091f800447191b99ac23787966ad,pyps/question_papers/DA/DA2025.pdf,6,7,5
+GA_2025_S5_B899B866,GA,2025,DA,,5,8,MCQ,2,"A regular dodecagon (12-sided regular polygon) is inscribed in a circle of radius r
 cm as shown in the figure. The side of the dodecagon is d cm. All the triangles
 (numbered 1 to 12) in the figure are used to form squares of side r cm and each
 numbered triangle is used only once to form a square.
 The number of squares that can be formed and the number of triangles required to
 form each square, respectively, are:
-Note: The figure shown is representative.",3; 4,4; 3,3; 3,3; 2,1,diagrams/technical/2025/DA/2025_DA_GA_Q08.png,,,,,ca4cd6cf9e6069d398bf28fc555fef58c9f3eb29d131d73aa59c917fe1724f0b,pyps/question_papers/DA/DA2025.pdf,7,8,5
-GA_2025_S5_B523F60A,GA,2025,DA,,5,9,MCQ,2,"2𝑥2
+Note: The figure shown is representative.",3; 4,4; 3,3; 3,3; 2,1,diagrams/technical/2025/DA/2025_DA_GA_Q08.png,,,,,b899b8666ca60b4f4ace74415514c784bfe0fc7b4bdd9d4bec1fdedc373126f9,pyps/question_papers/DA/DA2025.pdf,7,8,5
+GA_2025_S5_13D40F8D,GA,2025,DA,,5,9,MCQ,2,"2𝑥2
 If a real variable 𝑥 satisfies 3𝑥2
 (2𝑥)2 is:
-= 27 × 9𝑥, then the value of",2−1,20,23,215,1,,,,,diagrams/technical/2025/DA/2025_DA_GA_Q09_optD.png,b523f60a646c727d8d6111f7b4ff4d2747cc922d6f2d6b59182f2de12894a476,pyps/question_papers/DA/DA2025.pdf,8,9,5
-GA_2025_S5_B7358661,GA,2025,DA,,5,10,MCQ,2,"The number of patients per shift (𝑋) consulting Dr. Gita in her past 100 shifts is
+= 27 × 9𝑥, then the value of",2−1,20,23,215,0,,,,,,13d40f8df4239e865b790072805aaf2b6ac93dd058d2d0bec16326571de0580b,pyps/question_papers/DA/DA2025.pdf,8,9,5
+GA_2025_S5_96F7B615,GA,2025,DA,,5,10,MCQ,2,"The number of patients per shift (𝑋) consulting Dr. Gita in her past 100 shifts is
 shown in the figure. If the amount she earns is ₹ 1000(𝑋−0.2), what is the average
 amount (in ₹) she has earned per shift in the past 100 shifts?
 Note: The figure shown is representative.
@@ -812,7 +809,7 @@ Number of shifts
 6
 7
 8
-Number of patients per shift (X)","6,100","6,300","6,000","6,500",1,diagrams/technical/2025/DA/2025_DA_GA_Q10.png,,,,,b735866184ea3156953adf971433a41fdbad4d37fb37daa3a93bce45a6afddc3,pyps/question_papers/DA/DA2025.pdf,9,10,5
+Number of patients per shift (X)","6,100","6,300","6,000","6,500",0,,,,,,96f7b615ce27392d87059c1bef76e1d9b784f1426fcda2d14594caed697d5103,pyps/question_papers/DA/DA2025.pdf,9,10,5
 GA_2025_S6_00FDB08B,GA,2025,BM,,6,1,MCQ,1,"Here are two analogous groups, Group-I and Group-II, that list words in their
 decreasing order of intensity. Identify the missing word in Group-II.
 Group-I:     Abuse → Insult → Ridicule
@@ -1608,11 +1605,11 @@ Q: Shifu said, “Surely my running away from the bull is also an illusion.”
 R: Shifu once proclaimed that all life is illusion.
 S:
 One day, when a bull gave him chase, Shifu began running for his life.",SPRQ,SRPQ,RSPQ,RPQS,0,,,,,,68f787958b99f7c375bf6c11144b65f83815715e9640efb6d9828943c717abb8,pyps/question_papers/EC/EC2024.pdf,5,6,1
-GA_2024_S7_A231FC4B,GA,2024,EC,,7,7,MCQ,2,"Four identical cylindrical chalk-sticks, each of radius 𝑟 = 0.5 cm and length
+GA_2024_S7_BAF0E586,GA,2024,EC,,7,7,MCQ,2,"Four identical cylindrical chalk-sticks, each of radius 𝑟 = 0.5 cm and length
 𝑙 = 10 cm, are bound tightly together using a duct tape as shown in the following
 figure.
 The width of the duct tape is equal to the length of the chalk-stick. The area (in cm2)
-of the duct tape required to wrap the bundle of chalk-sticks once, is",20 (4 + 𝜋),20 (8 + 𝜋),10 (8 + 𝜋),10 (4 + 𝜋),1,diagrams/ga/2024/EC/2024_EC_GA_Q07.png,,,,,a231fc4bb43065f9dd8fdb48a5dfcdd68df915a694b0cfb1f9d864ca278c3f37,pyps/question_papers/EC/EC2024.pdf,6,7,1
+of the duct tape required to wrap the bundle of chalk-sticks once, is",20 (4 + 𝜋),20 (8 + 𝜋),10 (8 + 𝜋),10 (4 + 𝜋),1,diagrams/ga/2024/EC/2024_EC_GA_Q07.png,,,,,baf0e586cf57d45bd3e3ec982704a209fe0bd9a984357bbcf9971056d808c551,pyps/question_papers/EC/EC2024.pdf,6,7,1
 GA_2024_S7_5A5C9550,GA,2024,EC,,7,8,MCQ,2,"The bar chart shows the data for the percentage of population falling into different
 categories based on Body Mass Index (BMI) in 2003 and 2023.
 2023
@@ -1872,11 +1869,11 @@ kitchen.
 I decided I would rather wander down the passage.","(iv), (i), (iii), (ii)","(iii), (i), (ii), (iv)","(ii), (i), (iv), (iii)","(i), (iii), (ii), (iv)",0,,,,,,0d4ff10e2423c59ffa3c8a51ef4cbbaf97fe0276e4bed071fd300bcc0274a866,pyps/question_papers/AR/AR2023.pdf,7,8,2
 GA_2023_S2_17F1754A,GA,2023,AR,,2,9,MCQ,2,"How many pairs of sets (S,T) are possible among the subsets of {1, 2, 3, 4, 5, 6}
 that satisfy the condition that S is a subset of T?",729,728,665,664,0,,,,,,17f1754afde031abd4799fd44c4c8d8e7372797f3381837af8f235c9019a646a,pyps/question_papers/AR/AR2023.pdf,8,9,2
-GA_2023_S2_96B2C595,GA,2023,AR,,2,10,MCQ,2,"An opaque pyramid (shown below), with a square base and isosceles faces, is
+GA_2023_S2_4B841F92,GA,2023,AR,,2,10,MCQ,2,"An opaque pyramid (shown below), with a square base and isosceles faces, is
 suspended in the path of a parallel beam of light, such that its shadow is cast on a
 screen oriented perpendicular to the direction of the light beam. The pyramid can
 be reoriented in any direction within the light beam. Under these conditions, which
-one of the shadows P, Q, R, and S is NOT possible?",P,Q,R,S,1,diagrams/ga/2023/AR/2023_AR_GA_Q10.png,,,,,96b2c5956aaa9de61e2839c5040f0432eea720696fa4d07737166a8ef4734871,pyps/question_papers/AR/AR2023.pdf,9,10,2
+one of the shadows P, Q, R, and S is NOT possible?",P,Q,R,S,0,,,,,,4b841f92db43272e840b620f02968ed31776fe63a98bcb17401f834eb954b113,pyps/question_papers/AR/AR2023.pdf,9,10,9
 GA_2023_S3_9071ABA1,GA,2023,EE,,3,1,MCQ,1,"Rafi told Mary, “I am thinking of watching a film this weekend.”
 The following reports the above statement in indirect speech:
 Rafi told Mary that he  _______  of watching a film that weekend.",thought,is thinking,am thinking,was thinking,0,,,,,,9071aba121b5827aaa254d152e8b1a2f27ce6f295e3f7193d415dd285aeccad2,pyps/question_papers/EE/EE2023.pdf,1,1,8
@@ -1913,7 +1910,7 @@ complete the registration process within the due time.
 (iii)
 All the eligible voters would certainly be students who are not from the
 Department of Human Sciences.",(i) and (ii),(i) and (iii),only (i),only (iii),0,,,,,,3b1a7c8e64aa106955803a00ab69909779233077edc7067cbce46981ce205a15,pyps/question_papers/EE/EE2023.pdf,5,6,8
-GA_2023_S3_36A8AAD0,GA,2023,EE,,3,7,MCQ,2,"Which one of the following options represents the given graph?
+GA_2023_S3_03F8671D,GA,2023,EE,,3,7,MCQ,2,"Which one of the following options represents the given graph?
 ( )
 22 x
 x
@@ -1938,7 +1935,7 @@ x
 f
 x
 −
-=",( ),1,diagrams/ga/2023/EE/2023_EE_GA_Q07.png,,,,,36a8aad075f104c06d97789a55032207bf6f6a0bcb7305b09c12f35a07c9626f,pyps/question_papers/EE/EE2023.pdf,6,7,8
+=",( ),0,,,,,,03f8671d7488bbaa063cb513c5a653614275755dee09cf83579241283844a952,pyps/question_papers/EE/EE2023.pdf,6,7,8
 GA_2023_S3_EACA5432,GA,2023,EE,,3,8,MCQ,2,"Which one of the options does NOT describe the passage below or follow from it?
 We tend to think of cancer as a ‘modern’ illness because its metaphors are
 so modern. It is a disease of overproduction, of sudden growth, a growth
@@ -2040,8 +2037,8 @@ adjacent digits being the same. For example, 137 is a frabjous number, while 133
 not. How many such frabjous numbers exist?",125,720,60,80,0,,,,,,3c6f52f6aa151b8973b747c2b3ed9b75a5f68ac011615031b40c7d6ac2fa4915,pyps/question_papers/GG/2023_GG1.pdf,2,2,7
 GA_2023_S5_285CD79B,GA,2023,GG,S1,5,4,MCQ,1,"Which one among the following statements must be TRUE about the mean and the
 median of the scores of all candidates appearing for GATE 2023?",The median is at least as large as the mean.,The mean is at least as large as the median.,At most half the candidates have a score that is larger than the median.,At most half the candidates have a score that is larger than the mean.,0,,,,,,285cd79b5f69f4730ae34a9cb31f9ed1aecddd18127cff56294d5ce68c53f4ef,pyps/question_papers/GG/2023_GG1.pdf,2,3,7
-GA_2023_S5_3E905F7D,GA,2023,GG,S1,5,5,MCQ,1,"In the given diagram, ovals are marked at different heights (h) of a hill. Which one
-of the following options P, Q, R, and S depicts the top view of the hill?",P,Q,R,S,1,diagrams/ga/2023/GG_S1/2023_GG_S1_GA_Q05.png,,,,,3e905f7d35494dccf798c28cedb3ac5e2dfa3ab2104d3dc0556a6b2e752dcfaf,pyps/question_papers/GG/2023_GG1.pdf,3,4,7
+GA_2023_S5_1AB3898A,GA,2023,GG,S1,5,5,MCQ,1,"In the given diagram, ovals are marked at different heights (h) of a hill. Which one
+of the following options P, Q, R, and S depicts the top view of the hill?",P,Q,R,S,0,,,,,,1ab3898a192fec8d11dcab49c580eb0184f36363f84ff267bb054a2784394ed5,pyps/question_papers/GG/2023_GG1.pdf,3,4,7
 GA_2023_S5_FE422E87,GA,2023,GG,S1,5,6,MCQ,2,"Residency is a famous housing complex with many well-established individuals
 among its residents. A recent survey conducted among the residents of the complex
 revealed that all of those residents who are well established in their respective fields
@@ -2074,14 +2071,9 @@ can be logically inferred with certainty?
 The majority of human DNA has no role in the synthesis of proteins.
 (ii)
 The function of about 98% of human DNA is not understood.",only (i),only (ii),both (i) and (ii),neither (i) nor (ii),0,,,,,,0540e31e94635357e1cef030ea171adbf48c2810d9e766519c76782a2eb90235,pyps/question_papers/GG/2023_GG1.pdf,6,7,7
-GA_2023_S5_8E735685,GA,2023,GG,S1,5,9,MCQ,2,"Which one of the given figures P, Q, R and S represents the graph of the following
+GA_2023_S5_B88B8F25,GA,2023,GG,S1,5,9,MCQ,2,"Which one of the given figures P, Q, R and S represents the graph of the following
 function?
-𝑓(𝑥) = | |𝑥+ 2| −|𝑥−1| |",P,Q,R,S,1,diagrams/ga/2023/GG_S1/2023_GG_S1_GA_Q09.png,,,,,8e7356852df8adab36cac2f27fd9f70b3fefa1e773017c8c8905eb1e3783ef31,pyps/question_papers/GG/2023_GG1.pdf,7,8,7
-GA_2023_S5_021C1754,GA,2023,GG,S1,5,10,MCQ,2,"An opaque cylinder (shown below) is suspended in the path of a parallel beam of
-light, such that its shadow is cast on a screen oriented perpendicular to the direction
-of the light beam. The cylinder can be reoriented in any direction within the light
-beam. Under these conditions, which one of the shadows P, Q, R, and S is NOT
-possible?",P,Q,R,S,1,diagrams/ga/2023/GG_S1/2023_GG_S1_GA_Q10.png,,,,,021c1754b76f5ebb3c0bc61b42184c5af90a8d9b712a91d8551be4cdd4764db0,pyps/question_papers/GG/2023_GG1.pdf,8,9,7
+𝑓(𝑥) = | |𝑥+ 2| −|𝑥−1| |",P,Q,R,S,0,,,,,,b88b8f2585a289e1b376ce7cc00ec5fe5e45b1cc025a5f557550c512c16bfeaf,pyps/question_papers/GG/2023_GG1.pdf,7,8,7
 GA_2023_S6_EC292DA9,GA,2023,AE,,6,1,MCQ,1,"“You are delaying the completion of the task. Send  _______ contributions at the
 earliest.”",you are,your,you’re,yore,0,,,,,,ec292da901bfb5b86281928606cb824c3c922b80bf4c2d4b5ca0795406299f7b,pyps/question_papers/AE/AE2023.pdf,1,1,11
 GA_2023_S6_F95A08C8,GA,2023,AE,,6,2,MCQ,1,"References : ______ : : Guidelines : Implement
@@ -2609,10 +2601,10 @@ GA_2022_S5_4DE4CD62,GA,2022,BT,,5,4,MCQ,1,"Given the statements:
  T is the husband of P.
 Based on the above information, T is ______ of S.",the grandfather,an uncle,the father,"a brother
 BT                                                                                                                    Page 3 of 42",0,,,,,,4de4cd62af3a083a817ff4753477c3e72b2d8e2cf9a1d7ef9ffc97c2b826e237,pyps/question_papers/BT/BT2022.pdf,3,4,5
-GA_2022_S5_0C1603F1,GA,2022,BT,,5,5,MCQ,1,"In the following diagram, the point R is the center of the circle. The lines PQ
+GA_2022_S5_0C06B487,GA,2022,BT,,5,5,MCQ,1,"In the following diagram, the point R is the center of the circle. The lines PQ
 and ZV are tangential to the circle.  The relation among the areas of the squares,
 PXWR, RUVZ and SPQT is",Area of SPQT = Area of RUVZ = Area of PXWR,Area of SPQT = Area of PXWR  Area of RUVZ,Area of PXWR = Area of SPQT  Area of RUVZ,"Area of PXWR = Area of RUVZ  Area of SPQT
-BT                                                                                                                    Page 4 of 42",1,diagrams/ga/2022/BT/2022_BT_GA_Q05.png,,,,,0c1603f1a87368892fa96f02c06bb3fe79abdf6b70d68d44b53cc394728bc96f,pyps/question_papers/BT/BT2022.pdf,4,5,5
+BT                                                                                                                    Page 4 of 42",0,,,,,,0c06b4872b9d573b023e099c9f1b95cea038de602add1eb57ad4360b6e5dfa6e,pyps/question_papers/BT/BT2022.pdf,4,5,5
 GA_2022_S5_93D6EB9A,GA,2022,CE,S2,5,5,MCQ,1,"For the picture shown above, which one of the following is the correct picture
 representing reflection with respect to the mirror shown as the dotted line?",,,,CE-2,1,,diagrams/ga/2022/CE_S2/2022_CE_S2_GA_Q05_optA.png,diagrams/ga/2022/CE_S2/2022_CE_S2_GA_Q05_optB.png,diagrams/ga/2022/CE_S2/2022_CE_S2_GA_Q05_optC.png,diagrams/ga/2022/CE_S2/2022_CE_S2_GA_Q05_optD.png,93d6eb9ac45368d224d85aa99248ffea7d5fb12e04686ee78d33476d25e6afe4,pyps/question_papers/CE/2022_CE2.pdf,4,5,1
 GA_2022_S5_24F875A7,GA,2022,BT,,5,6,MCQ,2,"Healthy eating is a critical component of healthy aging. When should one start

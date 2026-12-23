@@ -140,18 +140,94 @@ def _clean_text(text: str) -> str:
     return s.strip()
 
 
+def _is_faint_watermark_image(
+    doc: pymupdf.Document,
+    xref: int,
+    smask: int,
+    rect: pymupdf.Rect,
+    page_rect: pymupdf.Rect,
+) -> bool:
+    """
+    Detect page-specific large background watermarks that may use unique xrefs per page
+    (e.g., IIT Roorkee 2025 green/cream shield watermark with a low-alpha smask).
+    """
+    if rect.width < 180 or rect.height < 180:
+        return False
+    if rect.width < page_rect.width * 0.35 and rect.height < page_rect.height * 0.30:
+        return False
+    # Check soft-mask transparency first (catches colored watermarks blended via smask)
+    if smask and smask > 0:
+        try:
+            spix = pymupdf.Pixmap(doc, smask)
+            simg = Image.frombytes("L" if spix.n == 1 else "RGB", [spix.width, spix.height], spix.samples).convert("L").resize((64, 64))
+            spx = list(simg.get_flattened_data() if hasattr(simg, "get_flattened_data") else simg.getdata())
+            mean_alpha = sum(spx) / len(spx)
+            if mean_alpha < 90:  # < ~35% average opacity -> faint watermark
+                return True
+        except Exception:
+            pass
+    try:
+        pix = pymupdf.Pixmap(doc, xref)
+        if pix.alpha:
+            pix = pymupdf.Pixmap(pix, 0)
+        if pix.n > 3:
+            pix = pymupdf.Pixmap(pymupdf.csRGB, pix)
+        mode = "RGB" if pix.n == 3 else "L"
+        img = Image.frombytes(mode, [pix.width, pix.height], pix.samples)
+        gray = img.convert("L").resize((64, 64), Image.Resampling.BILINEAR)
+        pixels = list(gray.get_flattened_data() if hasattr(gray, "get_flattened_data") else gray.getdata())
+        mean_luma = sum(pixels) / len(pixels)
+        dark_ratio = sum(1 for p in pixels if p < 120) / len(pixels)
+        return mean_luma >= 210 and dark_ratio < 0.08
+    except Exception:
+        return False
+
+
 def _find_watermark_xrefs(doc: pymupdf.Document) -> Set[int]:
-    """Identify repeated logos/watermarks by frequency across pages."""
+    """
+    Identify repeated logos/watermarks by:
+      1. xref appearing on >= 40% of pages (min 3), OR
+      2. identical (width, height, rounded rect) appearing on >= 40% of pages (min 3)
+         — catches IIT Roorkee 2025 watermarks that embed a unique xref per page!, OR
+      3. large faint/low-alpha background image.
+    """
     n_pages = len(doc)
     if n_pages < 2:
         return set()
-    counts: Dict[int, int] = {}
-    for page in doc:
-        seen_on_page = {im[0] for im in page.get_images(full=False)}
-        for xref in seen_on_page:
-            counts[xref] = counts.get(xref, 0) + 1
+    xref_counts: Dict[int, int] = {}
+    sig_pages: Dict[Tuple[int, int, int, int, int, int], Set[int]] = {}
+    sig_to_xrefs: Dict[Tuple[int, int, int, int, int, int], Set[int]] = {}
+    sample_info: Dict[int, Tuple[int, pymupdf.Rect, pymupdf.Rect]] = {}
+
+    for pno, page in enumerate(doc):
+        pr = page.rect
+        imgs = page.get_images(full=False)
+        seen_on_page = set()
+        for im in imgs:
+            xref, smask, iw, ih = im[0], im[1], im[2], im[3]
+            if xref in seen_on_page:
+                continue
+            seen_on_page.add(xref)
+            xref_counts[xref] = xref_counts.get(xref, 0) + 1
+            rects = page.get_image_rects(xref)
+            if rects:
+                r = rects[0]
+                if xref not in sample_info:
+                    sample_info[xref] = (smask, r, pr)
+                # Geometric signature (tolerates unique xref per page)
+                sig = (iw, ih, round(r.x0 / 4), round(r.y0 / 4), round(r.x1 / 4), round(r.y1 / 4))
+                sig_pages.setdefault(sig, set()).add(pno)
+                sig_to_xrefs.setdefault(sig, set()).add(xref)
+
     threshold = max(3, int(n_pages * 0.4))
-    return {xref for xref, cnt in counts.items() if cnt >= threshold}
+    wm = {xref for xref, cnt in xref_counts.items() if cnt >= threshold}
+    for sig, pages_set in sig_pages.items():
+        if len(pages_set) >= threshold:
+            wm.update(sig_to_xrefs[sig])
+    for xref, (smask, r, pr) in sample_info.items():
+        if xref not in wm and _is_faint_watermark_image(doc, xref, smask, r, pr):
+            wm.add(xref)
+    return wm
 
 
 def _strip_watermarks_doc(src_path: Path, watermark_xrefs: Set[int]) -> pymupdf.Document:
@@ -650,9 +726,9 @@ def parse_question_paper(
             bx0, by0, bx1, by1, txt = payload
             mq = _Q_START_RE.match(txt)
             if mq and bx0 < 110 and not (mq.group(2) or "").strip():
-                # Look for a right-column non-option body block slightly above by0 (<= 22pt)
+                # Look for a right-column non-option body block slightly above by0 (<= 38pt)
                 for ox0, oy0, ox1, oy1, otxt in raw_text_blocks_by_page.get(pno, []):
-                    if ox0 >= 105 and (by0 - 22.0) <= oy0 < by0 and oy1 >= by0 - 4.0:
+                    if ox0 >= 105 and (by0 - 38.0) <= oy0 < by0 and oy1 >= by0 - 4.0:
                         if not _OPT_START_RE.match(otxt) and not _RANGE_HEADER_RE.match(otxt) and not _CARRY_MARKS_RE.search(otxt):
                             return (pno, oy0 - 0.5, 0)
         kind_order = 0 if kind == "text" else 1
