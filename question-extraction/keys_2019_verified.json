@@ -1,0 +1,67 @@
+{
+  "verified_visually": true,
+  "sessions": {
+    "1": {
+      "papers": ["EC"],
+      "ga_source_pdf": "pyps/question_papers/EC/EC2019.pdf",
+      "ga_pages": [0, 1, 2],
+      "ga_keys": [[1,"MCQ","B",1],[2,"MCQ","B",1],[3,"MCQ","C",1],[4,"MCQ","B",1],[5,"MCQ","D",1],[6,"MCQ","D",2],[7,"MCQ","A",2],[8,"MCQ","C",2],[9,"MCQ","B",2],[10,"MCQ","C",2]]
+    },
+    "2": {
+      "papers": ["CY", "ME_S1", "MN"],
+      "ga_source_pdf": "pyps/question_papers/CY/CY2019.pdf",
+      "ga_pages": [0, 1, 2],
+      "ga_keys": [[1,"MCQ","C",1],[2,"MCQ","C",1],[3,"MCQ","D",1],[4,"MCQ","C",1],[5,"MCQ","B",1],[6,"MCQ","C",2],[7,"MCQ","D",2],[8,"MCQ","A",2],[9,"MCQ","C",2],[10,"MCQ","D",2]]
+    },
+    "3": {
+      "papers": ["EE"],
+      "ga_source_pdf": "pyps/question_papers/EE/EE2019.pdf",
+      "ga_pages": [0, 1, 2],
+      "ga_keys": [[1,"MCQ","D",1],[2,"MCQ","C",1],[3,"MCQ","C",1],[4,"MCQ","B",1],[5,"MCQ","D",1],[6,"MCQ","C",2],[7,"MCQ","B",2],[8,"MCQ","A",2],[9,"MCQ","D",2],[10,"MCQ","C",2]]
+    },
+    "4": {
+      "papers": ["ME_S2", "TF", "XE", "XL"],
+      "ga_source_pdf": "pyps/question_papers/ME/ME2019_2.pdf",
+      "ga_pages": [0, 1, 2],
+      "ga_keys": [[1,"MCQ","B",1],[2,"MCQ","A",1],[3,"MCQ","B",1],[4,"MCQ","Mark to All",1],[5,"MCQ","D",1],[6,"MCQ","A",2],[7,"MCQ","B",2],[8,"MCQ","B",2],[9,"MCQ","B",2],[10,"MCQ","A",2]]
+    },
+    "6": {
+      "papers": ["CS", "CH"],
+      "ga_source_pdf": "pyps/question_papers/CS/2019_CS.pdf",
+      "ga_pages": [0, 1, 2],
+      "ga_keys": [[1,"MCQ","C",1],[2,"MCQ","A",1],[3,"MCQ","B",1],[4,"MCQ","C",1],[5,"MCQ","D",1],[6,"MCQ","B",2],[7,"MCQ","C",2],[8,"MCQ","B",2],[9,"MCQ","C",2],[10,"MCQ","D",2]],
+      "cs_pages": [3,4,5,6,7,8,9,10,11,12,13,14,15],
+      "cs_keys": [
+        [1,"MCQ","D",1],[2,"MCQ","A",1],[3,"MCQ","D",1],[4,"MCQ","C",1],[5,"MCQ","C",1],
+        [6,"MCQ","B",1],[7,"MCQ","B",1],[8,"MCQ","C",1],[9,"MCQ","D",1],[10,"MCQ","B",1],
+        [11,"MCQ","C",1],[12,"MCQ","C OR D",1],[13,"MCQ","C",1],[14,"MCQ","B",1],[15,"MCQ","D",1],[16,"MCQ","B",1],
+        [17,"NAT","31 to 31",1],[18,"NAT","26 to 26",1],[19,"NAT","31 to 31",1],[20,"NAT","0.08 to 0.08",1],[21,"NAT","2 to 2",1],
+        [22,"NAT","0.502 to 0.504",1],[23,"NAT","80 to 80",1],[24,"NAT","6 to 6",1],[25,"NAT","29 to 29",1],
+        [26,"MCQ","D",2],[27,"MCQ","B",2],[28,"MCQ","C",2],[29,"MCQ","C",2],[30,"MCQ","A",2],
+        [31,"MCQ","C",2],[32,"MCQ","C",2],[33,"MCQ","B",2],[34,"MCQ","B",2],[35,"MCQ","C",2],
+        [36,"MCQ","A",2],[37,"MCQ","C",2],[38,"MCQ","C",2],[39,"MCQ","A",2],[40,"MCQ","A",2],
+        [41,"NAT","2 to 2",2],[42,"NAT","3.7 to 3.8 OR 4.0 to 4.1",2],[43,"NAT","5 to 5",2],[44,"NAT","12 to 12",2],[45,"NAT","160 to 160",2],
+        [46,"NAT","4.25 to 4.25",2],[47,"NAT","0.8 to 0.8",2],[48,"NAT","120 to 120",2],[49,"NAT","3 to 3",2],[50,"NAT","3 to 3",2],
+        [51,"NAT","5 to 5",2],[52,"NAT","5 to 5",2],[53,"NAT","10 to 10",2],[54,"NAT","97 to 97",2],[55,"NAT","1 to 1",2]
+      ]
+    },
+    "7": {
+      "papers": ["CE_S1"],
+      "ga_source_pdf": "pyps/question_papers/CE/2019_CE1.pdf",
+      "ga_pages": [1, 2, 3],
+      "ga_keys": [[1,"MCQ","C",1],[2,"MCQ","A",1],[3,"MCQ","C",1],[4,"MCQ","C",1],[5,"MCQ","B",1],[6,"MCQ","B",2],[7,"MCQ","B",2],[8,"MCQ","C",2],[9,"MCQ","C",2],[10,"MCQ","B",2]]
+    },
+    "8": {
+      "papers": ["AE", "AG", "AR", "BT", "EY", "GG", "IN", "MA", "MT", "PE", "PH", "PI", "ST"],
+      "ga_source_pdf": "pyps/question_papers/AE/AE2019.pdf",
+      "ga_pages": [0, 1, 2],
+      "ga_keys": [[1,"MCQ","C",1],[2,"MCQ","C",1],[3,"MCQ","C",1],[4,"MCQ","C",1],[5,"MCQ","A",1],[6,"MCQ","C",2],[7,"MCQ","A",2],[8,"MCQ","C",2],[9,"MCQ","B",2],[10,"MCQ","D",2]]
+    },
+    "9": {
+      "papers": ["CE_S2"],
+      "ga_source_pdf": "pyps/question_papers/CE/2019_CE2.pdf",
+      "ga_pages": [0, 1, 2],
+      "ga_keys": [[1,"MCQ","C",1],[2,"MCQ","D",1],[3,"MCQ","A",1],[4,"MCQ","C",1],[5,"MCQ","B",1],[6,"MCQ","B",2],[7,"MCQ","D",2],[8,"MCQ","D",2],[9,"MCQ","C",2],[10,"MCQ","B OR D",2]]
+    }
+  }
+}

@@ -10,14 +10,16 @@ Build a master PYQ bank (`question-bank/`) for GATE preparation + placement read
 
 ---
 
-## Current Status Snapshot (after Batch C, 2026-12-24)
+## Current Status Snapshot — **Phase 1 COMPLETE (`2007–2026`, 20 Years!)**
 
-- **Extracted years (14 — ALL of Pattern 4 `2021–2026` complete!):** `2026, 2025, 2024, 2023, 2022, 2021, 2020, 2018, 2017, 2016, 2015, 2014, 2013, 2012`
-- **PDFs progress (`533` total QPs):** `405` processed (`187` Phase 1 + `112` Batch A + `77` Batch B + `29` Batch C) · **`71` active remaining** (Batch D: `68`, Batch E: `3`) · `57` skipped (`2007–2009` non-CS, no GA)
-- **Combined DB (`question-bank/gate_master.db`):** `430` sessions · `2,589` unique Qs (`1,485` Tech + `1,104` GA) · `5,696` appearances
-- **Media:** `189` body diagrams + `113` option PNGs + `769` unique question snapshots (`question_snapshot_path`)
-- **Answer keys:** `1,203` final (`11` MTA) + `1,199` integrated (`10` MTA) + `187` missing · total `21` MTA
-- **Note:** `extraction_report.json` (`pending_ocr_total: 346`) reflects the pre-Batch-A snapshot from `run_phase1.py`.
+- **Extracted years (20 / 20):** Every single official year **`2007–2026`** complete!
+- **PDFs progress (`533 / 533` QPs accounted for):** `476` active processed (`187` Phase 1 + `112` Batch A + `77` Batch B + `29` Batch C + `68` Batch D + `3` Batch E) · **`0` remaining** · `57` skipped (`2007–2009` non-CS, no GA)
+- **Combined DB (`question-bank/gate_master.db`):** `501` sessions · **`3,308` unique Qs** (`1,880` Tech + `1,428` GA) · **`6,701` appearances**
+- **Question types:** `MCQ: 1,822` · `MSQ: 204` · `NAT: 512` · `UNKNOWN: 770` *(missing-key questions)*
+- **Extraction methods:** `native_text: 1,829` · `hybrid: 579` · `ocr: 900`
+- **Media:** `189` body diagrams + `113` option PNGs + `1,479` full-question snapshots (`question_snapshot_path`)
+- **Answer keys:** **`2,537` matched** (`1,203` final + `1,334` integrated; `22` MTA) · **`771` missing** (tracked in `question-bank/missing_keys_report.json`)
+- **Integrity checks:** `0` empty texts w/o snapshot (`4` w/ snapshot) · `0` keyed non-MTA MCQ/MSQ missing `correct_options` · `0` keyed non-MTA NAT missing `nat_ranges_json`
 
 | Year | Sessions | Tech | GA | Total | Final | Integrated | Missing | MTA |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -28,6 +30,7 @@ Build a master PYQ bank (`question-bank/`) for GATE preparation + placement read
 | 2022 | 37 | 55 | 88 | 143 | 143 | 0 | 0 | 4 |
 | 2021 | 30 | 110 | 80 | 190 | 190 | 0 | 0 | 0 |
 | 2020 | 27 | 55 | 80 | 135 | 0 | 135 | 0 | 2 |
+| 2019 | 26 | 55 | 80 | 135 | 0 | 135 | 0 | 1 |
 | 2018 | 25 | 55 | 80 | 135 | 0 | 125 | 10 | 2 |
 | 2017 | 25 | 110 | 85 | 195 | 0 | 139 | 56 | 0 |
 | 2016 | 30 | 110 | 82 | 192 | 0 | 192 | 0 | 0 |
@@ -35,6 +38,11 @@ Build a master PYQ bank (`question-bank/`) for GATE preparation + placement read
 | 2014 | 34 | 165 | 91 | 256 | 0 | 255 | 1 | 0 |
 | 2013 | 21 | 55 | 59 | 114 | 0 | 0 | 114 | 0 |
 | 2012 | 21 | 55 | 55 | 110 | 0 | 105 | 5 | 6 |
+| 2011 | 21 | 55 | 109 | 164 | 0 | 0 | 164 | 0 |
+| 2010 | 21 | 55 | 135 | 190 | 0 | 0 | 190 | 0 |
+| 2009 | 1 | 60 | 0 | 60 | 0 | 0 | 60 | 0 |
+| 2008 | 1 | 85 | 0 | 85 | 0 | 0 | 85 | 0 |
+| 2007 | 1 | 85 | 0 | 85 | 0 | 0 | 85 | 0 |
 
 ---
 
@@ -46,9 +54,9 @@ Build a master PYQ bank (`question-bank/`) for GATE preparation + placement read
 - [x] **Batch A (`2012, 2013, 2014, 2016, 2018`):** Extract 112 native-text PDFs / 131 sessions (`12b6e99`)
 - [x] **Batch B (`2020, 2017, 2015` — 77 PDFs):** Hybrid / image-wrapped papers extracted via `ocr_extract.py` + `run_batch_b.py` (`2020`: `80/80` GA & `135/135` keys; `2017`: `110` CS + `85` GA, `GG`/`XE`/`XL` cleaned; `2015`: `165` CS + `84` GA, `248/249` keys via green-checkmark + inline NAT)
 - [x] **Batch C (`2021` — 29 PDFs):** Completed Pattern 4 (`2021–2026`)! Visually verified `CS_2021_key.pdf` (`130/130`) + all `8` GA sessions (`80/80`); `run_batch_c.py` extracted `110` CS + `80` GA (`190/190` final keys, `0` missing)
-- [ ] **Batch D (`2019, 2011, 2010` — 68 PDFs):** Pattern 3 scanned (`2019`: 26 PDFs, GA at beginning; `2011`: 17 scanned + 4 native, GA at **END**; `2010`: 21 PDFs, GA at **END**)
-- [ ] **Batch E (`2009, 2008, 2007` CS only — 3 PDFs):** `2009_CS.pdf` (Pattern 2, 60 Qs), `2008_CS.pdf` & `2007_CS.pdf` (Pattern 1, 85 Qs) — **skip 57 non-CS PDFs (no GA)**
-- [ ] **Missing-keys inventory:** Output `missing_keys_report.json` listing all papers lacking official keys in the archive (`2007`, `2009`, `2010`, `2013`, un-keyed `2018`/`2012`/`2014` sets)
+- [x] **Batch D (`2019, 2011, 2010` — 68 PDFs):** `2019` (`8` GA sets + `2019_CS`, `135/135` visually-verified keys!), `2011` (`55` CS + `109` unique GA, `4` native + `17` scanned), `2010` (`55` CS + `135` unique GA)
+- [x] **Batch E (`2009, 2008, 2007` CS only — 3 PDFs):** `2009_CS` (`60/60`), `2008_CS` (`85/85`), `2007_CS` (`85/85`) — `57` non-CS PDFs skipped (no GA)
+- [x] **Missing-keys inventory:** Generated `question-bank/missing_keys_report.json` (`771` items across archive-omitted papers)
 - [ ] **Phase 2 (Optional):** Local VLM / math-to-LaTeX upgrade for scanned CS formulas; normalized `question_assets` table if moving media to S3/CDN; build prep & placement web platform
 
 ---
@@ -103,6 +111,13 @@ Build a master PYQ bank (`question-bank/`) for GATE preparation + placement read
 ---
 
 ## Session Log
+
+### 2026-12-24 — Batches D & E Complete (**All 20 Years `2007–2026` Done!**)
+- Pushed `04683e1` (Batch C, `GATE 2021`) to `github` (`Nihar776/openGATE`).
+- Visually verified all `135/135` official `GATE 2019` keys (`2019_CS` pp. 17–19 + contact sheet of all 7 non-CS GA sets) into `keys_2019_verified.json`.
+- Built & ran `run_batches_d_e.py` (4m20s total): extracted `2019` (`135/135`, `0` missing), `2011` (`55` CS + `109` GA), `2010` (`55` CS + `135` GA), and Batch E (`2009_CS` `60/60`, `2008_CS` `85/85`, `2007_CS` `85/85`).
+- Visually spot-checked `2019_CS_TECHNICAL_Q52.png` (Unix inode NAT, `[[3.7,3.8],[4.0,4.1]]`) and `2007_CS_TECHNICAL_Q85.png` (19-year-old scan, razor sharp).
+- Generated `missing_keys_report.json` (`771` items) and updated all CSVs & docs. **Final totals: `501` sessions, `3,308` unique Qs (`1,880` Tech + `1,428` GA), `6,701` appearances, `2,537` matched keys.**
 
 ### 2026-12-24 — Batch C (`GATE 2021`) Complete
 - Pushed `b42b102` + `c0100dd` (`.gitignore` fix for `__pycache__/`, `*.pyc`) to `github` (`Nihar776/openGATE`).

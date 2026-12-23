@@ -1,0 +1,66 @@
+{
+  "elapsed_seconds": 257.45,
+  "2019": {
+    "papers": 26,
+    "ga_unique": 80,
+    "tech": 55,
+    "keys_matched": 135,
+    "keys_missing": 0
+  },
+  "2011": {
+    "papers": 21,
+    "tech": 55,
+    "ga_raw": 160,
+    "ga_unique": 109,
+    "ga_dup": 51,
+    "keys_missing": 164
+  },
+  "2010": {
+    "papers": 21,
+    "tech": 55,
+    "ga_raw": 190,
+    "ga_unique": 135,
+    "ga_dup": 55,
+    "keys_missing": 190
+  },
+  "batch_e": {
+    "papers": 3,
+    "tech": 230,
+    "skipped_non_cs": 57
+  },
+  "db_totals_all_20_years": {
+    "papers": 501,
+    "questions_total": 3308,
+    "questions_technical": 1880,
+    "questions_ga": 1428,
+    "appearances": 6701,
+    "keys_final": 1203,
+    "keys_integrated": 1334,
+    "keys_missing": 771,
+    "mta": 22,
+    "body_diagrams": 189,
+    "snapshots": 1479
+  },
+  "csv_row_counts": {
+    "papers.csv": 501,
+    "questions_technical.csv": 1880,
+    "questions_ga.csv": 1428,
+    "questions_all.csv": 3308,
+    "answer_keys.csv": 3308,
+    "question_appearances.csv": 6701,
+    "master_with_answers.csv": 3308
+  },
+  "missing_keys_summary": {
+    "2018": 10,
+    "2017": 56,
+    "2015": 1,
+    "2014": 1,
+    "2013": 114,
+    "2012": 5,
+    "2011": 164,
+    "2010": 190,
+    "2009": 60,
+    "2008": 85,
+    "2007": 85
+  }
+}

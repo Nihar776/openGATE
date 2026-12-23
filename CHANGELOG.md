@@ -7,6 +7,20 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Commit 
 ## [Unreleased]
 
 ### Added
+- **Batches D & E — Completed all 20 years (`2007–2026`) of Phase 1!**
+  - Visually-verified official `2019` key file `question-extraction/keys_2019_verified.json` (`135/135` exact keys across all `8` GA sets + `2019_CS`, incl. `Set-4 GA Q.4 = Mark to All`, `Set-9 GA Q.10 = B OR D`, `CS Q.12 = C OR D`, `CS Q.42 = 3.7 to 3.8 OR 4.0 to 4.1`).
+  - `question-extraction/run_batches_d_e.py` covering `2019` (`26` PDFs / `8` sets), `2011` (`4` native + `17` scanned), `2010` (`21` scanned), and Batch E (`2009_CS` `60` Qs, `2008_CS` `85` Qs, `2007_CS` `85` Qs; `57` non-CS PDFs skipped).
+  - Generated `question-bank/batch_de_report.json` and `question-bank/missing_keys_report.json` (`771` questions without official keys in the archive PDFs).
+- **Final 20-year DB totals (`2007–2026`):** **`501` paper-sessions** (`533/533` PDFs accounted for), **`3,308` unique Qs** (**`1,880` Technical CS/DA** + **`1,428` unique GA**), **`6,701` appearances**, **`2,537` matched keys** (`1,203` final + `1,334` integrated, `22` MTA), **`771` missing**, `189` body diagrams + `113` option PNGs + `1,479` question snapshots.
+
+### Planned (Phase 2)
+- Backfill external official keys for the `771` archive-omitted items listed in `missing_keys_report.json` (`2007–2011`, `2013`, `2017_CS1`).
+- Optional local VLM / math-to-LaTeX upgrade over `question-bank/snapshots/` for scanned CS equations.
+- Build the GATE preparation & placement web platform on top of `gate_master.db`.
+
+## [2026-12-24] — Batch C (`GATE 2021`) Complete (`04683e1`)
+
+### Added
 - **Batch C (`GATE 2021` — completes all of Pattern 4 `2021–2026`!):**
   - Visually-verified official key files `question-extraction/cs_2021_keys.json` (`130/130` for `CS-1` S5 & `CS-2` S6, incl. `GA Q.9 = C OR D` and `CS Q.23 = 819 to 820 OR 205 to 205`) and `question-extraction/keys_2021_verified.json` (`80/80` GA keys + exact paper→session map for all `8` sessions / `30` paper-sessions).
   - `question-extraction/run_batch_c.py` combining fuzzy `Windows.Media.Ocr` anchors with left-margin dark-ink band detection (`x=72..118pt`) to extract crisp full-question snapshots for `CS-1` (`55`), `CS-2` (`55`), and all `8` GA sessions (`80/80`).

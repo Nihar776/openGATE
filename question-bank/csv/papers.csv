@@ -243,6 +243,32 @@ GATE2020_ST,2020,ST,,3,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_pape
 GATE2020_TF,2020,TF,,5,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/TF/TF2020.pdf,pyps/question_papers/TF/TF2020.pdf,ok,2020 hybrid
 GATE2020_XE,2020,XE,,3,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/XE/XE2020.pdf,pyps/question_papers/XE/XE2020.pdf,ok,2020 hybrid
 GATE2020_XL,2020,XL,,3,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/XL/XL2020.pdf,pyps/question_papers/XL/XL2020.pdf,ok,2020 hybrid
+GATE2019_AE,2019,AE,,8,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/AE/AE2019.pdf,pyps/question_papers/AE/AE2019.pdf,ok,2019 OCR + visually-verified keys
+GATE2019_AG,2019,AG,,8,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/AG/AG2019.pdf,pyps/question_papers/AE/AE2019.pdf,ok,2019 OCR + visually-verified keys
+GATE2019_AR,2019,AR,,8,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/AR/AR2019.pdf,pyps/question_papers/AE/AE2019.pdf,ok,2019 OCR + visually-verified keys
+GATE2019_BT,2019,BT,,8,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/BT/BT2019.pdf,pyps/question_papers/AE/AE2019.pdf,ok,2019 OCR + visually-verified keys
+GATE2019_CE_S1,2019,CE,S1,7,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/CE/2019_CE1.pdf,pyps/question_papers/CE/2019_CE1.pdf,ok,2019 OCR + visually-verified keys
+GATE2019_CE_S2,2019,CE,S2,9,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/CE/2019_CE2.pdf,pyps/question_papers/CE/2019_CE2.pdf,ok,2019 OCR + visually-verified keys
+GATE2019_CH,2019,CH,,6,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/CH/CH2019.pdf,pyps/question_papers/CS/2019_CS.pdf,ok,2019 OCR + visually-verified keys
+GATE2019_CS,2019,CS,,6,3,65,100,BEGINNING,BEGINNING,1,65,10,55,pyps/question_papers/CS/2019_CS.pdf,pyps/question_papers/CS/2019_CS.pdf,ok,2019 OCR + visually-verified keys
+GATE2019_CY,2019,CY,,2,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/CY/CY2019.pdf,pyps/question_papers/CY/CY2019.pdf,ok,2019 OCR + visually-verified keys
+GATE2019_EC,2019,EC,,1,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/EC/EC2019.pdf,pyps/question_papers/EC/EC2019.pdf,ok,2019 OCR + visually-verified keys
+GATE2019_EE,2019,EE,,3,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/EE/EE2019.pdf,pyps/question_papers/EE/EE2019.pdf,ok,2019 OCR + visually-verified keys
+GATE2019_EY,2019,EY,,8,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/EY/EY2019.pdf,pyps/question_papers/AE/AE2019.pdf,ok,2019 OCR + visually-verified keys
+GATE2019_GG,2019,GG,,8,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/GG/2019_GG.pdf,pyps/question_papers/AE/AE2019.pdf,ok,2019 OCR + visually-verified keys
+GATE2019_IN,2019,IN,,8,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/IN/IN2019.pdf,pyps/question_papers/AE/AE2019.pdf,ok,2019 OCR + visually-verified keys
+GATE2019_MA,2019,MA,,8,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/MA/MA2019.pdf,pyps/question_papers/AE/AE2019.pdf,ok,2019 OCR + visually-verified keys
+GATE2019_ME_S1,2019,ME,S1,2,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/ME/ME2019_1.pdf,pyps/question_papers/CY/CY2019.pdf,ok,2019 OCR + visually-verified keys
+GATE2019_ME_S2,2019,ME,S2,4,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/ME/ME2019_2.pdf,pyps/question_papers/ME/ME2019_2.pdf,ok,2019 OCR + visually-verified keys
+GATE2019_MN,2019,MN,,2,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/MN/MN2019.pdf,pyps/question_papers/CY/CY2019.pdf,ok,2019 OCR + visually-verified keys
+GATE2019_MT,2019,MT,,8,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/MT/MT2019.pdf,pyps/question_papers/AE/AE2019.pdf,ok,2019 OCR + visually-verified keys
+GATE2019_PE,2019,PE,,8,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/PE/PE2019.pdf,pyps/question_papers/AE/AE2019.pdf,ok,2019 OCR + visually-verified keys
+GATE2019_PH,2019,PH,,8,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/PH/PH2019.pdf,pyps/question_papers/AE/AE2019.pdf,ok,2019 OCR + visually-verified keys
+GATE2019_PI,2019,PI,,8,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/PI/PI2019.pdf,pyps/question_papers/AE/AE2019.pdf,ok,2019 OCR + visually-verified keys
+GATE2019_ST,2019,ST,,8,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/ST/ST2019.pdf,pyps/question_papers/AE/AE2019.pdf,ok,2019 OCR + visually-verified keys
+GATE2019_TF,2019,TF,,4,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/TF/TF2019.pdf,pyps/question_papers/ME/ME2019_2.pdf,ok,2019 OCR + visually-verified keys
+GATE2019_XE,2019,XE,,4,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/XE/XE2019.pdf,pyps/question_papers/ME/ME2019_2.pdf,ok,2019 OCR + visually-verified keys
+GATE2019_XL,2019,XL,,4,3,65,100,BEGINNING,BEGINNING,1,10,10,0,pyps/question_papers/XL/XL2019.pdf,pyps/question_papers/ME/ME2019_2.pdf,ok,2019 OCR + visually-verified keys
 GATE2018_AE,2018,AE,,2,3,65,100,BEGINNING,BEGINNING,0,10,10,0,pyps/question_papers/AE/AE2018.pdf,pyps/question_papers/AE/AE2018.pdf,ok,Batch A native-text; pages 1-15
 GATE2018_AG,2018,AG,,4,3,65,100,BEGINNING,BEGINNING,0,10,10,0,pyps/question_papers/AG/AG2018.pdf,pyps/question_papers/AG/AG2018.pdf,ok,Batch A native-text; pages 1-14
 GATE2018_AR,2018,AR,,4,3,65,100,BEGINNING,BEGINNING,0,10,10,0,pyps/question_papers/AR/AR2018.pdf,pyps/question_papers/AR/AR2018.pdf,ok,Batch A native-text; pages 1-16
@@ -429,3 +455,48 @@ GATE2012_PI,2012,PI,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/PI/PI2012.
 GATE2012_TF,2012,TF,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/TF/TF2012.pdf,pyps/question_papers/TF/TF2012.pdf,ok,Batch A native-text; pages 1-12
 GATE2012_XE_S2,2012,XE,S2,,3,65,100,END,END,1,0,0,0,pyps/question_papers/XE/XE2012.pdf,,partial,Batch A native-text; pages 1-33
 GATE2012_XL_S2,2012,XL,S2,,3,65,100,END,END,1,0,0,0,pyps/question_papers/XL/XL2012.pdf,,partial,Batch A native-text; pages 1-25
+GATE2011_AE,2011,AE,,,3,65,100,END,END,0,0,0,0,pyps/question_papers/AE/AE2011.pdf,,partial,2011 native; no official key inside PDF
+GATE2011_AG,2011,AG,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/AG/AG2011.pdf,,ok,2011 ocr; no official key inside PDF
+GATE2011_AR,2011,AR,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/AR/AR2011.pdf,,ok,2011 ocr; no official key inside PDF
+GATE2011_BT,2011,BT,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/BT/BT2011.pdf,,ok,2011 ocr; no official key inside PDF
+GATE2011_CE,2011,CE,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/CE/2011_CE.pdf,,ok,2011 ocr; no official key inside PDF
+GATE2011_CH,2011,CH,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/CH/CH2011.pdf,,ok,2011 ocr; no official key inside PDF
+GATE2011_CS,2011,CS,,,3,65,100,END,END,1,65,10,55,pyps/question_papers/CS/2011_CS.pdf,,ok,2011 ocr; no official key inside PDF
+GATE2011_CY,2011,CY,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/CY/CY2011.pdf,,ok,2011 ocr; no official key inside PDF
+GATE2011_EC,2011,EC,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/EC/EC2011.pdf,,ok,2011 ocr; no official key inside PDF
+GATE2011_EE,2011,EE,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/EE/EE2011.pdf,,ok,2011 ocr; no official key inside PDF
+GATE2011_GG,2011,GG,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/GG/2011_GG.pdf,,ok,2011 native; no official key inside PDF
+GATE2011_IN,2011,IN,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/IN/IN2011.pdf,,ok,2011 ocr; no official key inside PDF
+GATE2011_MA,2011,MA,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/MA/MA2011.pdf,,ok,2011 ocr; no official key inside PDF
+GATE2011_ME,2011,ME,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/ME/ME2011.pdf,,ok,2011 ocr; no official key inside PDF
+GATE2011_MN,2011,MN,,,3,65,100,END,END,0,0,0,0,pyps/question_papers/MN/MN2011.pdf,,partial,2011 native; no official key inside PDF
+GATE2011_MT,2011,MT,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/MT/MT2011.pdf,,ok,2011 ocr; no official key inside PDF
+GATE2011_PH,2011,PH,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/PH/PH2011.pdf,,ok,2011 ocr; no official key inside PDF
+GATE2011_PI,2011,PI,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/PI/PI2011.pdf,,ok,2011 ocr; no official key inside PDF
+GATE2011_TF,2011,TF,,,3,65,100,END,END,0,0,0,0,pyps/question_papers/TF/TF2011.pdf,,partial,2011 native; no official key inside PDF
+GATE2011_XE,2011,XE,,,3,65,100,END,END,0,0,0,0,pyps/question_papers/XE/XE2011.pdf,,partial,2011 ocr; no official key inside PDF
+GATE2011_XL,2011,XL,,,3,65,100,END,END,0,0,0,0,pyps/question_papers/XL/XL2011.pdf,,partial,2011 ocr; no official key inside PDF
+GATE2010_AE,2010,AE,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/AE/AE2010.pdf,,ok,2010 ocr; no official key inside PDF
+GATE2010_AG,2010,AG,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/AG/AG2010.pdf,,ok,2010 ocr; no official key inside PDF
+GATE2010_AR,2010,AR,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/AR/AR2010.pdf,,ok,2010 ocr; no official key inside PDF
+GATE2010_BT,2010,BT,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/BT/BT2010.pdf,,ok,2010 ocr; no official key inside PDF
+GATE2010_CE,2010,CE,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/CE/2010_CE.pdf,,ok,2010 ocr; no official key inside PDF
+GATE2010_CH,2010,CH,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/CH/CH2010.pdf,,ok,2010 ocr; no official key inside PDF
+GATE2010_CS,2010,CS,,,3,65,100,END,END,1,65,10,55,pyps/question_papers/CS/2010_CS.pdf,,ok,2010 ocr; no official key inside PDF
+GATE2010_CY,2010,CY,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/CY/CY2010.pdf,,ok,2010 ocr; no official key inside PDF
+GATE2010_EC,2010,EC,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/EC/EC2010.pdf,,ok,2010 ocr; no official key inside PDF
+GATE2010_EE,2010,EE,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/EE/EE2010.pdf,,ok,2010 ocr; no official key inside PDF
+GATE2010_GG,2010,GG,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/GG/2010_GG.pdf,,ok,2010 ocr; no official key inside PDF
+GATE2010_IN,2010,IN,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/IN/IN2010.pdf,,ok,2010 ocr; no official key inside PDF
+GATE2010_MA,2010,MA,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/MA/MA2010.pdf,,ok,2010 ocr; no official key inside PDF
+GATE2010_ME,2010,ME,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/ME/ME2010.pdf,,ok,2010 ocr; no official key inside PDF
+GATE2010_MN,2010,MN,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/MN/MN2010.pdf,,ok,2010 ocr; no official key inside PDF
+GATE2010_MT,2010,MT,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/MT/MT2010.pdf,,ok,2010 ocr; no official key inside PDF
+GATE2010_PH,2010,PH,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/PH/PH2010.pdf,,ok,2010 ocr; no official key inside PDF
+GATE2010_PI,2010,PI,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/PI/PI2010.pdf,,ok,2010 ocr; no official key inside PDF
+GATE2010_TF,2010,TF,,,3,65,100,END,END,1,10,10,0,pyps/question_papers/TF/TF2010.pdf,,ok,2010 ocr; no official key inside PDF
+GATE2010_XE,2010,XE,,,3,65,100,END,END,0,0,0,0,pyps/question_papers/XE/XE2010.pdf,,partial,2010 ocr; no official key inside PDF
+GATE2010_XL,2010,XL,,,3,65,100,END,END,0,0,0,0,pyps/question_papers/XL/XL2010.pdf,,partial,2010 ocr; no official key inside PDF
+GATE2009_CS,2009,CS,,,2,60,100,NONE,NONE,0,60,0,60,pyps/question_papers/CS/2009_CS.pdf,,ok,Batch E scanned OCR; no official key inside PDF
+GATE2008_CS,2008,CS,,,1,85,150,NONE,NONE,0,85,0,85,pyps/question_papers/CS/2008_CS.pdf,,ok,Batch E scanned OCR; no official key inside PDF
+GATE2007_CS,2007,CS,,,1,85,150,NONE,NONE,0,85,0,85,pyps/question_papers/CS/2007_CS.pdf,,ok,Batch E scanned OCR; no official key inside PDF
