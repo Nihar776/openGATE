@@ -7,16 +7,19 @@ Complete **20-year (`2007–2026`)** structured PYQ bank built by:
 - `question-extraction/run_batch_a.py` (`2012, 2013, 2014, 2016, 2018`, native text + integrated keys)
 - `question-extraction/run_batches_d_e.py` (`2019` verified keys, `2011, 2010` GA+CS, `2009, 2008, 2007` CS only)
 
+- `question-extraction/backfill_ndli_keys.py` + `keys_ndli_verified.json` (backfilled `73` official keys for `2017_CS1`, `2018_CE1`, `2015_EC S3`, `2014_CY`, `2012_BT/CE/IN`)
+
 ## Final Coverage — **Phase 1 Complete (All 20 Years, `2007–2026`)**
 - **533 / 533 official QP PDFs accounted for** (`476` active processed → **`501` paper-sessions** + `57` non-CS `2007–2009` skipped, no GA)
 - **3,308 unique questions:**
   - **1,880 Technical** (**CS `2007–2026`** + **DA `2024–2026`**)
   - **1,428 unique General Aptitude (GA)** (`2010–2026` across all disciplines)
 - **6,701 question appearances** recorded in `question_appearances`
-- **Question types:** `MCQ: 1,822` · `MSQ: 204` · `NAT: 512` · `UNKNOWN: 770` *(missing-key questions)*
+- **Question types:** `MCQ: 1,874` · `MSQ: 204` · `NAT: 532` · `UNKNOWN: 698` *(missing-key questions)*
 - **Extraction methods:** `native_text: 1,829` · `hybrid: 579` · `ocr: 900`
-- **Answer keys:** **`2,537` matched** (`1,203` final + `1,334` integrated; `22` MTA) · **`771` missing** (tracked in `missing_keys_report.json`)
-  - **100% key match (`0` missing)** on **9 full years**: `2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2016`
+- **Answer keys:** **`2,610` matched** (`1,203` final + `1,407` integrated; `23` MTA) · **`698` missing** (tracked in `missing_keys_report.json`)
+  - **Provenance (`key_origin`):** `iitm_bulk: 1,335` (`2012–2020` Drive ZIPs) · `iitm_download: 1,203` (`2021–2026` IITM website PDFs) · `ndli: 72` · `community: 0` · `NULL: 698` (missing)
+  - **100% key match (`0` missing)** on **14 full years**: `2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015, 2014, 2012`
 - **Media:** **`189` body diagrams** + **`113` option PNGs** + **`1,479` full-question snapshots** (`question_snapshot_path`)
 - **Integrity checks:** `0` empty texts without snapshot · `0` non-MTA MCQ/MSQ missing `correct_options` (when keyed) · `0` non-MTA NAT missing `nat_ranges_json` (when keyed)
 
@@ -30,13 +33,13 @@ Complete **20-year (`2007–2026`)** structured PYQ bank built by:
 | 2021 | 30 | 110 | 80 | 190 | 190 | 0 | 0 | 0 |
 | 2020 | 27 | 55 | 80 | 135 | 0 | 135 | 0 | 2 |
 | 2019 | 26 | 55 | 80 | 135 | 0 | 135 | 0 | 1 |
-| 2018 | 25 | 55 | 80 | 135 | 0 | 125 | 10 | 2 |
-| 2017 | 25 | 110 | 85 | 195 | 0 | 139 | 56 | 0 |
+| 2018 | 25 | 55 | 80 | 135 | 0 | 135 | 0 | 3 |
+| 2017 | 25 | 110 | 85 | 195 | 0 | 195 | 0 | 0 |
 | 2016 | 30 | 110 | 82 | 192 | 0 | 192 | 0 | 0 |
-| 2015 | 30 | 165 | 84 | 249 | 0 | 248 | 1 | 0 |
-| 2014 | 34 | 165 | 91 | 256 | 0 | 255 | 1 | 0 |
+| 2015 | 30 | 165 | 84 | 249 | 0 | 249 | 0 | 0 |
+| 2014 | 34 | 165 | 91 | 256 | 0 | 256 | 0 | 0 |
 | 2013 | 21 | 55 | 59 | 114 | 0 | 0 | 114 | 0 |
-| 2012 | 21 | 55 | 55 | 110 | 0 | 105 | 5 | 6 |
+| 2012 | 21 | 55 | 55 | 110 | 0 | 110 | 0 | 6 |
 | 2011 | 21 | 55 | 109 | 164 | 0 | 0 | 164 | 0 |
 | 2010 | 21 | 55 | 135 | 190 | 0 | 0 | 190 | 0 |
 | 2009 | 1 | 60 | 0 | 60 | 0 | 0 | 60 | 0 |

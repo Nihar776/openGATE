@@ -1,12 +1,7 @@
 {
-  "total_missing_keys": 771,
+  "total_missing_keys": 698,
   "missing_by_year": {
-    "2018": 10,
-    "2017": 56,
-    "2015": 1,
-    "2014": 1,
     "2013": 114,
-    "2012": 5,
     "2011": 164,
     "2010": 190,
     "2009": 60,
@@ -14,46 +9,6 @@
     "2007": 85
   },
   "details": [
-    {
-      "exam_year": 2018,
-      "section": "GA",
-      "paper_code": "CE",
-      "shift": "S1",
-      "missing_count": 10,
-      "source_pdfs": "pyps/question_papers/CE/2018_CE1.pdf"
-    },
-    {
-      "exam_year": 2017,
-      "section": "GA",
-      "paper_code": "CS",
-      "shift": "S1",
-      "missing_count": 1,
-      "source_pdfs": "pyps/question_papers/CS/2017_CS1.pdf"
-    },
-    {
-      "exam_year": 2017,
-      "section": "TECHNICAL",
-      "paper_code": "CS",
-      "shift": "S1",
-      "missing_count": 55,
-      "source_pdfs": "pyps/question_papers/CS/2017_CS1.pdf"
-    },
-    {
-      "exam_year": 2015,
-      "section": "GA",
-      "paper_code": "EC",
-      "shift": "S3",
-      "missing_count": 1,
-      "source_pdfs": "pyps/question_papers/EC/EC2015.pdf"
-    },
-    {
-      "exam_year": 2014,
-      "section": "GA",
-      "paper_code": "CY",
-      "shift": null,
-      "missing_count": 1,
-      "source_pdfs": "pyps/question_papers/CY/CY2014.pdf"
-    },
     {
       "exam_year": 2013,
       "section": "GA",
@@ -125,30 +80,6 @@
       "shift": null,
       "missing_count": 55,
       "source_pdfs": "pyps/question_papers/CS/2013_CS.pdf"
-    },
-    {
-      "exam_year": 2012,
-      "section": "GA",
-      "paper_code": "BT",
-      "shift": null,
-      "missing_count": 2,
-      "source_pdfs": "pyps/question_papers/BT/BT2012.pdf"
-    },
-    {
-      "exam_year": 2012,
-      "section": "GA",
-      "paper_code": "CE",
-      "shift": null,
-      "missing_count": 1,
-      "source_pdfs": "pyps/question_papers/CE/2012_CE.pdf"
-    },
-    {
-      "exam_year": 2012,
-      "section": "GA",
-      "paper_code": "IN",
-      "shift": null,
-      "missing_count": 2,
-      "source_pdfs": "pyps/question_papers/IN/IN2012.pdf"
     },
     {
       "exam_year": 2011,

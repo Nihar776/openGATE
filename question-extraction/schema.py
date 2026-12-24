@@ -83,6 +83,7 @@ CREATE TABLE IF NOT EXISTS answer_keys (
     nat_ranges_json     TEXT,         -- JSON list of [min,max] pairs for disjoint OR ranges
     is_mta              INTEGER NOT NULL DEFAULT 0,
     key_source          TEXT NOT NULL CHECK (key_source IN ('final', 'integrated', 'provisional', 'missing')),
+    key_origin          TEXT CHECK (key_origin IS NULL OR key_origin IN ('iitm_bulk', 'iitm_download', 'ndli', 'community')),
     is_active           INTEGER NOT NULL DEFAULT 1,
     raw_answer_text     TEXT,
     source_key_pdf      TEXT,
@@ -139,6 +140,7 @@ SELECT
     a.is_mta,
     a.raw_answer_text,
     a.key_source,
+    a.key_origin,
     q.appearance_count,
     q.content_hash,
     q.source_pdf,
@@ -159,6 +161,11 @@ def migrate_db(conn: sqlite3.Connection) -> None:
     ak_cols = {r[1] for r in conn.execute("PRAGMA table_info(answer_keys)").fetchall()}
     if "nat_ranges_json" not in ak_cols:
         conn.execute("ALTER TABLE answer_keys ADD COLUMN nat_ranges_json TEXT")
+    if "key_origin" not in ak_cols:
+        conn.execute(
+            "ALTER TABLE answer_keys ADD COLUMN key_origin TEXT "
+            "CHECK (key_origin IS NULL OR key_origin IN ('iitm_bulk', 'iitm_download', 'ndli', 'community'))"
+        )
     conn.commit()
 
 

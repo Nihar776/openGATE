@@ -7,17 +7,24 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Commit 
 ## [Unreleased]
 
 ### Added
+- **Added `key_origin` provenance column on `answer_keys` and `v_master_with_answers`** (`CHECK` allows `iitm_bulk`, `iitm_download`, `ndli`, `community`, or `NULL` when missing): `iitm_bulk: 1,335` (`2012–2020` Drive ZIPs), `iitm_download: 1,203` (`2021–2026` separate IITM PDFs), `ndli: 72`, `NULL: 698` (`missing`). Re-exported `answer_keys.csv` and `master_with_answers.csv`.
+- **NDLI official key backfill (`73` keys recovered):**
+  - Added `question-extraction/keys_ndli_verified.json` and `question-extraction/backfill_ndli_keys.py` filling **`2017_CS1`** (`55` Tech + `1` GA from downloaded NDLI PDF pp. 28–29), **`2018_CE1`** (`10` GA, incl. `Q.4 = Marks to All`), **`2014_CY`** (`1` GA), **`2012_BT/CE/IN`** (`5` GA), and local **`2015_EC S3 Q.6`** (`A`, page-wrap checkmark fix).
+  - **`14` full years now have `0` missing official keys:** `2026–2014` + `2012`. Remaining missing keys: **`698`** (strictly `2013, 2011, 2010, 2009, 2008, 2007`, which also lack keys on NDLI).
 - **Official GATE 2027 Syllabi (`syllabus/`)**: downloaded official **CS** (`10` sections), **DA** (`7` sections), and **GA** (`4` sections) PDFs from IIT Madras (`gate2027.iitm.ac.in/exam_papers_and_syllabus`) into `syllabus/raw/`, plus structured JSON (`cs_syllabus.json`, `da_syllabus.json`, `ga_syllabus.json`) and `syllabus/README.md` for Phase 2 topic tagging.
 - **Batches D & E — Completed all 20 years (`2007–2026`) of Phase 1!**
   - Visually-verified official `2019` key file `question-extraction/keys_2019_verified.json` (`135/135` exact keys across all `8` GA sets + `2019_CS`, incl. `Set-4 GA Q.4 = Mark to All`, `Set-9 GA Q.10 = B OR D`, `CS Q.12 = C OR D`, `CS Q.42 = 3.7 to 3.8 OR 4.0 to 4.1`).
   - `question-extraction/run_batches_d_e.py` covering `2019` (`26` PDFs / `8` sets), `2011` (`4` native + `17` scanned), `2010` (`21` scanned), and Batch E (`2009_CS` `60` Qs, `2008_CS` `85` Qs, `2007_CS` `85` Qs; `57` non-CS PDFs skipped).
-  - Generated `question-bank/batch_de_report.json` and `question-bank/missing_keys_report.json` (`771` questions without official keys in the archive PDFs).
-- **Final 20-year DB totals (`2007–2026`):** **`501` paper-sessions** (`533/533` PDFs accounted for), **`3,308` unique Qs** (**`1,880` Technical CS/DA** + **`1,428` unique GA**), **`6,701` appearances**, **`2,537` matched keys** (`1,203` final + `1,334` integrated, `22` MTA), **`771` missing**, `189` body diagrams + `113` option PNGs + `1,479` question snapshots.
+  - Generated `question-bank/batch_de_report.json` and `question-bank/missing_keys_report.json` (`698` remaining missing keys after NDLI backfill).
+- **Final 20-year DB totals (`2007–2026`):** **`501` paper-sessions** (`533/533` PDFs accounted for), **`3,308` unique Qs** (**`1,880` Technical CS/DA** + **`1,428` unique GA**), **`6,701` appearances**, **`2,610` matched keys** (`1,203` final + `1,407` integrated, `23` MTA), **`698` missing**, `189` body diagrams + `113` option PNGs + `1,479` question snapshots.
 
-### Planned (Phase 2)
-- Backfill external official keys for the `771` archive-omitted items listed in `missing_keys_report.json` (`2007–2011`, `2013`, `2017_CS1`).
-- Optional local VLM / math-to-LaTeX upgrade over `question-bank/snapshots/` for scanned CS equations.
-- Build the GATE preparation & placement web platform on top of `gate_master.db`.
+### Planned (Finish Phase 1 → Start Phase 2)
+- **Finish Phase 1:** Backfill the remaining **`698`** missing keys listed in `question-bank/missing_keys_report.json` (`395` CS Technical across `2007–2011`, `2013`, plus `303` GA across `2010, 2011, 2013` — none present in IIT archive or NDLI; source from external archived/community keys such as GATE Overflow / GeeksforGeeks with explicit `key_source` tagging).
+- **Phase 2 — Categorize, Cluster & Sort by Difficulty:**
+  - Map & cluster all `3,308` questions into official syllabus sections and topics using `syllabus/cs_syllabus.json`, `syllabus/da_syllabus.json`, and `syllabus/ga_syllabus.json` (hybrid rules + LLM/VLM).
+  - Estimate and assign question difficulty and sort by difficulty.
+  - Add new columns (`syllabus_section`, `topic`, `difficulty`, plus supporting metadata such as `difficulty_score` / `tag_confidence` / `tag_source` or a `question_topics` table for `CS` ↔ `DA` overlap — keeping existing `questions.section` as `'GA' | 'TECHNICAL'`).
+- **Later / Optional:** Local VLM / math-to-LaTeX upgrade over `question-bank/snapshots/`; normalized `question_assets` table; GATE prep & placement web platform.
 
 ## [2026-12-24] — Batch C (`GATE 2021`) Complete (`04683e1`)
 

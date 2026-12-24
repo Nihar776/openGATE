@@ -15,10 +15,11 @@ Build a master PYQ bank (`question-bank/`) for GATE preparation + placement read
 - **Extracted years (20 / 20):** Every single official year **`2007–2026`** complete!
 - **PDFs progress (`533 / 533` QPs accounted for):** `476` active processed (`187` Phase 1 + `112` Batch A + `77` Batch B + `29` Batch C + `68` Batch D + `3` Batch E) · **`0` remaining** · `57` skipped (`2007–2009` non-CS, no GA)
 - **Combined DB (`question-bank/gate_master.db`):** `501` sessions · **`3,308` unique Qs** (`1,880` Tech + `1,428` GA) · **`6,701` appearances**
-- **Question types:** `MCQ: 1,822` · `MSQ: 204` · `NAT: 512` · `UNKNOWN: 770` *(missing-key questions)*
+- **Question types:** `MCQ: 1,874` · `MSQ: 204` · `NAT: 532` · `UNKNOWN: 698` *(missing-key questions)*
 - **Extraction methods:** `native_text: 1,829` · `hybrid: 579` · `ocr: 900`
 - **Media:** `189` body diagrams + `113` option PNGs + `1,479` full-question snapshots (`question_snapshot_path`)
-- **Answer keys:** **`2,537` matched** (`1,203` final + `1,334` integrated; `22` MTA) · **`771` missing** (tracked in `question-bank/missing_keys_report.json`)
+- **Answer keys:** **`2,610` matched** (`1,203` final + `1,407` integrated; `23` MTA) · **`698` missing** (tracked in `question-bank/missing_keys_report.json`; `14` full years at `0` missing!)
+- **Key provenance (`key_origin`):** `iitm_bulk: 1,335` · `iitm_download: 1,203` · `ndli: 72` · `community: 0` · `NULL: 698` (missing)
 - **Integrity checks:** `0` empty texts w/o snapshot (`4` w/ snapshot) · `0` keyed non-MTA MCQ/MSQ missing `correct_options` · `0` keyed non-MTA NAT missing `nat_ranges_json`
 
 | Year | Sessions | Tech | GA | Total | Final | Integrated | Missing | MTA |
@@ -31,13 +32,13 @@ Build a master PYQ bank (`question-bank/`) for GATE preparation + placement read
 | 2021 | 30 | 110 | 80 | 190 | 190 | 0 | 0 | 0 |
 | 2020 | 27 | 55 | 80 | 135 | 0 | 135 | 0 | 2 |
 | 2019 | 26 | 55 | 80 | 135 | 0 | 135 | 0 | 1 |
-| 2018 | 25 | 55 | 80 | 135 | 0 | 125 | 10 | 2 |
-| 2017 | 25 | 110 | 85 | 195 | 0 | 139 | 56 | 0 |
+| 2018 | 25 | 55 | 80 | 135 | 0 | 135 | 0 | 3 |
+| 2017 | 25 | 110 | 85 | 195 | 0 | 195 | 0 | 0 |
 | 2016 | 30 | 110 | 82 | 192 | 0 | 192 | 0 | 0 |
-| 2015 | 30 | 165 | 84 | 249 | 0 | 248 | 1 | 0 |
-| 2014 | 34 | 165 | 91 | 256 | 0 | 255 | 1 | 0 |
+| 2015 | 30 | 165 | 84 | 249 | 0 | 249 | 0 | 0 |
+| 2014 | 34 | 165 | 91 | 256 | 0 | 256 | 0 | 0 |
 | 2013 | 21 | 55 | 59 | 114 | 0 | 0 | 114 | 0 |
-| 2012 | 21 | 55 | 55 | 110 | 0 | 105 | 5 | 6 |
+| 2012 | 21 | 55 | 55 | 110 | 0 | 110 | 0 | 6 |
 | 2011 | 21 | 55 | 109 | 164 | 0 | 0 | 164 | 0 |
 | 2010 | 21 | 55 | 135 | 190 | 0 | 0 | 190 | 0 |
 | 2009 | 1 | 60 | 0 | 60 | 0 | 0 | 60 | 0 |
@@ -77,7 +78,15 @@ Rationale:
 - [x] **Batch D (`2019, 2011, 2010` — 68 PDFs):** `2019` (`8` GA sets + `2019_CS`, `135/135` visually-verified keys!), `2011` (`55` CS + `109` unique GA, `4` native + `17` scanned), `2010` (`55` CS + `135` unique GA)
 - [x] **Batch E (`2009, 2008, 2007` CS only — 3 PDFs):** `2009_CS` (`60/60`), `2008_CS` (`85/85`), `2007_CS` (`85/85`) — `57` non-CS PDFs skipped (no GA)
 - [x] **Missing-keys inventory:** Generated `question-bank/missing_keys_report.json` (`771` items across archive-omitted papers)
-- [ ] **Phase 2 (Optional):** Local VLM / math-to-LaTeX upgrade for scanned CS formulas; normalized `question_assets` table if moving media to S3/CDN; build prep & placement web platform
+- [x] **Syllabi fetched (`a921263`):** Official GATE 2027 **CS**, **DA**, and **GA** PDFs + structured JSON under `syllabus/`
+- [x] **NDLI Official Key Backfill (`73` keys):** Recovered `2017_CS1` (`55` Tech + `1` GA), `2018_CE1` (`10` GA, incl. `Q.4 = Marks to All`), `2014_CY` (`1` GA), `2012_BT/CE/IN` (`5` GA), and local `2015_EC S3 Q.6` (`A`, page-wrap fix) via `keys_ndli_verified.json` + `backfill_ndli_keys.py`. **`14` full years now at `0` missing (`2026–2014` + `2012`)!**
+- [ ] **Phase 1 (Remaining) — Backfill `698` missing answer keys:** Strictly the 6 years absent from both IIT archive and NDLI (`2013`, `2011`, `2010`, `2009`, `2008`, `2007`): priority `395` CS Technical (`2007_CS` `85`, `2008_CS` `85`, `2009_CS` `60`, `2010_CS` `55`, `2011_CS` `55`, `2013_CS` `55`), then `303` GA (`2010` `135`, `2011` `109`, `2013` `59`).
+- [ ] **Phase 2 — Categorize, Cluster & Grade Questions (Next After Missing Keys):**
+  1. Map every question to official syllabus **section** and **topic** using `syllabus/cs_syllabus.json`, `syllabus/da_syllabus.json`, and `syllabus/ga_syllabus.json` (hybrid Python rules + LLM/VLM for ambiguous or snapshot-only Qs).
+  2. Identify and assign **difficulty** (e.g., `easy`, `medium`, `hard`, plus numeric rank/score for sorting).
+  3. Add new columns/tables cleanly (`syllabus_section` — *note: avoid colliding with existing `questions.section` which holds `'GA' | 'TECHNICAL'`* — plus `topic`, `difficulty`, and optional `difficulty_score`, `tag_confidence`, `tag_source`, or a normalized `question_topics` table for cross-paper `CS` ↔ `DA` overlap tags).
+  4. Sort/export clustered question views and CSVs by `(syllabus_section, topic, difficulty)`.
+- [ ] **Phase 3 (Later / Optional):** Local VLM / math-to-LaTeX upgrade over `question-bank/snapshots/` for scanned CS formulas; normalized `question_assets` table if moving media to S3/CDN; build prep & placement web platform
 
 ---
 
@@ -131,6 +140,12 @@ Rationale:
 ---
 
 ## Session Log
+
+### 2026-12-24 — NDLI Official Key Backfill (`73` Keys Recovered!)
+- Inspected authenticated NDLI portal (`ndl.gov.in/cd_document/gate/gate/root`): downloaded `2017_cs1_2017.pdf` (29 pp., native key table pp. 28–29) and verified official keys for `2018_CE1`, `2014_CY`, and `2012_BT/CE/IN`. Confirmed `2013` and `2007–2011` lack keys on NDLI too.
+- Verified `EC2015.pdf` p. 55 green checkmark (`1. A`) for the page-wrapped `2015_EC S3 GA Q.6`.
+- Wrote `keys_ndli_verified.json` + `backfill_ndli_keys.py`, updated `gate_master.db`, re-exported all 7 CSVs, and regenerated `missing_keys_report.json`.
+- **DB totals:** `2,610` matched keys (`1,203` final + `1,407` integrated, `23` MTA) · **`698` missing** (`0` missing across **14 full years**: `2026–2014` + `2012`) · `bad_mcq=0, bad_nat=0`.
 
 ### 2026-12-24 — Batches D & E Complete (**All 20 Years `2007–2026` Done!**)
 - Pushed `04683e1` (Batch C, `GATE 2021`) to `github` (`Nihar776/openGATE`).

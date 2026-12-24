@@ -5998,19 +5998,19 @@ The solid line in the graph below refers to annual sale of crackers and the dash
 to the annual crow births in India. Choose the most appropriate inference from the above
 data.",There is a strong correlation between crow birth and cracker sales.,Cracker usage increases crow birth rate.,"If cracker sale declines, crow birth will decline.","Increased birth rate of crows will cause an increase in the sale of crackers.
 Agricultural Engineering",1,diagrams/ga/2018/AG/2018_AG_GA_Q10.png,,,,,4569ca1ff44cfb24,pyps/question_papers/AG/AG2018.pdf,2,3,10,native_text,
-GA_2018_S7_0EB19AD3,GA,2018,CE,S1,7,1,UNKNOWN,1,"“The driver applied the _______ as soon as she approached the hotel where she wanted to
+GA_2018_S7_0EB19AD3,GA,2018,CE,S1,7,1,MCQ,1,"“The driver applied the _______ as soon as she approached the hotel where she wanted to
 take a ________.”
 The words that best fill the blanks in the above sentence are","brake, break","break, break","brake, brake","break, brake",0,,,,,,0eb19ad31df8dc1a,pyps/question_papers/CE/2018_CE1.pdf,1,1,1,native_text,
-GA_2018_S7_5E841739,GA,2018,CE,S1,7,2,UNKNOWN,1,"“It is no surprise that every society has had codes of behaviour; however, the nature of
+GA_2018_S7_5E841739,GA,2018,CE,S1,7,2,MCQ,1,"“It is no surprise that every society has had codes of behaviour; however, the nature of
 these codes is often _________.”
 The word that best fills the blank in the above sentence is",unpredictable,simple,expected,strict,0,,,,,,5e8417394bc3a81a,pyps/question_papers/CE/2018_CE1.pdf,1,1,1,native_text,
-GA_2018_S7_BDF6860C,GA,2018,CE,S1,7,3,UNKNOWN,1,"Hema’s age is 5 years more than twice Hari’s age. Suresh’s age is 13 years less than 10
+GA_2018_S7_BDF6860C,GA,2018,CE,S1,7,3,MCQ,1,"Hema’s age is 5 years more than twice Hari’s age. Suresh’s age is 13 years less than 10
 times Hari’s age. If Suresh is 3 times as old as Hema, how old is Hema?",14,17,18,19,0,,,,,,bdf6860cecd04421,pyps/question_papers/CE/2018_CE1.pdf,1,1,1,native_text,
-GA_2018_S7_2D825834,GA,2018,CE,S1,7,4,UNKNOWN,1,"Tower A is 90 m tall and tower B is 140 m tall. They are 100 m apart. A horizontal
+GA_2018_S7_2D825834,GA,2018,CE,S1,7,4,MCQ,1,"Tower A is 90 m tall and tower B is 140 m tall. They are 100 m apart. A horizontal
 skywalk connects the floors at 70 m in both the towers. If a taut rope connects the top of
 tower A to the bottom of tower B, at what distance (in meters) from tower A will the rope
 intersect the skywalk?",22.22,50,57.87,77.78,0,,,,,,2d825834a7c3df05,pyps/question_papers/CE/2018_CE1.pdf,1,1,1,native_text,
-GA_2018_S7_58ECB1EC,GA,2018,CE,S1,7,5,UNKNOWN,1,"The temperature 𝑇 in a room varies as a function of the outside temperature 𝑇0 and the
+GA_2018_S7_58ECB1EC,GA,2018,CE,S1,7,5,MCQ,1,"The temperature 𝑇 in a room varies as a function of the outside temperature 𝑇0 and the
 number of persons in the room 𝑝, according to the relation 𝑇= Κ (Θ𝑝+ 𝑇0), where Θ and
 Κ are constants. What would be the value of Θ given the following data?
 𝑻𝟎
@@ -6022,12 +6022,12 @@ number of persons in the room 𝑝, according to the relation 𝑇= Κ (Θ𝑝+ 
 30
 5
 42.0",0.8,1.0,2.0,10.0,0,,,,,,58ecb1ecc25d437b,pyps/question_papers/CE/2018_CE1.pdf,1,1,1,native_text,
-GA_2018_S7_54BEE529,GA,2018,CE,S1,7,6,UNKNOWN,2,"A fruit seller sold a basket of fruits at 12.5% loss. Had he sold it for Rs. 108 more, he
+GA_2018_S7_54BEE529,GA,2018,CE,S1,7,6,MCQ,2,"A fruit seller sold a basket of fruits at 12.5% loss. Had he sold it for Rs. 108 more, he
 would have made a 10% gain. What is the loss in Rupees incurred by the fruit seller?",48,52,60,108,0,,,,,,54bee529e4d5bbea,pyps/question_papers/CE/2018_CE1.pdf,2,2,1,native_text,
-GA_2018_S7_F21592D2,GA,2018,CE,S1,7,7,UNKNOWN,2,"The price of a wire made of a superalloy material is proportional to the square of its length.
+GA_2018_S7_F21592D2,GA,2018,CE,S1,7,7,MCQ,2,"The price of a wire made of a superalloy material is proportional to the square of its length.
 The price of 10 m length of the wire is Rs. 1600. What would be the total price (in Rs.) of
 two wires of lengths 4 m and 6m?",768,832,1440,1600,0,,,,,,f21592d2087042c6,pyps/question_papers/CE/2018_CE1.pdf,2,2,1,native_text,
-GA_2018_S7_4E30B260,GA,2018,CE,S1,7,8,UNKNOWN,2,"Which of the following function(s) is an accurate description of the graph for the range(s)
+GA_2018_S7_4E30B260,GA,2018,CE,S1,7,8,MCQ,2,"Which of the following function(s) is an accurate description of the graph for the range(s)
 indicated?
 (i)
 𝑦= 2𝑥+ 4 for -3 ≤𝑥≤-1
@@ -6037,7 +6037,7 @@ indicated?
 𝑦= ||𝑥| -1| for -1 ≤𝑥≤2
 (iv)
 𝑦= 1 for 2 ≤𝑥≤3","(i), (ii) and (iii) only.","(i), (ii) and (iv) only.",(i) and (iv) only.,(ii) and (iv) only.,1,diagrams/ga/2018/CE/2018_CE_S1_GA_Q08.png,,,,,4e30b260ec2feb90,pyps/question_papers/CE/2018_CE1.pdf,2,2,1,native_text,
-GA_2018_S7_32724482,GA,2018,CE,S1,7,9,UNKNOWN,2,"Consider a sequence of numbers 𝑎1, 𝑎2, 𝑎3, ⋯, 𝑎𝑛 where 𝑎𝑛=
+GA_2018_S7_32724482,GA,2018,CE,S1,7,9,MCQ,2,"Consider a sequence of numbers 𝑎1, 𝑎2, 𝑎3, ⋯, 𝑎𝑛 where 𝑎𝑛=
 1
 1
 𝑛-
@@ -6061,7 +6061,7 @@ GA_2018_S7_32724482,GA,2018,CE,S1,7,9,UNKNOWN,2,"Consider a sequence of numbers 
 1
 52)","(1 +
 52)",1 -(,0,,,,,,32724482ea54eb3a,pyps/question_papers/CE/2018_CE1.pdf,2,2,1,native_text,
-GA_2018_S7_378788AB,GA,2018,CE,S1,7,10,UNKNOWN,2,"Each of the letters arranged as below represents a unique integer from 1 to 9. The letters are
+GA_2018_S7_378788AB,GA,2018,CE,S1,7,10,MCQ,2,"Each of the letters arranged as below represents a unique integer from 1 to 9. The letters are
 positioned in the figure such that (A × B × C), (B × G × E) and (D × E × F) are equal.
 Which integer among the following choices cannot be represented by the letters A, B, C, D,
 E, F or G?
@@ -6649,7 +6649,7 @@ GA_2017_S1_3D5B8736,GA,2017,CS,S1,,57,MCQ,1,Research in the workplace reveals th
 GA_2017_S1_567933E6,GA,2017,CS,S1,,58,MCQ,1,"Rahul. Murali. Srinivas and Allil are seated around a square table. Rahul is sitting to the left of
 Murali. Srinivas is sitting to the light of Arul. of the following pairs are seated opposite each
 other?",Rahul and Murali,Srinivas and Arul,Srinivas and Murali,Srinivas and Rahul,1,,,,,,567933e63f7b5a20,pyps/question_papers/CS/2017_CS1.pdf,25,25,2,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_GA_Q58.png
-GA_2017_S1_39A5EBB9,GA,2017,CS,S1,,59,UNKNOWN,1,"Emd the smallest number y suc
+GA_2017_S1_39A5EBB9,GA,2017,CS,S1,,59,MCQ,1,"Emd the smallest number y suc
 y X 162 IS a perfect
 cube.",24,27,32,36,1,,,,,,39a5ebb9a353b7d7,pyps/question_papers/CS/2017_CS1.pdf,25,25,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_GA_Q59.png
 GA_2017_S1_3E8D9D78,GA,2017,CS,S1,,60,MCQ,1,The probability that a k-digit number does NOT contain the digits 0. 5. or 9 is,0.3k,0.6k,0.7k,0.9k,1,,,,,,3e8d9d786b039166,pyps/question_papers/CS/2017_CS1.pdf,25,26,2,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_GA_Q60.png
@@ -7986,7 +7986,7 @@ Rs. 50/ USD to Rs. 60/ USD. India’s GDP in USD during the period 2012-2013",in
 GA_2014_S9_7A46E38B,GA,2014,CS,S3,9,9,MCQ,2,"The ratio of male to female students in a college for five years is plotted in the following line graph.
 If the number of female students in 2011 and 2012 is equal, what is the ratio of male students in",1:1,2:1,1.5:1,2.5:1,1,diagrams/technical/2014/CS_S3/2014_CS_S3_GA_Q09.png,,,,,7a46e38b9772b58b,pyps/question_papers/CS/2014_CS.pdf,52,52,2,native_text,
 GA_2014_S9_98C94FDC,GA,2014,CS,S3,9,10,MCQ,2,"Consider the equation: (7526)8 - (Y)8 = (4364)8 , where (X)N stands for X to the base N. Find Y.",1634,1737,3142,3162,0,,,,,,98c94fdc07947e52,pyps/question_papers/CS/2014_CS.pdf,52,52,2,native_text,
-GA_2014_CY_F3DA13BF,GA,2014,CY,,,10,UNKNOWN,2,"The monthly rainfall chart based on 50 years of rainfall in Agra is shown in the following figure.
+GA_2014_CY_F3DA13BF,GA,2014,CY,,,10,MCQ,2,"The monthly rainfall chart based on 50 years of rainfall in Agra is shown in the following figure.
 Which of the following are true? (k percentile is the value such that k percent of the data fall below
 that value)
 (i) On average, it rains more in July than in December
@@ -8638,9 +8638,9 @@ reflects, not a single newspaper has reported on their existence.
 Which one of the following inferences may be drawn with the greatest accuracy from the above
 passage?",Nobody other than the government officials knew about the existence of the documents.,Newspapers did report about the documents but nobody cared.,Media reports did not show the existence of the documents.,"The documents reveal the attitude of the government officials.
 GA_FN_Online",0,,,,,,4de1948c420be8bc,pyps/question_papers/AR/AR2012.pdf,11,11,3,native_text,
-GA_2012_BT_028721A6,GA,2012,BT,,,62,UNKNOWN,2,"Given the sequence of terms, AD CG FK JP, the next term is",OV,OW,PV,"PW
+GA_2012_BT_028721A6,GA,2012,BT,,,62,MCQ,2,"Given the sequence of terms, AD CG FK JP, the next term is",OV,OW,PV,"PW
 BT",0,,,,,,028721a660130b48,pyps/question_papers/BT/BT2012.pdf,10,10,1,native_text,
-GA_2012_BT_566F7C59,GA,2012,BT,,,65,UNKNOWN,2,"A political party orders an arch for the entrance to the ground in which the annual convention is
+GA_2012_BT_566F7C59,GA,2012,BT,,,65,MCQ,2,"A political party orders an arch for the entrance to the ground in which the annual convention is
 being held. The profile of the arch follows the equation y = 2x - 0.1x2 where y is the height of the
 arch in meters. The maximum possible height of the arch is",8 meters,10 meters,12 meters,"14 meters
 BT
@@ -8652,7 +8652,7 @@ BT",0,,,,,,566f7c5981979001,pyps/question_papers/BT/BT2012.pdf,11,16,1,native_te
 GA_2012_CE_17066731,GA,2012,CE,,,61,MCQ,2,"A political party orders an arch for the entrance to the ground in which the annual convention is
 being held. The profile of the arch follows the equation y = 2x - 0.1x2 where y is the height of the
 arch in meters. The maximum possible height of the arch is",8 meters,10 meters,12 meters,14 meters,0,,,,,,17066731f4ff59d6,pyps/question_papers/CE/2012_CE.pdf,11,11,3,native_text,
-GA_2012_CE_1A0C95BC,GA,2012,CE,,,62,UNKNOWN,2,"Wanted Temporary, Part-time persons for the post of Field Interviewer to conduct personal
+GA_2012_CE_1A0C95BC,GA,2012,CE,,,62,MCQ,2,"Wanted Temporary, Part-time persons for the post of Field Interviewer to conduct personal
 interviews to collect and collate economic data. Requirements: High School-pass, must be
 available for Day, Evening and Saturday work. Transportation paid, expenses reimbursed.
 Which one of the following is the best inference from the above advertisement?",Gender-discriminatory,Xenophobic,Not designed to make the post attractive,"Not gender-discriminatory
@@ -8788,10 +8788,10 @@ Other expenses
 1800
 The approximate percentage of the monthly budget NOT spent on savings is",10%,14%,81%,"86%
 EE-A",0,,,,,,577ebe6ffcee9d53,pyps/question_papers/EE/EE2012.pdf,14,14,2,native_text,
-GA_2012_IN_1DFD836E,GA,2012,IN,,,61,UNKNOWN,2,"Raju has 14 currency notes in his pocket consisting of only Rs. 20 notes and Rs. 10 notes. The total
+GA_2012_IN_1DFD836E,GA,2012,IN,,,61,MCQ,2,"Raju has 14 currency notes in his pocket consisting of only Rs. 20 notes and Rs. 10 notes. The total
 money value of the notes is Rs. 230. The number of Rs. 10 notes that Raju has is",5,6,9,"10
 IN",0,,,,,,1dfd836eb34640b1,pyps/question_papers/IN/IN2012.pdf,13,13,1,native_text,
-GA_2012_IN_949F43D6,GA,2012,IN,,,65,UNKNOWN,2,"There are eight bags of rice looking alike, seven of which have equal weight and one is slightly
+GA_2012_IN_949F43D6,GA,2012,IN,,,65,MCQ,2,"There are eight bags of rice looking alike, seven of which have equal weight and one is slightly
 heavier. The weighing balance is of unlimited capacity. Using this balance, the minimum number
 of weighings required to identify the heavier bag is",2,3,4,"8
 IN",0,,,,,,949f43d6b35de5e9,pyps/question_papers/IN/IN2012.pdf,14,14,1,native_text,
@@ -19817,15 +19817,15 @@ phase. Node Q has a packet to transmit at time t=0 and begins to carrier-sense t
 The maximum distance d (in meters, rounded to the closest integer) that allows Q to
 successfully avoid a collision between its proposed transmission and P’s ongoing
 transmission is _____.",,,,,0,,,,,,164f8ffd927a2110,pyps/question_papers/CS/2018_CS.pdf,23,23,1,native_text,
-TECH_GATE2017_CS_S1_Q01,TECHNICAL,2017,CS,S1,,1,UNKNOWN,1,"The statement (—1 p) (7 q) is logically equivalent to which of the statements below?
+TECH_GATE2017_CS_S1_Q01,TECHNICAL,2017,CS,S1,,1,MCQ,1,"The statement (—1 p) (7 q) is logically equivalent to which of the statements below?
 l.
 11.
 111. G q) v P",I only,landlVon1y,11 only,11 and 111 only,1,,,,,,a7dfbf3f51a6cc7d,pyps/question_papers/CS/2017_CS1.pdf,2,2,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q01.png
-TECH_GATE2017_CS_S1_Q02,TECHNICAL,2017,CS,S1,,2,UNKNOWN,1,"Consider the first-order logic sentence F: . Assuming non-empty logical
+TECH_GATE2017_CS_S1_Q02,TECHNICAL,2017,CS,S1,,2,MCQ,1,"Consider the first-order logic sentence F: . Assuming non-empty logical
 domains. which of the sentences below are implied by F?
 11.
 111.",IVon1y,landlVon1y,11 only,11 andlllonly,1,,,,,,059e04077708728a,pyps/question_papers/CS/2017_CS1.pdf,2,3,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q02.png
-TECH_GATE2017_CS_S1_Q03,TECHNICAL,2017,CS,S1,,3,UNKNOWN,1,"- i = O where q are column vectors in
+TECH_GATE2017_CS_S1_Q03,TECHNICAL,2017,CS,S1,,3,MCQ,1,"- i = O where q are column vectors in
 Let c ..
 r. , cn be scalars. not all zero. such that qa
 Consider the set of linear equations
@@ -19842,7 +19842,7 @@ no solution
 infinitely many solutions
 (D)
 finitely many solutions",,,,,1,,,,,,0282143c662800f6,pyps/question_papers/CS/2017_CS1.pdf,3,3,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q03.png
-TECH_GATE2017_CS_S1_Q04,TECHNICAL,2017,CS,S1,,4,UNKNOWN,1,"Consider the following functions from positive integers to real numbers:
+TECH_GATE2017_CS_S1_Q04,TECHNICAL,2017,CS,S1,,4,MCQ,1,"Consider the following functions from positive integers to real numbers:
 100
 10, Cn. n, log211,
 n
@@ -19859,7 +19859,7 @@ n
 n
 100
 n",,,,,1,,,,,,23050efd1ba0f97e,pyps/question_papers/CS/2017_CS1.pdf,3,4,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q04.png
-TECH_GATE2017_CS_S1_Q05,TECHNICAL,2017,CS,S1,,5,UNKNOWN,1,"Consider the following table:
+TECH_GATE2017_CS_S1_Q05,TECHNICAL,2017,CS,S1,,5,MCQ,1,"Consider the following table:
 Al orithms
 Desi n Paradi ms
 (P) Kruskal
@@ -19873,11 +19873,11 @@ Match the algorithms to the design paradigms they are based on.
 (Q) (iii).
 (B) (P) (iii).
 (R) (iii)",,,,,1,,,,,,70746289c3a58e7f,pyps/question_papers/CS/2017_CS1.pdf,4,4,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q05.png
-TECH_GATE2017_CS_S1_Q06,TECHNICAL,2017,CS,S1,,6,UNKNOWN,1,"Let T be a binary search tree with 15 nodes. The minimum and maximum possible heights of T are:
+TECH_GATE2017_CS_S1_Q06,TECHNICAL,2017,CS,S1,,6,MCQ,1,"Let T be a binary search tree with 15 nodes. The minimum and maximum possible heights of T are:
 Note: The height ofa tree Il'ith a single node is 0.",4 and 15 respectively,3 and 14 respectively,4 and 14 respectively,3 and 15 respectively,1,,,,,,df08c305cec32bf4,pyps/question_papers/CS/2017_CS1.pdf,4,4,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q06.png
-TECH_GATE2017_CS_S1_Q07,TECHNICAL,2017,CS,S1,,7,UNKNOWN,1,"The n-bit fixed-point representation of an unsigned real number Xusesfbits for the fraction part. Let
+TECH_GATE2017_CS_S1_Q07,TECHNICAL,2017,CS,S1,,7,MCQ,1,"The n-bit fixed-point representation of an unsigned real number Xusesfbits for the fraction part. Let
 i = n — f. The range of decimal values for Xin this representation is",to 2i,2-1 to (2i -2-1),ot02i,oto (2i - 2-1),1,,,,,,795aa8c5478cb659,pyps/question_papers/CS/2017_CS1.pdf,4,5,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q07.png
-TECH_GATE2017_CS_S1_Q08,TECHNICAL,2017,CS,S1,,8,UNKNOWN,1,"Consider the C code fragment given below.
+TECH_GATE2017_CS_S1_Q08,TECHNICAL,2017,CS,S1,,8,MCQ,1,"Consider the C code fragment given below.
 typedef struct node {
 int data;
 node* next;
@@ -19890,7 +19890,7 @@ NULL) {
 p = p—>next;
 p—>next = m;
 Assuming that m and n point to valid NULL-tenninated linked lists. invocation of j oin will",append list m to the end of list n for all inputs.,either cause a null pointer dereference or append list m to the end of list n.,cause a null pointer dereference for all inputs.,append list n to the end of list m for all inputs.,1,,,,,,e10876731a7afe57,pyps/question_papers/CS/2017_CS1.pdf,5,5,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q08.png
-TECH_GATE2017_CS_S1_Q09,TECHNICAL,2017,CS,S1,,9,UNKNOWN,1,"When two 8-bit numbers .47 and B7 • • •Bo in 2's complement representation (with Ao and
+TECH_GATE2017_CS_S1_Q09,TECHNICAL,2017,CS,S1,,9,MCQ,1,"When two 8-bit numbers .47 and B7 • • •Bo in 2's complement representation (with Ao and
 as the least significant bits) are added using a ripple-carry adder, the sum bits obtained are
 S7 • • • So and the cany bits are C7 • • •Co . An overflow is said to have occurecl if
 the cany bit C7 is 1
@@ -19902,14 +19902,14 @@ all the early bits ( C 7 ,
 (D)
 (Ao.Bo.S0+Ao.B0
 •So) isl",,,,,1,,,,,,9b885537cbc8a130,pyps/question_papers/CS/2017_CS1.pdf,5,6,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q09.png
-TECH_GATE2017_CS_S1_Q10,TECHNICAL,2017,CS,S1,,10,UNKNOWN,1,"Consider the follovång context-free grammar over the alphabet = {a, b, c) with S as the start
+TECH_GATE2017_CS_S1_Q10,TECHNICAL,2017,CS,S1,,10,MCQ,1,"Consider the follovång context-free grammar over the alphabet = {a, b, c) with S as the start
 symbol:
 S -+ abScT I abcT
 Which one of the following represents the language generated by the above grammar?
 (A) In 21)
 (B) ... cbtnnl n, mi, 1712, , mn 2 1)
 (C) {(ab)n (cbtn)n I m, n 2 1)",,,,,1,,,,,,f94e617d73b1c490,pyps/question_papers/CS/2017_CS1.pdf,6,6,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q10.png
-TECH_GATE2017_CS_S1_Q11,TECHNICAL,2017,CS,S1,,11,UNKNOWN,1,"Consider the C struct defined below:
+TECH_GATE2017_CS_S1_Q11,TECHNICAL,2017,CS,S1,,11,MCQ,1,"Consider the C struct defined below:
 struct data {
 int marks [100] ;
 char grade;
@@ -19925,13 +19925,13 @@ Register direct addressing mode. RI
 (D)
 Index addressing mode, X(RI), where X is an offset represented in 2's complement 16-
 bit representation.",,,,,1,,,,,,bc5c0e8a47ee06e4,pyps/question_papers/CS/2017_CS1.pdf,6,7,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q11.png
-TECH_GATE2017_CS_S1_Q12,TECHNICAL,2017,CS,S1,,12,UNKNOWN,1,"Consider the following intermediate program in three address code
+TECH_GATE2017_CS_S1_Q12,TECHNICAL,2017,CS,S1,,12,MCQ,1,"Consider the following intermediate program in three address code
 one of the following conesponds to a static single assignment fonn of the above code?
 (B)
 (C)
 (D)
 Cll = P * c",,,,,1,,,,,,3f81c2825ec9cac5,pyps/question_papers/CS/2017_CS1.pdf,7,8,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q12.png
-TECH_GATE2017_CS_S1_Q13,TECHNICAL,2017,CS,S1,,13,UNKNOWN,1,"Consider the following C code:
+TECH_GATE2017_CS_S1_Q13,TECHNICAL,2017,CS,S1,,13,MCQ,1,"Consider the following C code:
 #include <stdio
 int *assignval (int *x,
 int val)
@@ -19959,12 +19959,12 @@ compiler elT01' because the comparison should be made as x =— NULL and not as 
 compiles successfully but execution may result in danglmg pointer
 (D)
 compiles successfully but execution may result in memory leak",,,,,1,,,,,,c35a5bac87be96a7,pyps/question_papers/CS/2017_CS1.pdf,8,8,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q13.png
-TECH_GATE2017_CS_S1_Q14,TECHNICAL,2017,CS,S1,,14,UNKNOWN,1,"Consider a TCP client and a TCP server nmning on two different machines. After completing data
+TECH_GATE2017_CS_S1_Q14,TECHNICAL,2017,CS,S1,,14,MCQ,1,"Consider a TCP client and a TCP server nmning on two different machines. After completing data
 transfer. the TCP client calls close to tenninate the connection and a FIN segment is sent to the
 TCP server. Server-side TCP responds by sending an ACK, which is received by the client-side TCP.
 As per the TCP connection state diagram (RFC 793). in which state does the client-side TCP
 connection wait for the FIN from the server-side TCP?",LAST-ACK,TIME-WAIT,FN-WAIT-I,FN-WAIT-2,1,,,,,,640bed9d00e92b76,pyps/question_papers/CS/2017_CS1.pdf,8,9,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q14.png
-TECH_GATE2017_CS_S1_Q15,TECHNICAL,2017,CS,S1,,15,UNKNOWN,1,"A sender S sends a message m to receiver R. which is digitally signed by S with its private key. In
+TECH_GATE2017_CS_S1_Q15,TECHNICAL,2017,CS,S1,,15,MCQ,1,"A sender S sends a message m to receiver R. which is digitally signed by S with its private key. In
 this scenario. one or more of the following security violations can take place.
 (I) S can launch a bilthday attack to replace m with a fraudulent message.
 (11) A third party attacker can launcha bilthday attack to replace witha fraudulent message.
@@ -19977,17 +19977,17 @@ Which of the following are possible security violations?
 (11) only
 (D)
 (11) and (111) only",,,,,1,,,,,,39cc82fcc893cdcb,pyps/question_papers/CS/2017_CS1.pdf,9,9,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q15.png
-TECH_GATE2017_CS_S1_Q16,TECHNICAL,2017,CS,S1,,16,UNKNOWN,1,"The following functional dependencies hold true for the relational schema R{V, W, X, Y, Z):
+TECH_GATE2017_CS_S1_Q16,TECHNICAL,2017,CS,S1,,16,MCQ,1,"The following functional dependencies hold true for the relational schema R{V, W, X, Y, Z):
 vw x
 Which of the following is ineducible equivalent for this set of functional dependencies?",,,,,1,,,,,,b79a26f8321d3a73,pyps/question_papers/CS/2017_CS1.pdf,9,10,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q16.png
-TECH_GATE2017_CS_S1_Q17,TECHNICAL,2017,CS,S1,,17,UNKNOWN,1,"Consider the following grammar:
+TECH_GATE2017_CS_S1_Q17,TECHNICAL,2017,CS,S1,,17,MCQ,1,"Consider the following grammar:
 p XQRS
 What is FOLLOW(Q)?",,,,,1,,,,,,a90cc0dc4c30960f,pyps/question_papers/CS/2017_CS1.pdf,10,10,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q17.png
-TECH_GATE2017_CS_S1_Q18,TECHNICAL,2017,CS,S1,,18,UNKNOWN,1,Threads of a process share,global variables but not heap.,heap but not global variables.,neither global variables nor heap.,both heap and global variables.,1,,,,,,bd6a27f48182bff5,pyps/question_papers/CS/2017_CS1.pdf,10,10,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q18.png
-TECH_GATE2017_CS_S1_Q19,TECHNICAL,2017,CS,S1,,19,UNKNOWN,1,"Let X be a Gaussian random valiable with mean 0 and variance c . Let Y = max(X, O) where
+TECH_GATE2017_CS_S1_Q18,TECHNICAL,2017,CS,S1,,18,MCQ,1,Threads of a process share,global variables but not heap.,heap but not global variables.,neither global variables nor heap.,both heap and global variables.,1,,,,,,bd6a27f48182bff5,pyps/question_papers/CS/2017_CS1.pdf,10,10,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q18.png
+TECH_GATE2017_CS_S1_Q19,TECHNICAL,2017,CS,S1,,19,NAT,1,"Let X be a Gaussian random valiable with mean 0 and variance c . Let Y = max(X, O) where
 max(a, b) is the maximum of a and b . The median of Y is",,,,,1,,,,,,797b3aefa7590b3d,pyps/question_papers/CS/2017_CS1.pdf,10,10,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q19.png
-TECH_GATE2017_CS_S1_Q20,TECHNICAL,2017,CS,S1,,20,UNKNOWN,1,Let T be a tree with 10 vertices. The sum of the degrees of all the vertices in T is,,,,,1,,,,,,4be4545497ca7bb8,pyps/question_papers/CS/2017_CS1.pdf,10,11,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q20.png
-TECH_GATE2017_CS_S1_Q21,TECHNICAL,2017,CS,S1,,21,UNKNOWN,1,"Consider the Kamaugh map given below. where X represents ""don 't care"" and blank represents 0.
+TECH_GATE2017_CS_S1_Q20,TECHNICAL,2017,CS,S1,,20,NAT,1,Let T be a tree with 10 vertices. The sum of the degrees of all the vertices in T is,,,,,1,,,,,,4be4545497ca7bb8,pyps/question_papers/CS/2017_CS1.pdf,10,11,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q20.png
+TECH_GATE2017_CS_S1_Q21,TECHNICAL,2017,CS,S1,,21,NAT,1,"Consider the Kamaugh map given below. where X represents ""don 't care"" and blank represents 0.
 ba
 00 01
 11
@@ -20000,10 +20000,10 @@ dc
 Assume for all inputs (a, b, c, d), the respective complements (ä,b , ) are also available. The
 above logic is implemented using 2-input NOR gates only. The minimum number of gates required
 is",,,,,1,,,,,,b618239fc12d487d,pyps/question_papers/CS/2017_CS1.pdf,11,11,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q21.png
-TECH_GATE2017_CS_S1_Q22,TECHNICAL,2017,CS,S1,,22,UNKNOWN,1,"Consider the language L given by the regular expression (a + (a + b) over the alphabet
+TECH_GATE2017_CS_S1_Q22,TECHNICAL,2017,CS,S1,,22,NAT,1,"Consider the language L given by the regular expression (a + (a + b) over the alphabet
 {a,b} . The smallest number of states needed in a deterministic finite-state automaton (DFA)
 accepting L is",,,,,1,,,,,,b4319321712f89f2,pyps/question_papers/CS/2017_CS1.pdf,11,12,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q22.png
-TECH_GATE2017_CS_S1_Q23,TECHNICAL,2017,CS,S1,,23,UNKNOWN,1,"Consider a database that has the relation schema EMP (Empld, EmpName. and DeptName).
+TECH_GATE2017_CS_S1_Q23,TECHNICAL,2017,CS,S1,,23,NAT,1,"Consider a database that has the relation schema EMP (Empld, EmpName. and DeptName).
 instance of the schema EMP and a SQL query on it are given below.
 EMP
 Em Id Em Name De tName
@@ -20030,7 +20030,7 @@ XYJ
 12
 13
 The output of executing the SQL query is",,,,,1,,,,,,69fd7633e22f3d6b,pyps/question_papers/CS/2017_CS1.pdf,12,12,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q23.png
-TECH_GATE2017_CS_S1_Q24,TECHNICAL,2017,CS,S1,,24,UNKNOWN,1,"Consider the following CPU processes with anival times (in milliseconds) and length of CPU bursts
+TECH_GATE2017_CS_S1_Q24,TECHNICAL,2017,CS,S1,,24,NAT,1,"Consider the following CPU processes with anival times (in milliseconds) and length of CPU bursts
 (in milliseconds) as given below :
 Process Arrival time Burst time
 0
@@ -20043,37 +20043,37 @@ Process Arrival time Burst time
 Ifthe pre-emptive shortest remaining time first scheduling algorithm is used to schedule the processes,
 then the average waiting time across all processes is
 milliseconds.",,,,,1,,,,,,26a0905848e47988,pyps/question_papers/CS/2017_CS1.pdf,12,13,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q24.png
-TECH_GATE2017_CS_S1_Q25,TECHNICAL,2017,CS,S1,,25,UNKNOWN,1,"Consider a two-level cache hierarchy with LI and L2 caches. An application incurs 1.4 memory
+TECH_GATE2017_CS_S1_Q25,TECHNICAL,2017,CS,S1,,25,NAT,1,"Consider a two-level cache hierarchy with LI and L2 caches. An application incurs 1.4 memory
 accesses per instruction on average. For this application. the miss rate of LI cache is 0.1: the L2 cache
 experiences. on average. 7 misses per 1000 instructions. The miss rate ofL2 expressed con•ect to tvs-o
 decimal places is",,,,,1,,,,,,a504a4d3d543c775,pyps/question_papers/CS/2017_CS1.pdf,13,13,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q25.png
-TECH_GATE2017_CS_S1_Q26,TECHNICAL,2017,CS,S1,,26,UNKNOWN,2,"Let G = (V, E) be any connected undirected edge-weighted graph. The weights of the edges in E are
+TECH_GATE2017_CS_S1_Q26,TECHNICAL,2017,CS,S1,,26,MCQ,2,"Let G = (V, E) be any connected undirected edge-weighted graph. The weights of the edges in E are
 positive and distinct. Consider the following statements:
 (I) Minimum Spanning Tree of G is always unique.
 (11) Shortest path between any two vertices of G is always unique.
 unrich of the above statements is/are necessarily true?",(I) only,(11) only,both (1) and (11),neither (1) nor (11),1,,,,,,79055ad2bd4f7a5a,pyps/question_papers/CS/2017_CS1.pdf,13,13,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q26.png
-TECH_GATE2017_CS_S1_Q27,TECHNICAL,2017,CS,S1,,27,UNKNOWN,2,"A multithreaded program P executes with x number of threads and uses y number of locks for ensuring
+TECH_GATE2017_CS_S1_Q27,TECHNICAL,2017,CS,S1,,27,MCQ,2,"A multithreaded program P executes with x number of threads and uses y number of locks for ensuring
 mutual exclusion 'While operating on shared memory' locations, All locks in the program are non-
 reenfr•ant. i.e., if a thread holds a lock I , then it cannot re-acquire lock I without releasing it. If a
 thread is unable to acquire a lock. it blocks until the lock becomes available. The minimuyn value of
 x and the minimwn value of y together for which execution of P can result in a deadlock are:
 (D) x = l.y=l",,,,,1,,,,,,32a045100ba4087e,pyps/question_papers/CS/2017_CS1.pdf,13,14,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q27.png
-TECH_GATE2017_CS_S1_Q28,TECHNICAL,2017,CS,S1,,28,UNKNOWN,2,"x7-2x5+1
+TECH_GATE2017_CS_S1_Q28,TECHNICAL,2017,CS,S1,,28,MCQ,2,"x7-2x5+1
 The value of
 lim
 X3 —3X2 +2
 (B) is -1
 (C) is 1
 (D) does not exist",,,,,1,,,,,,dd5f66c8a95c3050,pyps/question_papers/CS/2017_CS1.pdf,14,14,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q28.png
-TECH_GATE2017_CS_S1_Q29,TECHNICAL,2017,CS,S1,,29,UNKNOWN,2,Let p. q. and r be propositions and the expression (p —i q) —i r be a contradiction. Then. the expression,a tautology.,a contradiction.,always TRUE whenp is FALSE.,always TRUE when q is TRUE.,1,,,,,,39127e53981711e5,pyps/question_papers/CS/2017_CS1.pdf,14,14,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q29.png
-TECH_GATE2017_CS_S1_Q30,TECHNICAL,2017,CS,S1,,30,UNKNOWN,2,"R2 whose Euclidean norms satisfy 11 2 v . What is the value
+TECH_GATE2017_CS_S1_Q29,TECHNICAL,2017,CS,S1,,29,MCQ,2,Let p. q. and r be propositions and the expression (p —i q) —i r be a contradiction. Then. the expression,a tautology.,a contradiction.,always TRUE whenp is FALSE.,always TRUE when q is TRUE.,1,,,,,,39127e53981711e5,pyps/question_papers/CS/2017_CS1.pdf,14,14,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q29.png
+TECH_GATE2017_CS_S1_Q30,TECHNICAL,2017,CS,S1,,30,MCQ,2,"R2 whose Euclidean norms satisfy 11 2 v . What is the value
 Let 11 and 1' be two vectors in
 of a such that It' = 11 + av bisects the angle between u and v?
 (B)
 1/2
 (D)
 —1/2",,,,,1,,,,,,adaad8dd64a6bb9a,pyps/question_papers/CS/2017_CS1.pdf,14,14,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q30.png
-TECH_GATE2017_CS_S1_Q31,TECHNICAL,2017,CS,S1,,31,UNKNOWN,2,"Let A be n x n real valued square symmetric matrix of rank 2 with A1
+TECH_GATE2017_CS_S1_Q31,TECHNICAL,2017,CS,S1,,31,MCQ,2,"Let A be n x n real valued square symmetric matrix of rank 2 with A1
 = 50. Consider the
 following statements.
 (I) One eigenvalue must be in [—5 5 ]
@@ -20086,10 +20086,10 @@ Both (1) and (11)
 (11) only
 (D)
 Neither (1) nor (11)",,,,,1,,,,,,950e085a9db044f0,pyps/question_papers/CS/2017_CS1.pdf,14,15,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q31.png
-TECH_GATE2017_CS_S1_Q32,TECHNICAL,2017,CS,S1,,32,UNKNOWN,2,"A computer network uses polynomials over GF(2) for error checking with 8 bits as infonnation bits
+TECH_GATE2017_CS_S1_Q32,TECHNICAL,2017,CS,S1,,32,MCQ,2,"A computer network uses polynomials over GF(2) for error checking with 8 bits as infonnation bits
 and uses x + x +1 as the generator polynomial to generate the check bits. In this netvcork. the
 message 01011011 is transmitted as",01011011010,01011011011,01011011101,01011011100,1,,,,,,3ac133d6ee96fdd4,pyps/question_papers/CS/2017_CS1.pdf,15,15,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q32.png
-TECH_GATE2017_CS_S1_Q33,TECHNICAL,2017,CS,S1,,33,UNKNOWN,2,"Consider a combination of T and D flip-flops connected as shown below. The output of the D flip-
+TECH_GATE2017_CS_S1_Q33,TECHNICAL,2017,CS,S1,,33,MCQ,2,"Consider a combination of T and D flip-flops connected as shown below. The output of the D flip-
 flop is connected to the input of the T flip-flop and the output of the T flip-flop is connected to the
 input of the D flip-flop.
 T
@@ -20107,10 +20107,10 @@ QI Qo after the 3rd cycle are 00 and after the 4th cycle are 11 respectively
 (C)
 QI Qo after the 3rd cycle are 01 and after the 4å cycle are 01 respectively
 (D)",,,,,1,,,,,,d28f7ad67a5d6d5a,pyps/question_papers/CS/2017_CS1.pdf,15,15,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q33.png
-TECH_GATE2017_CS_S1_Q34,TECHNICAL,2017,CS,S1,,34,UNKNOWN,2,"If G is a grammar with productions
+TECH_GATE2017_CS_S1_Q34,TECHNICAL,2017,CS,S1,,34,MCQ,2,"If G is a grammar with productions
 s -+ Sas I aSb I bSa I ss I
 where S is the start variable. then which one of the following strings is not generated by G?",abab,aaab,abbaa,babba,1,,,,,,c9699fc1e3f6f2ae,pyps/question_papers/CS/2017_CS1.pdf,15,16,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q34.png
-TECH_GATE2017_CS_S1_Q35,TECHNICAL,2017,CS,S1,,35,UNKNOWN,2,"Consider the following two functions.
+TECH_GATE2017_CS_S1_Q35,TECHNICAL,2017,CS,S1,,35,MCQ,2,"Consider the following two functions.
 void fun 1 (int n) {
 void
 fun2 (int n) {
@@ -20126,7 +20126,7 @@ printf (""%d"", n) ;
 print f (""%d"", n) ;
 The output printed when fun 1 ( 5 )
 is called is",53423122233445,53423120112233,53423122132435,53423120213243,1,,,,,,8ef88650430c75b9,pyps/question_papers/CS/2017_CS1.pdf,16,16,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q35.png
-TECH_GATE2017_CS_S1_Q36,TECHNICAL,2017,CS,S1,,36,UNKNOWN,2,"Consider the C functions foo and bar given below:
+TECH_GATE2017_CS_S1_Q36,TECHNICAL,2017,CS,S1,,36,MCQ,2,"Consider the C functions foo and bar given below:
 int foo (int val)
 int x = 0;
 while (val > 0) {
@@ -20145,27 +20145,27 @@ Infinite loop and abnormal tennination respectively.
 Abnormal tennination and infinite loop respectively.
 (D)
 Both tenninating abnormally.",,,,,1,,,,,,9307201fd70d4b95,pyps/question_papers/CS/2017_CS1.pdf,16,17,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q36.png
-TECH_GATE2017_CS_S1_Q37,TECHNICAL,2017,CS,S1,,37,UNKNOWN,2,"Consider the context-free grammars over the alphabet {a, b, c} given below. S and T are non-
+TECH_GATE2017_CS_S1_Q37,TECHNICAL,2017,CS,S1,,37,MCQ,2,"Consider the context-free grammars over the alphabet {a, b, c} given below. S and T are non-
 tenninals.
 GI:s aSblT, CTI€
 G2:S— lysalT, CTI€
 The language L(GI) n L(G2) is",Finite.,Not finite but regular.,Context-Free but not regular.,Recursive but not context-free.,1,,,,,,147782ffaea92bb6,pyps/question_papers/CS/2017_CS1.pdf,17,17,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q37.png
-TECH_GATE2017_CS_S1_Q38,TECHNICAL,2017,CS,S1,,38,UNKNOWN,2,"Consider the following languages over the alphabet E = (a, b, c).
+TECH_GATE2017_CS_S1_Q38,TECHNICAL,2017,CS,S1,,38,MCQ,2,"Consider the following languages over the alphabet E = (a, b, c).
 Let LI = { an bilcm I m, n 2 0) and { am lyncn I m, n 2 0).
 Which of the following are context-free languages?
 1.
 11.",I only,11 only,1 and 11,Neither 1 nor 11,1,,,,,,93ab830153775b52,pyps/question_papers/CS/2017_CS1.pdf,17,17,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q38.png
-TECH_GATE2017_CS_S1_Q39,TECHNICAL,2017,CS,S1,,39,UNKNOWN,2,"Let A and B be finite alphabets and let # be a symbol outside both and B. Let f be a total
+TECH_GATE2017_CS_S1_Q39,TECHNICAL,2017,CS,S1,,39,MCQ,2,"Let A and B be finite alphabets and let # be a symbol outside both and B. Let f be a total
 function from A to B . We say fis computable if there exists a Tilling machine M which given an
 input x in A , always halts withf(x) on its tape. Let L f denote the language {x # f (x) I x E A } .
 of the following statements is true:",fis computable if and only if L f is recursive.,fis computable if and only if L f is recursively enumerable.,If fis computable then L f is recursive. but not conversely.,If fis computable then L f is recursively enumerable. but not conversely.,1,,,,,,04f3b9b54b30b20b,pyps/question_papers/CS/2017_CS1.pdf,17,18,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q39.png
-TECH_GATE2017_CS_S1_Q40,TECHNICAL,2017,CS,S1,,40,UNKNOWN,2,"Recall that Belady's anomaly is that the page-fault rate may increase as the number of allocated
+TECH_GATE2017_CS_S1_Q40,TECHNICAL,2017,CS,S1,,40,MCQ,2,"Recall that Belady's anomaly is that the page-fault rate may increase as the number of allocated
 frames increases. Now, consider the following statements:
 Sl: Random page replacement algorithm (where a page chosen at random is replaced)
 suffers from Belady's anomaly
 S2: LRUpage replacement algorithm suffers from Belady's anomaly
 Which of the following is CORRECT?",Sl is tlue. S2 is tme,Sl is true. S2 is false,Sl is false. S2 is tme,Sl is false. S2 is false,1,,,,,,3a52f97f52614f14,pyps/question_papers/CS/2017_CS1.pdf,18,18,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q40.png
-TECH_GATE2017_CS_S1_Q41,TECHNICAL,2017,CS,S1,,41,UNKNOWN,2,"Consider a database that has the relation schetnas EMP(EmpId. EmpName. Deptld). and
+TECH_GATE2017_CS_S1_Q41,TECHNICAL,2017,CS,S1,,41,MCQ,2,"Consider a database that has the relation schetnas EMP(EmpId. EmpName. Deptld). and
 DEPT(DeptName. Deptld). Note that the Deptld can be pennitted to be NULL in the relation EMP.
 Consider the following queries on the database expressed in tuple relational calculus.
 (l) {t | E = E v[Dept1d]))}
@@ -20178,7 +20178,7 @@ Which of the above queries are safe?
 (C)
 (11) and (111) only
 (D) (1). (11) and (111)",,,,,1,,,,,,16c5b6ac56d64c9d,pyps/question_papers/CS/2017_CS1.pdf,18,19,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q41.png
-TECH_GATE2017_CS_S1_Q42,TECHNICAL,2017,CS,S1,,42,UNKNOWN,2,"In a database system. unique timestamps are assigned to each transaction using Lampolt's logical
+TECH_GATE2017_CS_S1_Q42,TECHNICAL,2017,CS,S1,,42,MCQ,2,"In a database system. unique timestamps are assigned to each transaction using Lampolt's logical
 clock. Let TS(TI) and TS(T) be the timestamps of transactions Tl and T2 respectively. Besides,
 Tl holds a lock on the resource R, and T2 has requested a conflicting lock on the same resource R.
 The following algorithm is used to prevent deadlocks in the database system assuming that a killed
@@ -20195,7 +20195,7 @@ The database system is deadlock-free. but not starvation-free.
 The database system is starvation-free, but not deadlock-free.
 (D)
 The database system is neither deadlock-free nor starvation-free.",,,,,1,,,,,,b0081b6a3a5dda9f,pyps/question_papers/CS/2017_CS1.pdf,19,19,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q42.png
-TECH_GATE2017_CS_S1_Q43,TECHNICAL,2017,CS,S1,,43,UNKNOWN,2,"Consider the following granmar:
+TECH_GATE2017_CS_S1_Q43,TECHNICAL,2017,CS,S1,,43,NAT,2,"Consider the following granmar:
 stmt
 if
 expr then
@@ -20221,9 +20221,9 @@ else
 has 2 control flow paths, ei
 and el es.
 e:",,,,,1,,,,,,a64feb332b45b9c4,pyps/question_papers/CS/2017_CS1.pdf,19,20,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q43.png
-TECH_GATE2017_CS_S1_Q44,TECHNICAL,2017,CS,S1,,44,UNKNOWN,2,"In a RSA cryptosystem. a participant A uses two prime numbers p = 13 and q =17 to generate her
+TECH_GATE2017_CS_S1_Q44,TECHNICAL,2017,CS,S1,,44,NAT,2,"In a RSA cryptosystem. a participant A uses two prime numbers p = 13 and q =17 to generate her
 public and private keys. If the public key of A is 35. then the Plåvate key of A is",,,,,1,,,,,,18cdff0e221f11c8,pyps/question_papers/CS/2017_CS1.pdf,20,20,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q44.png
-TECH_GATE2017_CS_S1_Q45,TECHNICAL,2017,CS,S1,,45,UNKNOWN,2,"The values of parameters for the Stop-and-Wait ARQ protocol are as given below:
+TECH_GATE2017_CS_S1_Q45,TECHNICAL,2017,CS,S1,,45,NAT,2,"The values of parameters for the Stop-and-Wait ARQ protocol are as given below:
 Bit rate of the transmission channel = 1 Mbps.
 Propagation delay from sender to receiver = 0.75 ms.
 Time to process a frame = 0.25 ms.
@@ -20234,7 +20234,7 @@ Assume that there are no transmission enors. Then, the transmission efficiency (
 percentage) of the Stop-and-Wait ARQ protocol for the above parameters is
 (correct
 to 2 decimal places).",,,,,1,,,,,,f8aef9f515ecb8d9,pyps/question_papers/CS/2017_CS1.pdf,20,21,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q45.png
-TECH_GATE2017_CS_S1_Q46,TECHNICAL,2017,CS,S1,,46,UNKNOWN,2,"Consider a database that has the relation schema CR(StudentName. CourseName). An instance of the
+TECH_GATE2017_CS_S1_Q46,TECHNICAL,2017,CS,S1,,46,NAT,2,"Consider a database that has the relation schema CR(StudentName. CourseName). An instance of the
 schema CR is as given below.
 CR
 StudentName
@@ -20278,11 +20278,11 @@ The following quelY is made on the database.
 CourseName StudentName=' SA '
 T2eCR+T1
 The number of rows in T 2 is",,,,,1,,,,,,5e207fb058dc94ea,pyps/question_papers/CS/2017_CS1.pdf,21,21,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q46.png
-TECH_GATE2017_CS_S1_Q47,TECHNICAL,2017,CS,S1,,47,UNKNOWN,2,The number of integers between 1 and 500 (both inclusive) that are divisible by 3 or 5 or 7 is,,,,,1,,,,,,4c512f63b1eb3f4f,pyps/question_papers/CS/2017_CS1.pdf,21,21,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q47.png
-TECH_GATE2017_CS_S1_Q48,TECHNICAL,2017,CS,S1,,48,UNKNOWN,2,"Let A be an array of 31 numbers consisting of a sequence of 0's followed by a sequence of 1 's. The
+TECH_GATE2017_CS_S1_Q47,TECHNICAL,2017,CS,S1,,47,NAT,2,The number of integers between 1 and 500 (both inclusive) that are divisible by 3 or 5 or 7 is,,,,,1,,,,,,4c512f63b1eb3f4f,pyps/question_papers/CS/2017_CS1.pdf,21,21,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q47.png
+TECH_GATE2017_CS_S1_Q48,TECHNICAL,2017,CS,S1,,48,NAT,2,"Let A be an array of 31 numbers consisting of a sequence of 0's followed by a sequence of 1 's. The
 problem is to find the smallest index i such that Å[i] is 1 by probing the minimum number of locations
 in A. The li'orst case number of probes performed by an optijnal algorithm is",,,,,1,,,,,,a452b1b3bd920dea,pyps/question_papers/CS/2017_CS1.pdf,21,22,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q48.png
-TECH_GATE2017_CS_S1_Q49,TECHNICAL,2017,CS,S1,,49,UNKNOWN,2,"Consider a RISC machine where each instruction is exactly 4 bytes long. Conditional and
+TECH_GATE2017_CS_S1_Q49,TECHNICAL,2017,CS,S1,,49,NAT,2,"Consider a RISC machine where each instruction is exactly 4 bytes long. Conditional and
 unconditional branch instructions use PC-relative addressing mode with Offset specified in bytes to
 the target location of the branch instruction. Further the Offset is always with respect to the address
 of the next instmction in the program sequence. Consider the following instruction sequence
@@ -20294,7 +20294,7 @@ cmp RI, R9, RIO
 beq RI, Offset
 If the target of the branch instmction is i ,
 then the decimal value of the Offset is",,,,,1,,,,,,abe546e181c48318,pyps/question_papers/CS/2017_CS1.pdf,22,22,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q49.png
-TECH_GATE2017_CS_S1_Q50,TECHNICAL,2017,CS,S1,,50,UNKNOWN,2,"Instruction execution in a processor is divided into 5 stages. Inst77tction Fetch (IF). Instruction
+TECH_GATE2017_CS_S1_Q50,TECHNICAL,2017,CS,S1,,50,NAT,2,"Instruction execution in a processor is divided into 5 stages. Inst77tction Fetch (IF). Instruction
 Decode (ID). Operand Fetch (OF). Execute (EX), and Back (WB). These stages take 5, 4, 20,
 10, and 3 nanoseconds (ns) respectively. A pipelined implementation of the processor requires
 buffering between each pair of consecutive stages witli a delay of 2 ns. Two pipelined
@@ -20304,18 +20304,18 @@ implementations of the processor are contemplated:
 execution times of 12 ns and 8 ns respectively.
 The speedup (con•ect to two decimal places) achieved by EP over NP in executing 20 independent
 instructions with no hazards is",,,,,1,,,,,,a79f3b4d3e87adb9,pyps/question_papers/CS/2017_CS1.pdf,22,23,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q50.png
-TECH_GATE2017_CS_S1_Q51,TECHNICAL,2017,CS,S1,,51,UNKNOWN,2,"Consider a 2-way set associative cache with 256 blocks and uses LRU replacement. Initially the cache
+TECH_GATE2017_CS_S1_Q51,TECHNICAL,2017,CS,S1,,51,NAT,2,"Consider a 2-way set associative cache with 256 blocks and uses LRU replacement. Initially the cache
 is empty. Conflict misses are those misses which occur due to contention of multiple blocks for the
 same cache set. Compulsory misses occur due to first time access to the block. The following
 sequence of accesses to memcny blocks
 (0, 128, 256, 128, O, 128, 256, 128, L, 129, 257 , 129, 1, 129, 257 , 129)
 is repeated 10 times. The number of conflict Inisses experienced by the cache is",,,,,1,,,,,,4cd51144d36e73b8,pyps/question_papers/CS/2017_CS1.pdf,23,23,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q51.png
-TECH_GATE2017_CS_S1_Q52,TECHNICAL,2017,CS,S1,,52,UNKNOWN,2,"Consider the expression (a —1) * (((b + c) / 3) + d )) . Let X be the minimum number of registers
+TECH_GATE2017_CS_S1_Q52,TECHNICAL,2017,CS,S1,,52,NAT,2,"Consider the expression (a —1) * (((b + c) / 3) + d )) . Let X be the minimum number of registers
 required by an optimal code generation (without any register spill) algorithm for a load/store
 architecture, in which (i) only load and store instructions can have memol.v operands and
 (ii) aritlnnetic instructions can have only register or immediate operands. The value of X
 is",,,,,1,,,,,,8dbfa5c183d6b264,pyps/question_papers/CS/2017_CS1.pdf,23,23,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q52.png
-TECH_GATE2017_CS_S1_Q53,TECHNICAL,2017,CS,S1,,53,UNKNOWN,2,"Consider the following C program.
+TECH_GATE2017_CS_S1_Q53,TECHNICAL,2017,CS,S1,,53,NAT,2,"Consider the following C program.
 #include <stdio
 #include <string
 void print length (char *s,
@@ -20335,11 +20335,11 @@ char =
 print length (x, y) ;
 Recall that strlen is defined in string. h as retuming a value of type size _ t. which is an
 unsigned int. The output of the program is",,,,,1,,,,,,3b1aa33160687090,pyps/question_papers/CS/2017_CS1.pdf,23,24,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q53.png
-TECH_GATE2017_CS_S1_Q54,TECHNICAL,2017,CS,S1,,54,UNKNOWN,2,"A cache memoty unit with capacity of N words and block size of B words is to be designed. If it is
+TECH_GATE2017_CS_S1_Q54,TECHNICAL,2017,CS,S1,,54,NAT,2,"A cache memoty unit with capacity of N words and block size of B words is to be designed. If it is
 designed as a direct mapped cache, the length of the TAG field is 10 bits. If the cache unit is now
 designed as a 16-way set-associative cache, the length of the TAG field is
 bits.",,,,,1,,,,,,49d040613b4fa9a8,pyps/question_papers/CS/2017_CS1.pdf,24,24,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_TECHNICAL_Q54.png
-TECH_GATE2017_CS_S1_Q55,TECHNICAL,2017,CS,S1,,55,UNKNOWN,2,"The output of executing the following C program is
+TECH_GATE2017_CS_S1_Q55,TECHNICAL,2017,CS,S1,,55,NAT,2,"The output of executing the following C program is
 #include <stdio .
 int total (int
 static int

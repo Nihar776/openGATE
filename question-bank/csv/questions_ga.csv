@@ -6189,19 +6189,19 @@ Each person rowed for at least one trip.
 (v)
 Only one person can row during a trip.
 Who rowed twice?",P,Q,R,S,0,,,,,,0109e4e32693cb0b,pyps/question_papers/EE/EE2018.pdf,2,2,1,native_text,
-GA_2018_S7_0EB19AD3,GA,2018,CE,S1,7,1,UNKNOWN,1,"“The driver applied the _______ as soon as she approached the hotel where she wanted to
+GA_2018_S7_0EB19AD3,GA,2018,CE,S1,7,1,MCQ,1,"“The driver applied the _______ as soon as she approached the hotel where she wanted to
 take a ________.”
 The words that best fill the blanks in the above sentence are","brake, break","break, break","brake, brake","break, brake",0,,,,,,0eb19ad31df8dc1a,pyps/question_papers/CE/2018_CE1.pdf,1,1,1,native_text,
-GA_2018_S7_5E841739,GA,2018,CE,S1,7,2,UNKNOWN,1,"“It is no surprise that every society has had codes of behaviour; however, the nature of
+GA_2018_S7_5E841739,GA,2018,CE,S1,7,2,MCQ,1,"“It is no surprise that every society has had codes of behaviour; however, the nature of
 these codes is often _________.”
 The word that best fills the blank in the above sentence is",unpredictable,simple,expected,strict,0,,,,,,5e8417394bc3a81a,pyps/question_papers/CE/2018_CE1.pdf,1,1,1,native_text,
-GA_2018_S7_BDF6860C,GA,2018,CE,S1,7,3,UNKNOWN,1,"Hema’s age is 5 years more than twice Hari’s age. Suresh’s age is 13 years less than 10
+GA_2018_S7_BDF6860C,GA,2018,CE,S1,7,3,MCQ,1,"Hema’s age is 5 years more than twice Hari’s age. Suresh’s age is 13 years less than 10
 times Hari’s age. If Suresh is 3 times as old as Hema, how old is Hema?",14,17,18,19,0,,,,,,bdf6860cecd04421,pyps/question_papers/CE/2018_CE1.pdf,1,1,1,native_text,
-GA_2018_S7_2D825834,GA,2018,CE,S1,7,4,UNKNOWN,1,"Tower A is 90 m tall and tower B is 140 m tall. They are 100 m apart. A horizontal
+GA_2018_S7_2D825834,GA,2018,CE,S1,7,4,MCQ,1,"Tower A is 90 m tall and tower B is 140 m tall. They are 100 m apart. A horizontal
 skywalk connects the floors at 70 m in both the towers. If a taut rope connects the top of
 tower A to the bottom of tower B, at what distance (in meters) from tower A will the rope
 intersect the skywalk?",22.22,50,57.87,77.78,0,,,,,,2d825834a7c3df05,pyps/question_papers/CE/2018_CE1.pdf,1,1,1,native_text,
-GA_2018_S7_58ECB1EC,GA,2018,CE,S1,7,5,UNKNOWN,1,"The temperature 𝑇 in a room varies as a function of the outside temperature 𝑇0 and the
+GA_2018_S7_58ECB1EC,GA,2018,CE,S1,7,5,MCQ,1,"The temperature 𝑇 in a room varies as a function of the outside temperature 𝑇0 and the
 number of persons in the room 𝑝, according to the relation 𝑇= Κ (Θ𝑝+ 𝑇0), where Θ and
 Κ are constants. What would be the value of Θ given the following data?
 𝑻𝟎
@@ -6213,12 +6213,12 @@ number of persons in the room 𝑝, according to the relation 𝑇= Κ (Θ𝑝+ 
 30
 5
 42.0",0.8,1.0,2.0,10.0,0,,,,,,58ecb1ecc25d437b,pyps/question_papers/CE/2018_CE1.pdf,1,1,1,native_text,
-GA_2018_S7_54BEE529,GA,2018,CE,S1,7,6,UNKNOWN,2,"A fruit seller sold a basket of fruits at 12.5% loss. Had he sold it for Rs. 108 more, he
+GA_2018_S7_54BEE529,GA,2018,CE,S1,7,6,MCQ,2,"A fruit seller sold a basket of fruits at 12.5% loss. Had he sold it for Rs. 108 more, he
 would have made a 10% gain. What is the loss in Rupees incurred by the fruit seller?",48,52,60,108,0,,,,,,54bee529e4d5bbea,pyps/question_papers/CE/2018_CE1.pdf,2,2,1,native_text,
-GA_2018_S7_F21592D2,GA,2018,CE,S1,7,7,UNKNOWN,2,"The price of a wire made of a superalloy material is proportional to the square of its length.
+GA_2018_S7_F21592D2,GA,2018,CE,S1,7,7,MCQ,2,"The price of a wire made of a superalloy material is proportional to the square of its length.
 The price of 10 m length of the wire is Rs. 1600. What would be the total price (in Rs.) of
 two wires of lengths 4 m and 6m?",768,832,1440,1600,0,,,,,,f21592d2087042c6,pyps/question_papers/CE/2018_CE1.pdf,2,2,1,native_text,
-GA_2018_S7_4E30B260,GA,2018,CE,S1,7,8,UNKNOWN,2,"Which of the following function(s) is an accurate description of the graph for the range(s)
+GA_2018_S7_4E30B260,GA,2018,CE,S1,7,8,MCQ,2,"Which of the following function(s) is an accurate description of the graph for the range(s)
 indicated?
 (i)
 𝑦= 2𝑥+ 4 for -3 ≤𝑥≤-1
@@ -6228,7 +6228,7 @@ indicated?
 𝑦= ||𝑥| -1| for -1 ≤𝑥≤2
 (iv)
 𝑦= 1 for 2 ≤𝑥≤3","(i), (ii) and (iii) only.","(i), (ii) and (iv) only.",(i) and (iv) only.,(ii) and (iv) only.,1,diagrams/ga/2018/CE/2018_CE_S1_GA_Q08.png,,,,,4e30b260ec2feb90,pyps/question_papers/CE/2018_CE1.pdf,2,2,1,native_text,
-GA_2018_S7_32724482,GA,2018,CE,S1,7,9,UNKNOWN,2,"Consider a sequence of numbers 𝑎1, 𝑎2, 𝑎3, ⋯, 𝑎𝑛 where 𝑎𝑛=
+GA_2018_S7_32724482,GA,2018,CE,S1,7,9,MCQ,2,"Consider a sequence of numbers 𝑎1, 𝑎2, 𝑎3, ⋯, 𝑎𝑛 where 𝑎𝑛=
 1
 1
 𝑛-
@@ -6252,7 +6252,7 @@ GA_2018_S7_32724482,GA,2018,CE,S1,7,9,UNKNOWN,2,"Consider a sequence of numbers 
 1
 52)","(1 +
 52)",1 -(,0,,,,,,32724482ea54eb3a,pyps/question_papers/CE/2018_CE1.pdf,2,2,1,native_text,
-GA_2018_S7_378788AB,GA,2018,CE,S1,7,10,UNKNOWN,2,"Each of the letters arranged as below represents a unique integer from 1 to 9. The letters are
+GA_2018_S7_378788AB,GA,2018,CE,S1,7,10,MCQ,2,"Each of the letters arranged as below represents a unique integer from 1 to 9. The letters are
 positioned in the figure such that (A × B × C), (B × G × E) and (D × E × F) are equal.
 Which integer among the following choices cannot be represented by the letters A, B, C, D,
 E, F or G?
@@ -6405,7 +6405,7 @@ GA_2017_AR_1751A88C,GA,2017,AR,,,59,MCQ,1,"In a company with 100 employees, 45 e
 GA_2017_BT_56B4F063,GA,2017,BT,,,59,MCQ,1,"400 0 of deaths on city roads may be attlibuted to dnmken driving. The number of degrees needed to
 represent this as a slice of a pie chart is",120,144,160,212,1,,,,,,56b4f063e5465dcd,pyps/question_papers/BT/BT2017.pdf,16,16,4,hybrid,snapshots/ga/2017/BT/2017_BT_GA_Q59.png
 GA_2017_PI_19B6CA9C,GA,2017,PI,,,59,MCQ,1,represent this as a slice of a pie chart is,120,144,160,212,1,,,,,,19b6ca9c9f9459fe,pyps/question_papers/PI/PI2017.pdf,22,22,1,hybrid,snapshots/ga/2017/PI/2017_PI_GA_Q59.png
-GA_2017_S1_39A5EBB9,GA,2017,CS,S1,,59,UNKNOWN,1,"Emd the smallest number y suc
+GA_2017_S1_39A5EBB9,GA,2017,CS,S1,,59,MCQ,1,"Emd the smallest number y suc
 y X 162 IS a perfect
 cube.",24,27,32,36,1,,,,,,39a5ebb9a353b7d7,pyps/question_papers/CS/2017_CS1.pdf,25,25,1,hybrid,snapshots/technical/2017/CS_S1/2017_CS_S1_GA_Q59.png
 GA_2017_S1_AA082314,GA,2017,EE,S1,,59,MCQ,1,Find the smallest number y such that y X 162 is a perfect cube.,24,27,32,36,1,,,,,,aa082314a77749fe,pyps/question_papers/EE/EE2017_1.pdf,23,23,1,hybrid,snapshots/ga/2017/EE_S1/2017_EE_S1_GA_Q59.png
@@ -7714,7 +7714,7 @@ R, S, T, and U to portfolios of Home, Power, Defense, Telecoru and Finance. U do
 portfolio if S gets one of the five. R wants either Home or Fmance or no portfolio. Q says that if S
 gets either Power or Telecoru then she must get the other one- T msists on a portfolio if P gets one-
 W111ch is the valid distribution of portfolios?","P-Home, Q-Power, R-Defense, S-Telecoru T-Finance","R-Home, S-Power, P-Defense, Q-Telecoru T-Fmance","P-Home, Q-Power, T-Defense, S-Te1ecoru U-Fmance","Q-Home, U-Power, T-Defense, P-Fmance",1,,,,,,f566e53897c88867,pyps/question_papers/CS/2015_CS.pdf,56,56,2,hybrid,snapshots/technical/2015/CS_S3/2015_CS_S3_GA_Q10.png
-GA_2014_CY_F3DA13BF,GA,2014,CY,,,10,UNKNOWN,2,"The monthly rainfall chart based on 50 years of rainfall in Agra is shown in the following figure.
+GA_2014_CY_F3DA13BF,GA,2014,CY,,,10,MCQ,2,"The monthly rainfall chart based on 50 years of rainfall in Agra is shown in the following figure.
 Which of the following are true? (k percentile is the value such that k percent of the data fall below
 that value)
 (i) On average, it rains more in July than in December
@@ -8636,7 +8636,7 @@ against them.
 CY
 2012
 CHEMISTRY - CY",0,,,,,,065d04a58a6dca53,pyps/question_papers/CY/CY2012.pdf,16,17,2,native_text,
-GA_2012_IN_1DFD836E,GA,2012,IN,,,61,UNKNOWN,2,"Raju has 14 currency notes in his pocket consisting of only Rs. 20 notes and Rs. 10 notes. The total
+GA_2012_IN_1DFD836E,GA,2012,IN,,,61,MCQ,2,"Raju has 14 currency notes in his pocket consisting of only Rs. 20 notes and Rs. 10 notes. The total
 money value of the notes is Rs. 230. The number of Rs. 10 notes that Raju has is",5,6,9,"10
 IN",0,,,,,,1dfd836eb34640b1,pyps/question_papers/IN/IN2012.pdf,13,13,1,native_text,
 GA_2012_MT_02C0C5FD,GA,2012,MT,,,61,MCQ,2,"The data given in the following table summarizes the monthly budget of an average household.
@@ -8685,9 +8685,9 @@ S
 701
 The player with the lowest percentage increase in total runs is",P,Q,R,S,0,,,,,,24801e6e1aea1d16,pyps/question_papers/AE/AE2012.pdf,9,9,3,native_text,
 GA_2012_AR_171901B1,GA,2012,AR,,,62,MCQ,2,"Let f(x) = x - [x], where x ≥ 0 and [x] is the greatest integer not larger than x. Then f(x) is a",monotonically increasing function,monotonically decreasing function,linearly increasing function between two integers,linearly decreasing function between two integers,0,,,,,,171901b1c22a3977,pyps/question_papers/AR/AR2012.pdf,10,10,3,native_text,
-GA_2012_BT_028721A6,GA,2012,BT,,,62,UNKNOWN,2,"Given the sequence of terms, AD CG FK JP, the next term is",OV,OW,PV,"PW
+GA_2012_BT_028721A6,GA,2012,BT,,,62,MCQ,2,"Given the sequence of terms, AD CG FK JP, the next term is",OV,OW,PV,"PW
 BT",0,,,,,,028721a660130b48,pyps/question_papers/BT/BT2012.pdf,10,10,1,native_text,
-GA_2012_CE_1A0C95BC,GA,2012,CE,,,62,UNKNOWN,2,"Wanted Temporary, Part-time persons for the post of Field Interviewer to conduct personal
+GA_2012_CE_1A0C95BC,GA,2012,CE,,,62,MCQ,2,"Wanted Temporary, Part-time persons for the post of Field Interviewer to conduct personal
 interviews to collect and collate economic data. Requirements: High School-pass, must be
 available for Day, Evening and Saturday work. Transportation paid, expenses reimbursed.
 Which one of the following is the best inference from the above advertisement?",Gender-discriminatory,Xenophobic,Not designed to make the post attractive,"Not gender-discriminatory
@@ -8758,7 +8758,7 @@ reflects, not a single newspaper has reported on their existence.
 Which one of the following inferences may be drawn with the greatest accuracy from the above
 passage?",Nobody other than the government officials knew about the existence of the documents.,Newspapers did report about the documents but nobody cared.,Media reports did not show the existence of the documents.,"The documents reveal the attitude of the government officials.
 GA_FN_Online",0,,,,,,4de1948c420be8bc,pyps/question_papers/AR/AR2012.pdf,11,11,3,native_text,
-GA_2012_BT_566F7C59,GA,2012,BT,,,65,UNKNOWN,2,"A political party orders an arch for the entrance to the ground in which the annual convention is
+GA_2012_BT_566F7C59,GA,2012,BT,,,65,MCQ,2,"A political party orders an arch for the entrance to the ground in which the annual convention is
 being held. The profile of the arch follows the equation y = 2x - 0.1x2 where y is the height of the
 arch in meters. The maximum possible height of the arch is",8 meters,10 meters,12 meters,"14 meters
 BT
@@ -8795,7 +8795,7 @@ CS-A",0,,,,,,f5dad55f256b3575,pyps/question_papers/CS/2012_CS.pdf,17,17,2,native
 GA_2012_CY_D95490CF,GA,2012,CY,,,65,MCQ,2,"Raju has 14 currency notes in his pocket consisting of only Rs. 20 notes and Rs. 10 notes. The total
 money value of the notes is Rs. 230. The number of Rs. 10 notes that Raju has is",5,6,9,"10
 CY",0,,,,,,d95490cf75fcaa90,pyps/question_papers/CY/CY2012.pdf,17,17,1,native_text,
-GA_2012_IN_949F43D6,GA,2012,IN,,,65,UNKNOWN,2,"There are eight bags of rice looking alike, seven of which have equal weight and one is slightly
+GA_2012_IN_949F43D6,GA,2012,IN,,,65,MCQ,2,"There are eight bags of rice looking alike, seven of which have equal weight and one is slightly
 heavier. The weighing balance is of unlimited capacity. Using this balance, the minimum number
 of weighings required to identify the heavier bag is",2,3,4,"8
 IN",0,,,,,,949f43d6b35de5e9,pyps/question_papers/IN/IN2012.pdf,14,14,1,native_text,
