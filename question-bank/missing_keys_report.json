@@ -1,9 +1,9 @@
 {
-  "total_missing_keys": 698,
+  "total_missing_keys": 491,
   "missing_by_year": {
-    "2013": 114,
-    "2011": 164,
-    "2010": 190,
+    "2013": 95,
+    "2011": 81,
+    "2010": 85,
     "2009": 60,
     "2008": 85,
     "2007": 85
@@ -30,7 +30,7 @@
       "section": "GA",
       "paper_code": "CS",
       "shift": null,
-      "missing_count": 10,
+      "missing_count": 7,
       "source_pdfs": "pyps/question_papers/CS/2013_CS.pdf"
     },
     {
@@ -38,7 +38,7 @@
       "section": "GA",
       "paper_code": "EC",
       "shift": null,
-      "missing_count": 10,
+      "missing_count": 8,
       "source_pdfs": "pyps/question_papers/EC/EC2013.pdf"
     },
     {
@@ -46,7 +46,7 @@
       "section": "GA",
       "paper_code": "EE",
       "shift": null,
-      "missing_count": 5,
+      "missing_count": 1,
       "source_pdfs": "pyps/question_papers/EE/EE2013.pdf"
     },
     {
@@ -54,7 +54,7 @@
       "section": "GA",
       "paper_code": "IN",
       "shift": null,
-      "missing_count": 4,
+      "missing_count": 1,
       "source_pdfs": "pyps/question_papers/IN/IN2013.pdf"
     },
     {
@@ -62,7 +62,7 @@
       "section": "GA",
       "paper_code": "ME",
       "shift": null,
-      "missing_count": 6,
+      "missing_count": 2,
       "source_pdfs": "pyps/question_papers/ME/ME2013.pdf"
     },
     {
@@ -70,7 +70,7 @@
       "section": "GA",
       "paper_code": "PI",
       "shift": null,
-      "missing_count": 4,
+      "missing_count": 1,
       "source_pdfs": "pyps/question_papers/PI/PI2013.pdf"
     },
     {
@@ -86,7 +86,7 @@
       "section": "GA",
       "paper_code": "AG",
       "shift": null,
-      "missing_count": 10,
+      "missing_count": 5,
       "source_pdfs": "pyps/question_papers/AG/AG2011.pdf"
     },
     {
@@ -94,7 +94,7 @@
       "section": "GA",
       "paper_code": "AR",
       "shift": null,
-      "missing_count": 8,
+      "missing_count": 5,
       "source_pdfs": "pyps/question_papers/AR/AR2011.pdf"
     },
     {
@@ -102,23 +102,15 @@
       "section": "GA",
       "paper_code": "BT",
       "shift": null,
-      "missing_count": 7,
+      "missing_count": 2,
       "source_pdfs": "pyps/question_papers/BT/BT2011.pdf"
-    },
-    {
-      "exam_year": 2011,
-      "section": "GA",
-      "paper_code": "CE",
-      "shift": null,
-      "missing_count": 8,
-      "source_pdfs": "pyps/question_papers/CE/2011_CE.pdf"
     },
     {
       "exam_year": 2011,
       "section": "GA",
       "paper_code": "CH",
       "shift": null,
-      "missing_count": 8,
+      "missing_count": 2,
       "source_pdfs": "pyps/question_papers/CH/CH2011.pdf"
     },
     {
@@ -126,7 +118,7 @@
       "section": "GA",
       "paper_code": "CS",
       "shift": null,
-      "missing_count": 10,
+      "missing_count": 1,
       "source_pdfs": "pyps/question_papers/CS/2011_CS.pdf"
     },
     {
@@ -134,80 +126,16 @@
       "section": "GA",
       "paper_code": "CY",
       "shift": null,
-      "missing_count": 9,
+      "missing_count": 4,
       "source_pdfs": "pyps/question_papers/CY/CY2011.pdf"
-    },
-    {
-      "exam_year": 2011,
-      "section": "GA",
-      "paper_code": "EC",
-      "shift": null,
-      "missing_count": 5,
-      "source_pdfs": "pyps/question_papers/EC/EC2011.pdf"
-    },
-    {
-      "exam_year": 2011,
-      "section": "GA",
-      "paper_code": "EE",
-      "shift": null,
-      "missing_count": 6,
-      "source_pdfs": "pyps/question_papers/EE/EE2011.pdf"
     },
     {
       "exam_year": 2011,
       "section": "GA",
       "paper_code": "GG",
       "shift": null,
-      "missing_count": 9,
+      "missing_count": 7,
       "source_pdfs": "pyps/question_papers/GG/2011_GG.pdf"
-    },
-    {
-      "exam_year": 2011,
-      "section": "GA",
-      "paper_code": "IN",
-      "shift": null,
-      "missing_count": 7,
-      "source_pdfs": "pyps/question_papers/IN/IN2011.pdf"
-    },
-    {
-      "exam_year": 2011,
-      "section": "GA",
-      "paper_code": "MA",
-      "shift": null,
-      "missing_count": 7,
-      "source_pdfs": "pyps/question_papers/MA/MA2011.pdf"
-    },
-    {
-      "exam_year": 2011,
-      "section": "GA",
-      "paper_code": "ME",
-      "shift": null,
-      "missing_count": 2,
-      "source_pdfs": "pyps/question_papers/ME/ME2011.pdf"
-    },
-    {
-      "exam_year": 2011,
-      "section": "GA",
-      "paper_code": "MT",
-      "shift": null,
-      "missing_count": 5,
-      "source_pdfs": "pyps/question_papers/MT/MT2011.pdf"
-    },
-    {
-      "exam_year": 2011,
-      "section": "GA",
-      "paper_code": "PH",
-      "shift": null,
-      "missing_count": 6,
-      "source_pdfs": "pyps/question_papers/PH/PH2011.pdf"
-    },
-    {
-      "exam_year": 2011,
-      "section": "GA",
-      "paper_code": "PI",
-      "shift": null,
-      "missing_count": 2,
-      "source_pdfs": "pyps/question_papers/PI/PI2011.pdf"
     },
     {
       "exam_year": 2011,
@@ -222,7 +150,7 @@
       "section": "GA",
       "paper_code": "AE",
       "shift": null,
-      "missing_count": 9,
+      "missing_count": 3,
       "source_pdfs": "pyps/question_papers/AE/AE2010.pdf"
     },
     {
@@ -230,7 +158,7 @@
       "section": "GA",
       "paper_code": "AG",
       "shift": null,
-      "missing_count": 9,
+      "missing_count": 1,
       "source_pdfs": "pyps/question_papers/AG/AG2010.pdf"
     },
     {
@@ -238,7 +166,7 @@
       "section": "GA",
       "paper_code": "AR",
       "shift": null,
-      "missing_count": 10,
+      "missing_count": 1,
       "source_pdfs": "pyps/question_papers/AR/AR2010.pdf"
     },
     {
@@ -246,87 +174,15 @@
       "section": "GA",
       "paper_code": "BT",
       "shift": null,
-      "missing_count": 8,
+      "missing_count": 4,
       "source_pdfs": "pyps/question_papers/BT/BT2010.pdf"
-    },
-    {
-      "exam_year": 2010,
-      "section": "GA",
-      "paper_code": "CE",
-      "shift": null,
-      "missing_count": 5,
-      "source_pdfs": "pyps/question_papers/CE/2010_CE.pdf"
-    },
-    {
-      "exam_year": 2010,
-      "section": "GA",
-      "paper_code": "CH",
-      "shift": null,
-      "missing_count": 5,
-      "source_pdfs": "pyps/question_papers/CH/CH2010.pdf"
-    },
-    {
-      "exam_year": 2010,
-      "section": "GA",
-      "paper_code": "CS",
-      "shift": null,
-      "missing_count": 10,
-      "source_pdfs": "pyps/question_papers/CS/2010_CS.pdf"
-    },
-    {
-      "exam_year": 2010,
-      "section": "GA",
-      "paper_code": "CY",
-      "shift": null,
-      "missing_count": 5,
-      "source_pdfs": "pyps/question_papers/CY/CY2010.pdf"
-    },
-    {
-      "exam_year": 2010,
-      "section": "GA",
-      "paper_code": "EC",
-      "shift": null,
-      "missing_count": 5,
-      "source_pdfs": "pyps/question_papers/EC/EC2010.pdf"
-    },
-    {
-      "exam_year": 2010,
-      "section": "GA",
-      "paper_code": "EE",
-      "shift": null,
-      "missing_count": 8,
-      "source_pdfs": "pyps/question_papers/EE/EE2010.pdf"
-    },
-    {
-      "exam_year": 2010,
-      "section": "GA",
-      "paper_code": "GG",
-      "shift": null,
-      "missing_count": 7,
-      "source_pdfs": "pyps/question_papers/GG/2010_GG.pdf"
-    },
-    {
-      "exam_year": 2010,
-      "section": "GA",
-      "paper_code": "IN",
-      "shift": null,
-      "missing_count": 6,
-      "source_pdfs": "pyps/question_papers/IN/IN2010.pdf"
-    },
-    {
-      "exam_year": 2010,
-      "section": "GA",
-      "paper_code": "MA",
-      "shift": null,
-      "missing_count": 7,
-      "source_pdfs": "pyps/question_papers/MA/MA2010.pdf"
     },
     {
       "exam_year": 2010,
       "section": "GA",
       "paper_code": "ME",
       "shift": null,
-      "missing_count": 5,
+      "missing_count": 1,
       "source_pdfs": "pyps/question_papers/ME/ME2010.pdf"
     },
     {
@@ -336,30 +192,6 @@
       "shift": null,
       "missing_count": 10,
       "source_pdfs": "pyps/question_papers/MN/MN2010.pdf"
-    },
-    {
-      "exam_year": 2010,
-      "section": "GA",
-      "paper_code": "MT",
-      "shift": null,
-      "missing_count": 4,
-      "source_pdfs": "pyps/question_papers/MT/MT2010.pdf"
-    },
-    {
-      "exam_year": 2010,
-      "section": "GA",
-      "paper_code": "PH",
-      "shift": null,
-      "missing_count": 7,
-      "source_pdfs": "pyps/question_papers/PH/PH2010.pdf"
-    },
-    {
-      "exam_year": 2010,
-      "section": "GA",
-      "paper_code": "PI",
-      "shift": null,
-      "missing_count": 5,
-      "source_pdfs": "pyps/question_papers/PI/PI2010.pdf"
     },
     {
       "exam_year": 2010,

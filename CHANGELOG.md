@@ -6,6 +6,12 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Commit 
 
 ## [Unreleased]
 
+### Fixed
+- **Bank deduplication & `2022` `S6`/`S8` key repair (`question-extraction/dedupe_and_fix_bank.py`):**
+  - Merged **`241` duplicate GA rows** (`2022`: `88→80`, `2017`: `85→78`, `2016`: `82→80`, `2015`: `84→81`, `2014`: `91→90`, `2013`: `59→40`, `2012`: `55→39`, `2011`: `109→26`, `2010`: `135→30`) and deleted **`3` bogus header/footer rows** (`2010 MA:65`, `2011 GG:56`, `2011 GG:61`), preserving all `6,698` valid appearances (`0` orphans).
+  - Fixed **`2022` `CE_S2` (`S5`→`S6`)** official GA keys (`10/10` from `XE_2022_key.pdf` p. 1) and **`ME_S2` (`S7`→`S8`)** dupes/keys (`ME_2022_key.pdf` p. 3). Every `2022` session `1–8` is now an exact `10/10`.
+  - Clean DB totals: **`3,064` unique Qs** (`1,880` Tech + `1,184` GA), **`2,573` matched keys** (`iitm_bulk: 1,313`, `iitm_download: 1,195`, `ndli: 65`, `21` MTA), **`491` missing** (`395` CS Tech + **`96` unique GA** across `2010, 2011, 2013`).
+
 ### Added
 - **Added `key_origin` provenance column on `answer_keys` and `v_master_with_answers`** (`CHECK` allows `iitm_bulk`, `iitm_download`, `ndli`, `community`, or `NULL` when missing): `iitm_bulk: 1,335` (`2012–2020` Drive ZIPs), `iitm_download: 1,203` (`2021–2026` separate IITM PDFs), `ndli: 72`, `NULL: 698` (`missing`). Re-exported `answer_keys.csv` and `master_with_answers.csv`.
 - **NDLI official key backfill (`73` keys recovered):**

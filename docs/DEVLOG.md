@@ -14,13 +14,13 @@ Build a master PYQ bank (`question-bank/`) for GATE preparation + placement read
 
 - **Extracted years (20 / 20):** Every single official year **`2007–2026`** complete!
 - **PDFs progress (`533 / 533` QPs accounted for):** `476` active processed (`187` Phase 1 + `112` Batch A + `77` Batch B + `29` Batch C + `68` Batch D + `3` Batch E) · **`0` remaining** · `57` skipped (`2007–2009` non-CS, no GA)
-- **Combined DB (`question-bank/gate_master.db`):** `501` sessions · **`3,308` unique Qs** (`1,880` Tech + `1,428` GA) · **`6,701` appearances**
-- **Question types:** `MCQ: 1,874` · `MSQ: 204` · `NAT: 532` · `UNKNOWN: 698` *(missing-key questions)*
-- **Extraction methods:** `native_text: 1,829` · `hybrid: 579` · `ocr: 900`
+- **Combined DB (`question-bank/gate_master.db`):** `501` sessions · **`3,064` unique Qs** (`1,880` Tech + `1,184` GA) · **`6,698` appearances**
+- **Question types:** `MCQ: 1,839` · `MSQ: 204` · `NAT: 530` · `UNKNOWN: 491` *(missing-key questions)*
+- **Extraction methods:** `native_text: 1,781` · `hybrid: 569` · `ocr: 714`
 - **Media:** `189` body diagrams + `113` option PNGs + `1,479` full-question snapshots (`question_snapshot_path`)
-- **Answer keys:** **`2,610` matched** (`1,203` final + `1,407` integrated; `23` MTA) · **`698` missing** (tracked in `question-bank/missing_keys_report.json`; `14` full years at `0` missing!)
-- **Key provenance (`key_origin`):** `iitm_bulk: 1,335` · `iitm_download: 1,203` · `ndli: 72` · `community: 0` · `NULL: 698` (missing)
-- **Integrity checks:** `0` empty texts w/o snapshot (`4` w/ snapshot) · `0` keyed non-MTA MCQ/MSQ missing `correct_options` · `0` keyed non-MTA NAT missing `nat_ranges_json`
+- **Answer keys:** **`2,573` matched** (`1,195` final + `1,378` integrated; `21` MTA) · **`491` missing** (tracked in `question-bank/missing_keys_report.json`; `14` full years at `0` missing!)
+- **Key provenance (`key_origin`):** `iitm_bulk: 1,313` · `iitm_download: 1,195` · `ndli: 65` · `community: 0` · `NULL: 491` (missing)
+- **Integrity checks:** `0` empty texts w/o snapshot (`4` w/ snapshot) · `0` orphan appearances · `0` keyed non-MTA MCQ/MSQ missing `correct_options` · `0` keyed non-MTA NAT missing `nat_ranges_json`
 
 | Year | Sessions | Tech | GA | Total | Final | Integrated | Missing | MTA |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -28,19 +28,19 @@ Build a master PYQ bank (`question-bank/`) for GATE preparation + placement read
 | 2025 | 38 | 165 | 80 | 245 | 245 | 0 | 0 | 1 |
 | 2024 | 38 | 165 | 80 | 245 | 245 | 0 | 0 | 4 |
 | 2023 | 36 | 55 | 80 | 135 | 135 | 0 | 0 | 2 |
-| 2022 | 37 | 55 | 88 | 143 | 143 | 0 | 0 | 4 |
+| 2022 | 37 | 55 | 80 | 135 | 135 | 0 | 0 | 2 |
 | 2021 | 30 | 110 | 80 | 190 | 190 | 0 | 0 | 0 |
 | 2020 | 27 | 55 | 80 | 135 | 0 | 135 | 0 | 2 |
 | 2019 | 26 | 55 | 80 | 135 | 0 | 135 | 0 | 1 |
 | 2018 | 25 | 55 | 80 | 135 | 0 | 135 | 0 | 3 |
-| 2017 | 25 | 110 | 85 | 195 | 0 | 195 | 0 | 0 |
-| 2016 | 30 | 110 | 82 | 192 | 0 | 192 | 0 | 0 |
-| 2015 | 30 | 165 | 84 | 249 | 0 | 249 | 0 | 0 |
-| 2014 | 34 | 165 | 91 | 256 | 0 | 256 | 0 | 0 |
-| 2013 | 21 | 55 | 59 | 114 | 0 | 0 | 114 | 0 |
-| 2012 | 21 | 55 | 55 | 110 | 0 | 110 | 0 | 6 |
-| 2011 | 21 | 55 | 109 | 164 | 0 | 0 | 164 | 0 |
-| 2010 | 21 | 55 | 135 | 190 | 0 | 0 | 190 | 0 |
+| 2017 | 25 | 110 | 78 | 188 | 0 | 188 | 0 | 0 |
+| 2016 | 30 | 110 | 80 | 190 | 0 | 190 | 0 | 0 |
+| 2015 | 30 | 165 | 81 | 246 | 0 | 246 | 0 | 0 |
+| 2014 | 34 | 165 | 90 | 255 | 0 | 255 | 0 | 0 |
+| 2013 | 21 | 55 | 40 | 95 | 0 | 0 | 95 | 0 |
+| 2012 | 21 | 55 | 39 | 94 | 0 | 94 | 0 | 6 |
+| 2011 | 21 | 55 | 26 | 81 | 0 | 0 | 81 | 0 |
+| 2010 | 21 | 55 | 30 | 85 | 0 | 0 | 85 | 0 |
 | 2009 | 1 | 60 | 0 | 60 | 0 | 0 | 60 | 0 |
 | 2008 | 1 | 85 | 0 | 85 | 0 | 0 | 85 | 0 |
 | 2007 | 1 | 85 | 0 | 85 | 0 | 0 | 85 | 0 |
@@ -80,7 +80,8 @@ Rationale:
 - [x] **Missing-keys inventory:** Generated `question-bank/missing_keys_report.json` (`771` items across archive-omitted papers)
 - [x] **Syllabi fetched (`a921263`):** Official GATE 2027 **CS**, **DA**, and **GA** PDFs + structured JSON under `syllabus/`
 - [x] **NDLI Official Key Backfill (`73` keys):** Recovered `2017_CS1` (`55` Tech + `1` GA), `2018_CE1` (`10` GA, incl. `Q.4 = Marks to All`), `2014_CY` (`1` GA), `2012_BT/CE/IN` (`5` GA), and local `2015_EC S3 Q.6` (`A`, page-wrap fix) via `keys_ndli_verified.json` + `backfill_ndli_keys.py`. **`14` full years now at `0` missing (`2026–2014` + `2012`)!**
-- [ ] **Phase 1 (Remaining) — Backfill `698` missing answer keys:** Strictly the 6 years absent from both IIT archive and NDLI (`2013`, `2011`, `2010`, `2009`, `2008`, `2007`): priority `395` CS Technical (`2007_CS` `85`, `2008_CS` `85`, `2009_CS` `60`, `2010_CS` `55`, `2011_CS` `55`, `2013_CS` `55`), then `303` GA (`2010` `135`, `2011` `109`, `2013` `59`).
+- [x] **Full Bank Deduplication & `2022` `S6`/`S8` Key Fix (`dedupe_and_fix_bank.py`):** Merged `241` duplicate GA rows, deleted `3` bogus header/footer rows, and fixed `2022` `CE_S2`/`XE` (`S6`) & `ME_S2` (`S8`) keys (`2022` is now an exact `10/10` per session `1–8`!). Missing keys plunged **`698` → `491`**!
+- [ ] **Phase 1 (Remaining) — Backfill `491` missing answer keys:** Strictly the 6 years absent from both IIT archive and NDLI (`2013`, `2011`, `2010`, `2009`, `2008`, `2007`): **`395` CS Technical** (`2007_CS` `85`, `2008_CS` `85`, `2009_CS` `60`, `2010_CS` `55`, `2011_CS` `55`, `2013_CS` `55`) + **`96` unique GA** (`2010` `30`, `2011` `26`, `2013` `40`).
 - [ ] **Phase 2 — Categorize, Cluster & Grade Questions (Next After Missing Keys):**
   1. Map every question to official syllabus **section** and **topic** using `syllabus/cs_syllabus.json`, `syllabus/da_syllabus.json`, and `syllabus/ga_syllabus.json` (hybrid Python rules + LLM/VLM for ambiguous or snapshot-only Qs).
   2. Identify and assign **difficulty** (e.g., `easy`, `medium`, `hard`, plus numeric rank/score for sorting).
