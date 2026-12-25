@@ -6698,7 +6698,7 @@ GA_2016_S8_D547DBAD,GA,2016,AE,,8,9,MCQ,2,"Shaquille O’ Neal is a 60% career f
 throws out of 100 attempts on average. What is the probability that he will successfully
 make exactly 6 free throws in 10 attempts?",0.2508,0.2816,0.2934,0.6000,0,,,,,,"[""A""]",,,,0,A,integrated,iitm_bulk,5,d547dbadbec2bdb9,pyps/question_papers/AE/AE2016.pdf,pyps/question_papers/AE/AE2016.pdf
 GA_2016_S8_75990EAC,GA,2016,AE,,8,10,NAT,2,"The numeral in the units position of 211870 + 146127 × 3424
-is _____.",,,,,0,,,,,,,7.0,7.0,"[[7.0, 7.0]]",0,7.0 : 7.0,integrated,iitm_bulk,3,75990eacb4ed2fe5,pyps/question_papers/AE/AE2016.pdf,pyps/question_papers/AE/AE2016.pdf
+is _____.",,,,,0,,,,,,,7.0,7.0,"[[7.0, 7.0]]",0,7.0 : 7.0,integrated,iitm_bulk,5,75990eacb4ed2fe5,pyps/question_papers/AE/AE2016.pdf,pyps/question_papers/AE/AE2016.pdf
 GA_2016_S7_4827AFFA,GA,2016,AG,,7,1,MCQ,1,"If I were you, I __________ that laptop. It’s much too expensive.",won’t buy,shan’t buy,wouldn’t buy,would buy,0,,,,,,"[""C""]",,,,0,C,integrated,iitm_bulk,5,4827affa1590aeb6,pyps/question_papers/AG/AG2016.pdf,pyps/question_papers/AG/AG2016.pdf
 GA_2016_S7_792A267E,GA,2016,AG,,7,2,MCQ,1,"He turned a deaf ear to my request.
 What does the underlined phrasal verb mean?",ignored,appreciated,twisted,returned,0,,,,,,"[""A""]",,,,0,A,integrated,iitm_bulk,5,792a267eb330587d,pyps/question_papers/AG/AG2016.pdf,pyps/question_papers/AG/AG2016.pdf
@@ -6893,7 +6893,7 @@ ounded by th
 he lines 3x+2
 2y=14, 2x-3y
 y=5 in the fir
-rst quadrant.",) 14.95,15.25,15.70,20.35,0,,,,,,"[""B""]",,,,0,B,integrated,iitm_bulk,5,a14a3a5b1b535148,pyps/question_papers/AR/AR2016.pdf,pyps/question_papers/AR/AR2016.pdf
+rst quadrant.",) 14.95,15.25,15.70,20.35,0,,,,,,"[""B""]",,,,0,B,integrated,iitm_bulk,6,a14a3a5b1b535148,pyps/question_papers/AR/AR2016.pdf,pyps/question_papers/AR/AR2016.pdf
 GA_2016_S4_621F7B72,GA,2016,AR,,4,10,MCQ,2,"A straight line is fit to a data set (ln x, y). This line intercepts the abscissa at ln x = 0.1 and has a
 slope of -0.02. What is the value of y at x = 5 from the fit?",-0.030,-0.014,0.014,0.030,0,,,,,,"[""A""]",,,,0,A,integrated,iitm_bulk,6,621f7b721c3e2512,pyps/question_papers/AR/AR2016.pdf,pyps/question_papers/AR/AR2016.pdf
 GA_2016_S2_D4A61ACF,GA,2016,BT,,2,1,MCQ,1,The volume of a sphere of diameter 1 unit is ________ than the volume of a cube of side 1 unit.,least,less,lesser,low,0,,,,,,"[""B""]",,,,0,B,integrated,iitm_bulk,6,d4a61acfe1025b92,pyps/question_papers/BT/BT2016.pdf,pyps/question_papers/BT/BT2016.pdf
@@ -6942,12 +6942,6 @@ B, FH, LNP, _ _ _ _.",SUWY,TUVW,TVXZ,TWXZ,0,,,,,,"[""C""]",,,,0,C,integrated,iit
 GA_2016_S2_3BCDA6B3,GA,2016,BT,,2,9,MCQ,2,"The binary operation □ is defined as a □ b = ab+(a+b), where a and b are any two real numbers.
 The value of the identity element of this operation, defined as the number x such that a □ x = a, for
 any a, is .",0,1,2,10,0,,,,,,"[""A""]",,,,0,A,integrated,iitm_bulk,6,3bcda6b306c0f51f,pyps/question_papers/BT/BT2016.pdf,pyps/question_papers/BT/BT2016.pdf
-GA_2016_S2_D20C253C,GA,2016,BT,,2,10,MCQ,2,"Which of the following curves represents the function ݕ= ln(|݁ሾ|ୱ୧୬(|௫|)|ሿ|) for |ݔ| < 2ߨ?
-Here, ݔ represents the abscissa and ݕ represents the ordinate.
-(A)
-(B)
-(C)
-(D)",,,,,1,diagrams/ga/2016/BT/2016_BT_GA_Q10.png,,,,,"[""C""]",,,,0,C,integrated,iitm_bulk,3,d20c253c8eac25ed,pyps/question_papers/BT/BT2016.pdf,pyps/question_papers/BT/BT2016.pdf
 GA_2016_S5_82FEFCE3,GA,2016,CS,S1,5,1,MCQ,1,"Out of the following four sentences, select the most suitable sentence with respect to grammar and
 usage.",I will not leave the place until the minister does not meet me.,I will not leave the place until the minister doesn’t meet me.,I will not leave the place until the minister meet me.,I will not leave the place until the minister meets me.,0,,,,,,"[""D""]",,,,0,D,integrated,iitm_bulk,2,82fefce3c84b8c0c,pyps/question_papers/CS/2016_CS.pdf,pyps/question_papers/CS/2016_CS.pdf
 GA_2016_S5_728490A7,GA,2016,CS,S1,5,2,MCQ,1,A rewording of something written or spoken is a ______________.,paraphrase,paradox,paradigm,paraffin,0,,,,,,"[""A""]",,,,0,A,integrated,iitm_bulk,2,728490a79bc1cf94,pyps/question_papers/CS/2016_CS.pdf,pyps/question_papers/CS/2016_CS.pdf
@@ -7098,31 +7092,24 @@ GA_2016_S3_1F432309,GA,2016,EC,S2,3,5,MCQ,1,"S, M, E and F are working in shifts
 of others but for half as many days as E worked. S and M have 6 hour shifts in a day, whereas E
 and F have 12 hours shifts. What is the ratio of contribution of M to contribution of E in the
 project?",1:1,1:2,1:4,2:1,0,,,,,,"[""B""]",,,,0,B,integrated,iitm_bulk,2,1f4323095ad8d181,pyps/question_papers/EC/EC2016.pdf,pyps/question_papers/EC/EC2016.pdf
+GA_2016_S3_8018F055,GA,2016,EC,S2,3,6,MCQ,2,"The Venn diagram shows the preference of the student population for leisure activities.
+
+From the data given, the number of students who like to read books or play sports is ______.",44,51,79,108,1,diagrams/ga/2016/EC_S2/2016_EC_S2_GA_Q06.png,,,,,"[""D""]",,,,0,D,integrated,iitm_bulk,2,8018f055f6d857c3,pyps/question_papers/EC/EC2016.pdf,pyps/question_papers/EC/EC2016.pdf
+GA_2016_S3_6FA42094,GA,2016,EC,S2,3,7,MCQ,2,"Social science disciplines were in existence in an amorphous form until the colonial period when they were institutionalized. In varying degrees, they were intended to further the colonial interest. In the time of globalization and the economic rise of postcolonial countries like India, conventional ways of knowledge production have become obsolete.
+
+Which of the following can be logically inferred from the above statements?
+
+(i) Social science disciplines have become obsolete.
+(ii) Social science disciplines had a pre-colonial origin.
+(iii) Social science disciplines always promote colonialism.
+(iv) Social science must maintain disciplinary boundaries.",(ii) only,(i) and (iii) only,(ii) and (iv) only,(iii) and (iv) only,0,,,,,,"[""A""]",,,,0,A,integrated,iitm_bulk,2,6fa42094b2897785,pyps/question_papers/EC/EC2016.pdf,pyps/question_papers/EC/EC2016.pdf
+GA_2016_S3_4C72E3E4,GA,2016,EC,S2,3,8,MCQ,2,"Two and a quarter hours back, when seen in a mirror, the reflection of a wall clock without number markings seemed to show 1:30. What is the actual current time shown by the clock?",8:15,11:15,12:15,12:45,0,,,,,,"[""D""]",,,,0,D,integrated,iitm_bulk,2,4c72e3e43fdd5834,pyps/question_papers/EC/EC2016.pdf,pyps/question_papers/EC/EC2016.pdf
+GA_2016_S3_79C435D5,GA,2016,EC,S2,3,9,MCQ,2,M and N start from the same location. M travels 10 km East and then 10 km North-East. N travels 5 km South and then 4 km South-East. What is the shortest distance (in km) between M and N at the end of their travel?,18.60,22.50,20.61,25.00,0,,,,,,"[""C""]",,,,0,C,integrated,iitm_bulk,2,79c435d5c01eb03c,pyps/question_papers/EC/EC2016.pdf,pyps/question_papers/EC/EC2016.pdf
 GA_2016_S3_D7D1ABB3,GA,2016,EC,S2,3,10,MCQ,2,"A wire of length 340 mm is to be cut into two parts. One of the parts is to be made into a square and
 the other into a rectangle where sides are in the ratio of 1:2. What is the length of the side of the
 square (in mm) such that the combined area of the square and the rectangle is a MINIMUM?",30,40,120,180,0,,,,,,"[""B""]",,,,0,B,integrated,iitm_bulk,2,d7d1abb359e187e6,pyps/question_papers/EC/EC2016.pdf,pyps/question_papers/EC/EC2016.pdf
-GA_2016_S2_2DAD34DA,GA,2016,GG,,2,10,MCQ,2,"Which of the following curves represents the function ݕ= ln(|݁ሾ|ୱ୧୬(|௫|)|ሿ|) for |ݔ| < 2ߨ?
-Here, ݔ represents the abscissa and ݕ represents the ordinate.",,,,Geology: Common Section,1,diagrams/ga/2016/GG/2016_GG_GA_Q10.png,,,,,"[""C""]",,,,0,C,integrated,iitm_bulk,1,2dad34dacd30f122,pyps/question_papers/GG/2016_GG.pdf,pyps/question_papers/GG/2016_GG.pdf
-GA_2016_S4_CE3D8672,GA,2016,IN,,4,9,MCQ,2,"Fin
-nd the area bo
-ounded by th
-he lines 3x+2
-2y=14, 2x-3y
-y=5 in the fir
-rst quadrant.
-(D)
-(A)
-) 14.95
-(B)
-15.25
-(C)
-15.70
-20.35",,,,,0,,,,,,"[""B""]",,,,0,B,integrated,iitm_bulk,1,ce3d867291af520f,pyps/question_papers/IN/IN2016.pdf,pyps/question_papers/IN/IN2016.pdf
 GA_2016_S2_FF5BAEEC,GA,2016,ME,S2,2,10,MCQ,2,"Which of the following curves represents the function ݕ= ln(|݁ሾ|ୱ୧୬(|௫|)|ሿ|) for |ݔ| < 2ߨ?
-Here, ݔ represents the abscissa and ݕ represents the ordinate.",,,,Mechanical Engineering (ME),1,diagrams/ga/2016/ME_S2/2016_ME_S2_GA_Q10.png,,,,,"[""C""]",,,,0,C,integrated,iitm_bulk,2,ff5baeec92435e4a,pyps/question_papers/ME/ME2016.pdf,pyps/question_papers/ME/ME2016.pdf
-GA_2016_S8_322207A1,GA,2016,XL,,8,10,NAT,2,"The numeral in the units position of 211870 + 146127 × 3424
-is _____.
-H : CHEMISTRY ( COMPULSORY)",,,,,0,,,,,,,7.0,7.0,"[[7.0, 7.0]]",0,7.0 : 7.0,integrated,iitm_bulk,2,322207a1a5de9b6a,pyps/question_papers/XL/XL2016.pdf,pyps/question_papers/XL/XL2016.pdf
+Here, ݔ represents the abscissa and ݕ represents the ordinate.",,,,Mechanical Engineering (ME),1,diagrams/ga/2016/ME_S2/2016_ME_S2_GA_Q10.png,,,,,"[""C""]",,,,0,C,integrated,iitm_bulk,6,ff5baeec92435e4a,pyps/question_papers/ME/ME2016.pdf,pyps/question_papers/ME/ME2016.pdf
 GA_2015_AE_DC75915E,GA,2015,AE,,,1,MCQ,1,"Choose the appropriate word/phrase, out of the four options given below, to complete the following
 sentence:
 Apparent lifelessness
@@ -8457,7 +8444,7 @@ GA_2011_AG_Q65_335883,GA,2011,AG,,,65,UNKNOWN,2,"Q.65 The horse has played a lit
 were injected with toxins of diseases until their blood built up immunities. Then a serum was
 made from their blood. Serums to fight with diphtheria and tetanus were developed this way.
 It can be inferred from the passage, that horses were",given immunity to diseases,generally quite immune to diseases,given medicines to fight toxins,"given diphtheria and tetanus serums
-AG",1,,,,,,,,,,0,,missing,,5,335883351cdf0715,pyps/question_papers/AG/AG2011.pdf,pyps/question_papers/AG/AG2011.pdf
+AG",1,,,,,,,,,,0,,missing,,13,335883351cdf0715,pyps/question_papers/AG/AG2011.pdf,pyps/question_papers/AG/AG2011.pdf
 GA_2011_AR_Q56_DBB4BA,GA,2011,AR,,,56,UNKNOWN,1,"Q.56 Choose the word from the options given below that is most nearly opposite in meaning to the given
 word:
 Amalgamate",merge,split,collect,separate,1,,,,,,,,,,0,,missing,,16,dbb4ba8d0dc39a1a,pyps/question_papers/AR/AR2011.pdf,pyps/question_papers/AR/AR2011.pdf
@@ -8481,7 +8468,7 @@ Few school curricula include a unit on how to deal with bereavement and grief, a
 students at some point in their lives suffer from losses through death and parting.
 Based on the above passage which topic would not be included in a unit on bereavement?",how to write a letter of condolence,what emotional stages are passed through in the healing process,what the leading causes of death are,"how to give support to a grieving friend
 AR
-11/16",1,,,,,,,,,,0,,missing,,6,690035d50ede9887,pyps/question_papers/AR/AR2011.pdf,pyps/question_papers/AR/AR2011.pdf
+11/16",1,,,,,,,,,,0,,missing,,16,690035d50ede9887,pyps/question_papers/AR/AR2011.pdf,pyps/question_papers/AR/AR2011.pdf
 GA_2011_BT_Q59_66D16B,GA,2011,BT,,,59,UNKNOWN,1,"Q.59
 Choose the most appropriate word(s) from the options given below to complete the following
 sentence.
@@ -8501,26 +8488,11 @@ GA_2011_CH_Q64_DA14CC,GA,2011,CH,,,64,UNKNOWN,2,"Q.64
 A container originally contains IO litres of pure spirit. From this container I litre of spirit is
 replaced with I litre of water. Subsequently, I litre of the mixture is again replaced with I litre of
 water and this process is repeated one more time. How much spirit is now left in the container?",7.58 litres,7.84 litres,7 litres,7.29 litres,1,,,,,,,,,,0,,missing,,8,da14ccd3af372cd3,pyps/question_papers/CH/CH2011.pdf,pyps/question_papers/CH/CH2011.pdf
-GA_2011_CS_Q61_A74BA9,GA,2011,CS,,,61,UNKNOWN,2,"Q.61 Few school curricula include a unit on how to deal with bereavement and grief, and yet all
-students at some point in their lives suffer from losses through death and parting.
-Based on the above passage which topic would not be included in a unit on bereavement?",how to write a letter of condolence,what emotional stages are passed through in the healing process,what the leading causes of death are,"how to give support to a grieving friend
-CS-A
-cs
-201 1
-P, Q, R and S are four types of dangerous microbes recently found in a human habitat. The area of",1,,,,,,,,,,0,,missing,,10,a74ba9f66ba9745f,pyps/question_papers/CS/2011_CS.pdf,pyps/question_papers/CS/2011_CS.pdf
 GA_2011_CY_Q60_38804A,GA,2011,CY,,,60,UNKNOWN,1,"Q 60 There are two candidates P and Q in an election. During the campaign, 40% of the voters promised
 to vote for P, and rest for Q. However, on the day of election 15% of the voters went back on their
 promise to vote for P and instead voted for Q. 25% of the voters went back on their promise to vote
 for Q and instead voted for P. Suppose, P lost by 2 votes, then what was the total number of voters?",100,110,90,"95
 Q. 61 to Q. 65 carry two marks each.",1,,,,,,,,,,0,,missing,,7,38804abd1f6e26d4,pyps/question_papers/CY/CY2011.pdf,pyps/question_papers/CY/CY2011.pdf
-GA_2011_CY_Q61_C20AA4,GA,2011,CY,,,61,UNKNOWN,2,"Q.61 The horse has played a little known but very important role in the field of medicine. Horses
-were injected with toxins of diseases until their blood built up immunities. Then a serum was
-made from their blood. Serums to fight with diphtheria and tetanus were developed this way.
-It can be inferred from the passage, that horses were",given immunity to diseases,generally quite immune to diseases,given medicines to fight toxins,"given diphtheria and tetanus serums
-cy
-CY
-2011
-The sum of n terms of the series 4+44+444+.... is",1,,,,,,,,,,0,,missing,,8,c20aa4f96fdcd77e,pyps/question_papers/CY/CY2011.pdf,pyps/question_papers/CY/CY2011.pdf
 GA_2011_CY_Q62_E59217,GA,2011,CY,,,62,UNKNOWN,2,"The sum of n terms of the series 4+44+444+.... is
 Q.62",(4/81) [Ion* I - 9n - 1],(4/81) [Ion-I - 1],(4/81),"(4/81) llon- 9n - 10]
 Given that y l/ y, and q is any non-zero real number, the value of I f(q) — f(—q) I is",1,,,,,,,,,,0,,missing,,8,e592175fdb40dd23,pyps/question_papers/CY/CY2011.pdf,pyps/question_papers/CY/CY2011.pdf

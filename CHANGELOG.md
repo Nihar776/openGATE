@@ -7,6 +7,9 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Commit 
 ## [Unreleased]
 
 ### Fixed
+- **Bonus GA cleanup & `2016 S3` recovery (`question-extraction/fix_bonus_audit.py`):**
+  - Merged `6` leftover GA dupes (`2016 S2/S4/S8`: `4`, `2011`: `2` → `26→24`) and recovered `2016 S3` (`GA Set-3`) **`Q.6–Q.9`** from image-only p. 23 of `EC2016.pdf` (with cropped Venn diagram PNG `2016_EC_S2_GA_Q06.png` and official integrated keys `D, A, D, C`). Every `2016` session `1–8` is now a true `10/10`.
+  - Final clean DB totals: **`3,062` unique Qs** (`1,880` Tech + `1,182` GA), **`6,706` appearances**, **`2,573` matched keys**, **`489` missing** (`395` CS Tech + **`94` unique GA**).
 - **Bank deduplication & `2022` `S6`/`S8` key repair (`question-extraction/dedupe_and_fix_bank.py`):**
   - Merged **`241` duplicate GA rows** (`2022`: `88→80`, `2017`: `85→78`, `2016`: `82→80`, `2015`: `84→81`, `2014`: `91→90`, `2013`: `59→40`, `2012`: `55→39`, `2011`: `109→26`, `2010`: `135→30`) and deleted **`3` bogus header/footer rows** (`2010 MA:65`, `2011 GG:56`, `2011 GG:61`), preserving all `6,698` valid appearances (`0` orphans).
   - Fixed **`2022` `CE_S2` (`S5`→`S6`)** official GA keys (`10/10` from `XE_2022_key.pdf` p. 1) and **`ME_S2` (`S7`→`S8`)** dupes/keys (`ME_2022_key.pdf` p. 3). Every `2022` session `1–8` is now an exact `10/10`.

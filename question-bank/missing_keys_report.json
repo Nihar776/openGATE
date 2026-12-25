@@ -1,8 +1,8 @@
 {
-  "total_missing_keys": 491,
+  "total_missing_keys": 489,
   "missing_by_year": {
     "2013": 95,
-    "2011": 81,
+    "2011": 79,
     "2010": 85,
     "2009": 60,
     "2008": 85,
@@ -116,17 +116,9 @@
     {
       "exam_year": 2011,
       "section": "GA",
-      "paper_code": "CS",
-      "shift": null,
-      "missing_count": 1,
-      "source_pdfs": "pyps/question_papers/CS/2011_CS.pdf"
-    },
-    {
-      "exam_year": 2011,
-      "section": "GA",
       "paper_code": "CY",
       "shift": null,
-      "missing_count": 4,
+      "missing_count": 3,
       "source_pdfs": "pyps/question_papers/CY/CY2011.pdf"
     },
     {
